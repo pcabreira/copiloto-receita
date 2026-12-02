@@ -54,9 +54,16 @@ class Settings:
     queue_timeout_s: float
     session_ttl_s: float
     max_sessions: int
+    # --- agente e MCP ---
+    agent_max_steps: int
+    pending_ttl_s: float
+    agent_users_json: str | None  # {"token": {"user_id": "...", "role": "patient"}}
+    mcp_role: str
+    mcp_allow_write: bool
     # --- caminhos ---
     leaflets_dir: Path
     system_prompt_path: Path
+    agent_prompt_path: Path
 
 
 def get_settings() -> Settings:
@@ -88,6 +95,12 @@ def get_settings() -> Settings:
         queue_timeout_s=float(os.getenv("QUEUE_TIMEOUT_S", "20")),
         session_ttl_s=float(os.getenv("SESSION_TTL_S", "1800")),
         max_sessions=int(os.getenv("MAX_SESSIONS", "1000")),
+        agent_max_steps=int(os.getenv("AGENT_MAX_STEPS", "5")),
+        pending_ttl_s=float(os.getenv("PENDING_TTL_S", "300")),
+        agent_users_json=os.getenv("AGENT_USERS") or None,
+        mcp_role=os.getenv("MCP_ROLE", "anonymous"),
+        mcp_allow_write=os.getenv("MCP_ALLOW_WRITE", "0") == "1",
         leaflets_dir=ROOT / "data" / "leaflets",
         system_prompt_path=ROOT / "prompts" / "system.md",
+        agent_prompt_path=ROOT / "prompts" / "agent.md",
     )

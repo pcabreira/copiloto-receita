@@ -4,6 +4,8 @@ from __future__ import annotations
 import dataclasses
 import hashlib
 
+from app.agent.agent import Agent
+from app.agent.pending import PendingActions
 from app.concurrency import ConcurrencyLimiter
 from app.config import Settings
 from app.llm import build_llm
@@ -12,6 +14,8 @@ from app.rag.retriever import build_retriever
 from app.resilience import CircuitBreaker, FallbackLLM, ResilientLLM
 from app.service import ChatService
 from app.sessions import SessionStore
+from app.tools.catalog import build_catalog
+from app.tools.registry import ToolRegistry
 
 
 def _resilient(settings: Settings, provider: str, metrics: Metrics) -> ResilientLLM:
@@ -44,4 +48,21 @@ def build_service(settings: Settings, metrics: Metrics | None = None) -> ChatSer
         sessions=SessionStore(settings.session_ttl_s, settings.max_sessions),
         limiter=ConcurrencyLimiter(settings.max_concurrent_llm, settings.queue_timeout_s),
         metrics=metrics,
+    )
+
+
+def build_agent(settings: Settings, service: ChatService) -> Agent:
+    """O agente reaproveita a pilha do serviço: mesmo LLM (com retry/fallback/métricas), mesmo limitador."""
+    retriever = service.retriever
+    registry = ToolRegistry(build_catalog(retriever))
+    return Agent(
+        service.llm,
+        registry,
+        settings.agent_prompt_path.read_text(encoding="utf-8"),
+        drug_ids=sorted({c.drug_id for c in retriever.chunks}),
+        drug_detector=retriever.detect_drugs,
+        pending=PendingActions(settings.pending_ttl_s),
+        max_steps=settings.agent_max_steps,
+        limiter=service.limiter,
+        metrics=service.metrics,
     )

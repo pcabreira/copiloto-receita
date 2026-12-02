@@ -87,7 +87,9 @@ def build_catalog(retriever: Retriever, reminders: ReminderStore | None = None) 
     def consultar_preco(args: ConsultarPrecoArgs, principal: Principal) -> dict:
         if args.drug_id not in SIMULATED_CATALOG:
             raise ToolError("Medicamento não encontrado no catálogo.")
-        return {"preco_brl": SIMULATED_CATALOG[args.drug_id], "simulado": True}
+        price = SIMULATED_CATALOG[args.drug_id]
+        # Já formatado como o usuário vai ler: o guardrail de números compara texto, e "18.5" != "18,50".
+        return {"preco": f"R$ {price:.2f}".replace(".", ","), "simulado": True}
 
     def criar_lembrete(args: CriarLembreteArgs, principal: Principal) -> dict:
         if args.drug_id not in known:
@@ -96,7 +98,7 @@ def build_catalog(retriever: Retriever, reminders: ReminderStore | None = None) 
         return {"criado": True, "total_de_lembretes": total}
 
     return [
-        ToolSpec("consultar_bula", "Lê trechos da bula de um medicamento.", "read", ConsultarBulaArgs, consultar_bula),
+        ToolSpec("consultar_bula", "Lê trechos da bula de um medicamento. `section` é opcional e deve ser um destes: " + ", ".join(SECTIONS) + ".", "read", ConsultarBulaArgs, consultar_bula),
         ToolSpec("consultar_preco", "Consulta o preço (simulado) de um medicamento.", "read", ConsultarPrecoArgs, consultar_preco),
         ToolSpec(
             "criar_lembrete", "Cria um lembrete diário de horário para tomar um medicamento.", "write",

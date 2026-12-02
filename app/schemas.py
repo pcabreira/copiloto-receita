@@ -27,3 +27,24 @@ class ChatResponse(BaseModel):
     sources: list[Source] = []
     cached: bool = False
     latency_ms: int | None = None
+
+
+class AgentRequest(BaseModel):
+    question: str = Field(min_length=3, max_length=500)
+
+
+class AgentStep(BaseModel):
+    tool: str
+    outcome: str
+
+
+class AgentResponse(BaseModel):
+    status: Literal["answered", "needs_confirmation", "blocked", "failed", "emergency", "step_limit"]
+    answer: str
+    steps: list[AgentStep] = []
+    confirmation_id: str | None = None
+
+
+class ConfirmRequest(BaseModel):
+    confirmation_id: str = Field(min_length=8, max_length=64)
+    approve: bool = True

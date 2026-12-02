@@ -65,10 +65,16 @@ class MeteredLLM:
         self._clock = clock
 
     def generate(self, question, hits) -> str:
+        return self._measure(lambda: self._inner.generate(question, hits))
+
+    def chat(self, system: str, user: str, json_mode: bool = False) -> str:
+        return self._measure(lambda: self._inner.chat(system, user, json_mode))
+
+    def _measure(self, call) -> str:
         start = self._clock()
         self._metrics.incr("llm_calls")
         try:
-            out = self._inner.generate(question, hits)
+            out = call()
         except Exception as exc:
             self._metrics.incr("llm_errors")
             self._metrics.incr(f"llm_errors_{type(exc).__name__}")

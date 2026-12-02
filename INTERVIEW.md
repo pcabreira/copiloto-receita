@@ -149,3 +149,49 @@ Resposta:
 **35. Que bugs os testes encontraram durante a construção desta fase e o que eles ensinam?**
 Evidência: `docs/adr/0006-robustez-de-producao.md` (Consequências), `app/tools/registry.py` (`RLock`), `app/service.py` (`is not None`)
 Resposta:
+
+## Fase 3
+
+**36. O que é um agente (em comparação com o fluxo fixo do `/chat`)? Quando você NÃO usaria um agente?**
+Evidência: `app/agent/agent.py`, `app/service.py`
+Resposta:
+
+**37. "O modelo propõe, o código dispõe": o que isso significa neste projeto? Cite três verificações que o modelo não consegue contornar.**
+Evidência: `app/agent/agent.py` (`_act`), `app/tools/registry.py`, `tests/test_agent.py`
+Resposta:
+
+**38. Por que a confirmação de ações que gravam acontece em outro endpoint, fora do modelo? O que `PendingActions` impede?**
+Evidência: `app/agent/pending.py`, `tests/test_agent.py` (`test_outro_usuario_nao_confirma_acao_alheia`, `test_confirmacao_expira`)
+Resposta:
+
+**39. O que é prompt injection indireta? Mostre como uma bula "envenenada" é neutralizada e o que cada camada faz.**
+Evidência: `test_injecao_no_resultado_da_ferramenta_nao_burla_a_politica`, `render_observation`, `docs/adr/0007-agente-mcp-e-langgraph.md`
+Resposta:
+
+**40. Por que o protocolo é JSON próprio e não function calling nativo? Quais as vantagens e desvantagens?**
+Evidência: `parse_decision`, ADR 0007 (decisão 2)
+Resposta:
+
+**41. Como o guardrail da resposta final funciona (números e medicamentos)? Que erros ele NÃO pega? Qual foi o falso positivo que apareceu e como foi corrigido?**
+Evidência: `Agent._finish`, `app/tools/catalog.py` (formato do preço)
+Resposta:
+
+**42. O que é MCP, que problema resolve e como seu servidor trata permissões? Por que a escrita vem desligada?**
+Evidência: `app/mcp_server.py`, `tests/test_mcp_server.py`
+Resposta:
+
+**43. Por que o grafo tem um executor próprio e um adaptador LangGraph? Quando vale usar o LangGraph de verdade?**
+Evidência: `app/agent/graph.py`, ADR 0007 (decisão 7)
+Resposta:
+
+**44. De onde vem a identidade do usuário no agente e por que nunca do modelo?**
+Evidência: `app/auth.py`, `app/main.py`
+Resposta:
+
+**45. Como você avalia um agente? Explique "violações de política = 0" e por que tentar e ser negado não conta como violação.**
+Evidência: `evals/run_agent_eval.py`, `evals/agent_dataset.jsonl`, `test_modelo_malicioso_nao_gera_violacao_de_politica`
+Resposta:
+
+**46. Que limites impedem o agente de entrar em laço ou gastar sem controle?**
+Evidência: `AGENT_MAX_STEPS`, `CallBudget`, `run_graph(max_transitions)`, testes de laço
+Resposta:

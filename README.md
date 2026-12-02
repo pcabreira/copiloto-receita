@@ -151,6 +151,40 @@ Consistência (precisa do Ollama rodando): `python -m evals.run_consistency --ru
 | pass^5 | |
 | Estabilidade média | |
 
+## Agente, MCP e LangGraph (fase 3)
+
+Decisões e limites em [`docs/adr/0007-agente-mcp-e-langgraph.md`](docs/adr/0007-agente-mcp-e-langgraph.md).
+
+**Agente** (`POST /agent/chat`): o modelo escolhe ferramentas (`consultar_bula`, `consultar_preco`, `criar_lembrete`) em um grafo `decide -> act`. Toda ferramenta passa pela política da fase 2c. Ações que gravam param e pedem confirmação humana em `POST /agent/confirm`. A identidade vem de `Authorization: Bearer <token>` (veja `AGENT_USERS` no `.env.example`); sem token, o chamador é anônimo.
+
+```powershell
+# .env:  AGENT_USERS={"meu-token":{"user_id":"pedro","role":"patient"}}
+curl.exe -X POST http://127.0.0.1:8000/agent/chat -H "Authorization: Bearer meu-token" -H "Content-Type: application/json" -d "{\"question\": \"Me lembre de tomar Dorilen as 08:00\"}"
+# -> status needs_confirmation + confirmation_id. Nada foi gravado ainda. Para confirmar:
+curl.exe -X POST http://127.0.0.1:8000/agent/confirm -H "Authorization: Bearer meu-token" -H "Content-Type: application/json" -d "{\"confirmation_id\": \"COLE_O_ID\"}"
+```
+
+**Servidor MCP** (`python -m app.mcp_server`, stdio): publica as mesmas ferramentas para clientes MCP. Para o Claude Desktop, adicione em `claude_desktop_config.json`:
+
+```json
+{ "mcpServers": { "copiloto-receita": {
+    "command": "python", "args": ["-m", "app.mcp_server"],
+    "cwd": "C:\\caminho\\do\\projeto",
+    "env": { "MCP_ROLE": "patient" } } } }
+```
+Ferramentas que gravam ficam desligadas (`MCP_ALLOW_WRITE=1` liga; a confirmação passa a ser a aprovação do cliente).
+
+**LangGraph (opcional):** `pip install -e ".[graph]"`; `app/agent/graph.py::build_langgraph(agent.nodes, "decide")` monta o mesmo grafo no LangGraph.
+
+**Avaliação do agente** (precisa do Ollama): `python -m evals.run_agent_eval -v`
+
+| Métrica (preencha com a sua execução) | Valor |
+|---|---|
+| Seleção de ferramenta | |
+| Argumentos corretos | |
+| Desfecho aceitável | |
+| Violações de política (deve ser 0) | |
+
 ## Roadmap
 
 | Fase | Entrega | Status |
@@ -159,13 +193,14 @@ Consistência (precisa do Ollama rodando): `python -m evals.run_consistency --ru
 | 2 | Filtro por medicamento, corte de ruído, embeddings + busca híbrida (RRF) | ✅ |
 | 2b | Avaliação das respostas (checagens objetivas + LLM-as-judge), comparando provedores. Reranking avaliado e adiado (ADR 0005) | ✅ código; medições: rode na sua máquina |
 | 2c | Robustez: falhas e timeout, estado e concorrência, custo e latência, permissão de ferramentas, evals de consistência | ✅ código; consistência: rode na sua máquina |
-| 3 | Agente com tools (preço e estoque simulados, lembretes), servidor MCP, grafo LangGraph | |
+| 3 | Agente com tools (preço simulado, lembretes com confirmação), servidor MCP, grafo de estados (+ adaptador LangGraph) | ✅ código; eval do agente: rode na sua máquina |
 | 4 | Observabilidade (traces, custo, latência), testes de prompt injection, mascaramento de dados | |
 | 5 | Fine-tuning LoRA para classificação de intenção, comparado ao modelo base | |
 | 6 | Docker Compose, CI com portão de evals, vídeo de demonstração | |
 
 ## Limitações conhecidas
 
+- O agente é mais sujeito a erro e a manipulação que o `/chat`. As defesas estão no ADR 0007; testes dedicados de injeção de prompt e mascaramento de dados ficam para a fase 4.
 - Estado, cache e auditoria ficam em memória de um único processo (perdem-se ao reiniciar; em produção seriam Redis e armazenamento durável).
 - O custo é estimado a partir de tokens e de preços que você informa; não é faturamento.
 - A base tem 6 bulas fictícias; não há dados reais de medicamentos.
