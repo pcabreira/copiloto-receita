@@ -173,7 +173,7 @@ Evidência: `parse_decision`, ADR 0007 (decisão 2)
 Resposta:
 
 **41. Como o guardrail da resposta final funciona (números e medicamentos)? Que erros ele NÃO pega? Qual foi o falso positivo que apareceu e como foi corrigido?**
-Evidência: `Agent._finish`, `app/tools/catalog.py` (formato do preço)
+Evidência: `Agent._finish`, `app/tools/catalog.py` (formato do preço), ADR 0007 (seção "Falha medida", caso g04)
 Resposta:
 
 **42. O que é MCP, que problema resolve e como seu servidor trata permissões? Por que a escrita vem desligada?**

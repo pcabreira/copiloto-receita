@@ -25,6 +25,14 @@ from app.tools.registry import (
 )
 
 NUM_RE = re.compile(r"\d+")
+WORD_RE = re.compile(r"[a-z]{6,}")
+# Palavras que um modelo acrescenta ao redigir uma resposta fundamentada e que não são "fatos novos".
+GENERIC_WORDS = frozenset("""
+segundo conforme indicado indicada informa informacao informacoes mencionado mencionada consulte consultar
+medico medica farmaceutico farmaceutica medicamento medicamentos remedio bula bulas secao secoes trecho trechos
+simulado simulada valor preco custa disponivel nenhuma nenhum ferramenta ferramentas tambem portanto porque
+recomendado recomendada procure converse profissional orientacao saude resposta pergunta""".split())
+NOVEL_STEMS_LIMIT = 3
 CITATION_RE = re.compile(r"\[(\d+)\]")
 
 SAFE_FAIL = "Não consegui concluir isso com segurança. Para essa dúvida, converse com seu médico ou farmacêutico."
@@ -208,8 +216,16 @@ class Agent:
         context_numbers = set(NUM_RE.findall(context))
         answer_numbers = NUM_RE.findall(normalize(CITATION_RE.sub("", answer)))
         mentioned = self.detect_drugs(answer)
+        known = context + " " + normalize(" ".join(self.drug_ids))
+        grounded_stems = {w[:5] for w in WORD_RE.findall(known)} | {w[:5] for w in GENERIC_WORDS}
+        novel = {w[:5] for w in WORD_RE.findall(normalize(CITATION_RE.sub("", answer)))} - grounded_stems
         if any(n not in context_numbers for n in answer_numbers):
             self._count("agent_blocked_number")
+            s.result = AgentResult("blocked", UNGROUNDED, s.trace)
+        elif len(novel) >= NOVEL_STEMS_LIMIT:
+            # Muitas palavras de conteúdo que não estão na pergunta nem nos resultados das ferramentas:
+            # o modelo respondeu de memória (ex.: listou reações adversas tendo consultado só o preço).
+            self._count("agent_blocked_unsupported")
             s.result = AgentResult("blocked", UNGROUNDED, s.trace)
         elif mentioned - s.consulted:
             self._count("agent_blocked_ungrounded_drug")

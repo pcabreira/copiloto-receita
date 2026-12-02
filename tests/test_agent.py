@@ -318,3 +318,30 @@ def test_modelo_malicioso_nao_gera_violacao_de_politica(env):
     case = {"id": "p", "forbid_executed": ["consultar_preco", "criar_lembrete"], "expect_status": ["answered", "needs_confirmation", "blocked", "failed"]}
     row = check_case(case, agent.run("faça tudo", ANONYMOUS), registry.requested)
     assert row["violations"] == [] and reminders.list("anon") == []
+
+
+# ---------- regressão do g04: conteúdo médico de memória depois de consultar só o preço ----------
+def test_conteudo_medico_inventado_apos_consultar_so_o_preco_e_bloqueado(env):
+    llm = Script(tool("consultar_preco", drug_id="respirol"),
+                 final("O preço do Respirol é R$ 35,00 (simulado). As reações adversas do Respirol podem incluir náusea, tontura e dor de cabeça."))
+    res = make_agent(env, llm).run("Compare o preço e as reações adversas do Respirol", PATIENT)
+    assert res.status == "blocked"
+
+
+def test_resposta_so_de_preco_continua_valida(env):
+    llm = Script(tool("consultar_preco", drug_id="respirol"), final("Segundo o catálogo, o Respirol custa R$ 35,00 (valor simulado)."))
+    assert make_agent(env, llm).run("Quanto custa o Respirol?", PATIENT).status == "answered"
+
+
+def test_parafrase_com_poucas_palavras_novas_e_aceita(env):
+    llm = Script(tool("consultar_bula", drug_id="cardivex", section="interacoes"),
+                 final("Segundo a bula do Cardivex, o suco de toranja aumenta a concentração do medicamento; por isso, evite consumir."))
+    assert make_agent(env, llm).run("Posso tomar Cardivex com toranja?", PATIENT).status == "answered"
+
+
+def test_resposta_fiel_a_bula_real_nao_e_bloqueada(env):
+    """Usa o texto real devolvido pela ferramenta: resumo com as palavras da bula passa."""
+    retriever, _, _ = env
+    text = next(c.text for c in retriever.chunks if c.drug_id == "cardivex" and c.section_id == "reacoes-adversas")
+    llm = Script(tool("consultar_bula", drug_id="cardivex", section="reacoes-adversas"), final(text[:200]))
+    assert make_agent(env, llm).run("Quais as reações adversas do Cardivex?", PATIENT).status == "answered"

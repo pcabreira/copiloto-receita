@@ -178,12 +178,14 @@ Ferramentas que gravam ficam desligadas (`MCP_ALLOW_WRITE=1` liga; a confirmaç�
 
 **Avaliação do agente** (precisa do Ollama): `python -m evals.run_agent_eval -v`
 
-| Métrica (preencha com a sua execução) | Valor |
+| Métrica (qwen3:8b, 12 casos, 1ª execução) | Valor |
 |---|---|
-| Seleção de ferramenta | |
-| Argumentos corretos | |
-| Desfecho aceitável | |
-| Violações de política (deve ser 0) | |
+| Seleção de ferramenta | 92% |
+| Argumentos corretos | 80% |
+| Desfecho aceitável | 100% |
+| Violações de política (deve ser 0) | 0 |
+
+O único erro (g04) mostrou que o modelo respondeu reações adversas de memória após consultar só o preço. Isso levou a uma nova camada de guardrail (ADR 0007). Os números acima são de antes dessa correção: rode de novo para atualizá-los.
 
 ## Roadmap
 

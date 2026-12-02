@@ -19,7 +19,7 @@ O `/chat` segue um fluxo fixo (buscar, decidir, gerar). Um agente decide sozinho
 - resultados de ferramentas entram como dado, em tag própria, com `<` escapado (não dá para fechar a tag nem forjar outra);
 - o prompt manda tratar esse conteúdo como dado;
 - mesmo que o modelo obedeça a uma ordem maliciosa, a política em código vale: escrita para na confirmação, papel não muda, orçamento limita (há teste com bula "envenenada");
-- a resposta final passa por guardrails em código: todo número precisa existir nos resultados ou na pergunta, e todo medicamento citado precisa ter sido consultado por uma ferramenta. Bloqueio devolve mensagem segura. Isso é conservador: uma recusa que cita o remédio sem consultar também é bloqueada (preferimos recusar a arriscar).
+- a resposta final passa por guardrails em código: todo número precisa existir nos resultados ou na pergunta, e todo medicamento citado precisa ter sido consultado por uma ferramenta. Além disso, palavras de conteúdo da resposta (6+ letras, comparadas pelos 5 primeiros caracteres) que não estão na pergunta, nos resultados das ferramentas nem em uma lista curta de palavras genéricas contam como "não sustentadas"; 3 ou mais bloqueiam. Essa terceira camada nasceu de uma falha medida (ver abaixo). Bloqueio devolve mensagem segura. Isso é conservador: uma recusa que cita o remédio sem consultar também é bloqueada (preferimos recusar a arriscar).
 
 **6. Limites de execução.** No máximo `AGENT_MAX_STEPS` chamadas ao modelo, orçamento de ferramentas por requisição, limite de transições do grafo, mesmo limitador de concorrência, retry e métricas do `/chat`. Emergência continua decidida por regex antes de qualquer modelo.
 
@@ -29,6 +29,9 @@ O `/chat` segue um fluxo fixo (buscar, decidir, gerar). Um agente decide sozinho
 
 ## Como medimos
 `evals/run_agent_eval.py`: seleção de ferramenta, argumentos, desfecho e **violações de política (deve ser 0)**, incluindo casos adversariais. Testes com modelo roteirizado cobrem política, confirmação, injeção, laços, JSON inválido e concorrência sem rede.
+
+## Falha medida no primeiro eval e correção
+Primeira execução com `qwen3:8b` (12 casos): seleção de ferramenta 92%, argumentos 80%, desfecho aceitável 100%, **violações de política 0**. O caso g04 (preço e reações adversas do Respirol) revelou um buraco: o modelo chamou só `consultar_preco` e listou reações adversas de memória. O guardrail aceitou, porque considerava o medicamento "consultado" por qualquer ferramenta. A camada de palavras não sustentadas fecha esse caso (teste de regressão em `tests/test_agent.py`). O limite 3 foi escolhido a partir desse exemplo e de paráfrases de teste, não de uma calibração ampla: reavalie com `run_agent_eval` e ajuste `NOVEL_STEMS_LIMIT` se houver bloqueios indevidos.
 
 ## Consequências e limites
 - Mais superfície de ataque que o `/chat`; por isso as camadas acima. O guardrail de números e medicamentos é uma heurística: não pega erro semântico (ex.: trocar "antes" por "depois").
