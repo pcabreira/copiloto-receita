@@ -12,7 +12,7 @@ Requisitos: Python 3.11+ e [Ollama](https://ollama.com) instalado (custo zero). 
 git clone <url-do-repositorio>
 cd copiloto-receita
 
-ollama pull llama3.1:8b          # ou outro modelo; veja os seus com `ollama list`
+ollama pull qwen3:8b             # ou outro modelo; veja os seus com `ollama list`
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate

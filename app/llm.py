@@ -8,6 +8,7 @@ O restante do código não sabe qual está em uso.
 from __future__ import annotations
 
 import json
+import re
 import urllib.error
 import urllib.request
 from typing import Protocol
@@ -39,8 +40,16 @@ def build_user_message(question: str, hits: list[SearchHit]) -> str:
     )
 
 
+_THINK_RE = re.compile(r"<think>.*?</think>", flags=re.DOTALL)
+
+
+def strip_thinking(text: str) -> str:
+    """Remove blocos <think>...</think> que alguns modelos locais incluem na resposta."""
+    return _THINK_RE.sub("", text).strip()
+
+
 class OllamaLLM:
-    def __init__(self, settings: Settings, timeout: float = 120.0) -> None:
+    def __init__(self, settings: Settings, timeout: float = 180.0) -> None:
         self._host = settings.ollama_host
         self._model = settings.ollama_model
         self._system = settings.system_prompt_path.read_text(encoding="utf-8")
@@ -50,6 +59,7 @@ class OllamaLLM:
         payload = {
             "model": self._model,
             "stream": False,
+            "think": False,  # modelos como o qwen3 raciocinam antes de responder; aqui não queremos isso
             "options": {"temperature": 0.2},
             "messages": [
                 {"role": "system", "content": self._system},
@@ -74,7 +84,7 @@ class OllamaLLM:
             raise LLMUnavailable(
                 f"Não consegui falar com o Ollama em {self._host}. Ele está rodando? (ollama serve)"
             ) from exc
-        return data["message"]["content"].strip()
+        return strip_thinking(data["message"]["content"])
 
 
 class ClaudeLLM:

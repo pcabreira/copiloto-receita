@@ -47,7 +47,15 @@ def test_ollama_envia_payload_correto_e_le_resposta(monkeypatch, hits):
     assert out == "resposta [1]"
     assert sent["url"].endswith("/api/chat")
     assert sent["body"]["model"] == "m:1" and sent["body"]["stream"] is False
+    assert sent["body"]["think"] is False
     assert sent["body"]["messages"][0]["role"] == "system"
+
+
+def test_strip_thinking_remove_raciocinio_do_modelo():
+    from app.llm import strip_thinking
+
+    assert strip_thinking("<think>\npensando...\n</think>\n\nResposta final [1]") == "Resposta final [1]"
+    assert strip_thinking("sem bloco") == "sem bloco"
 
 
 def test_ollama_desligado_vira_llm_unavailable(monkeypatch, hits):

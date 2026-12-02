@@ -32,7 +32,7 @@ def get_settings() -> Settings:
     return Settings(
         llm_provider=os.getenv("LLM_PROVIDER", "ollama").lower(),
         ollama_host=os.getenv("OLLAMA_HOST", "http://localhost:11434").rstrip("/"),
-        ollama_model=os.getenv("OLLAMA_MODEL", "llama3.1:8b"),
+        ollama_model=os.getenv("OLLAMA_MODEL", "qwen3:8b"),
         anthropic_api_key=os.getenv("ANTHROPIC_API_KEY") or None,
         anthropic_model=os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5"),
         min_score=float(os.getenv("MIN_SCORE", "2.0")),
