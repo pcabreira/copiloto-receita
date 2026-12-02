@@ -1,6 +1,6 @@
 # ADR 0004 — Filtro por medicamento, corte de ruído e busca híbrida
 
-**Status:** aceito e medido (fase 2). Reranking e avaliação das respostas ficam para a fase 2b.
+**Status:** aceito e medido (fase 2). Reranking avaliado e adiado; avaliação das respostas na fase 2b (ADR 0005).
 
 ## Contexto
 A linha de base da fase 1 (BM25 puro) mostrou três problemas nos evals:
@@ -18,7 +18,7 @@ A linha de base da fase 1 (BM25 puro) mostrou três problemas nos evals:
 ## Alternativas consideradas
 - **Só embeddings:** perde precisão em termos exatos (nomes de remédio, números).
 - **Combinar scores com pesos fixos:** exige normalizar escalas diferentes e calibrar pesos; o RRF dispensa isso.
-- **Reranker (cross-encoder):** provavelmente melhora o topo do ranking, mas pede um modelo a mais. Entra na fase 2b, medido contra esta versão.
+- **Reranker (cross-encoder):** avaliado e adiado, ver ADR 0005.
 
 ## Resultados medidos (20 perguntas respondíveis, 13 fora de escopo)
 | | Fase 1 | Fase 2 lexical | Fase 2 híbrido |
@@ -28,7 +28,7 @@ A linha de base da fase 1 (BM25 puro) mostrou três problemas nos evals:
 | MRR | 0,517 | 0,600 | 0,942 |
 | precisão por medicamento | 78% | 100% | 100% |
 | trechos enviados por pergunta | 3,0 | 1,8 | 2,2 |
-| abstenção fora de escopo | 60% (5 perg.) | 57% | 100% |
+| abstenção fora de escopo | 60% (5 perg.) | 62% | 100% |
 
 `MIN_DENSE`: a calibração (similaridade bruta, sem corte) mostrou respondíveis com mínimo de 0,60 e fora de escopo com máximo de 0,58. Com o padrão antigo (0,45) a abstenção era 54%; com 0,59 foi a 100% sem alterar hit@k nem MRR. A margem de 0,02 é estreita e foi medida no mesmo conjunto, então o valor é provisório. Um bug da primeira versão do relatório: a calibração era calculada depois do corte de ruído e por isso mudava conforme o `MIN_DENSE` configurado; agora usa a similaridade bruta.
 

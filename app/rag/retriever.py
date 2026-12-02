@@ -104,8 +104,9 @@ class Retriever:
         drugs = self.detect_drugs(query)
         return max((d for i, d in enumerate(dense) if not drugs or self.chunks[i].drug_id in drugs), default=None)
 
-    def search(self, query: str, k: int = 4) -> list[SearchHit]:
-        drugs = self.detect_drugs(query)
+    def search(self, query: str, k: int = 4, default_drugs: set[str] | None = None) -> list[SearchHit]:
+        """`default_drugs`: medicamento em discussão (estado da sessão), usado só se a pergunta não citar nenhum."""
+        drugs = self.detect_drugs(query) or set(default_drugs or ())
         candidates = [i for i, c in enumerate(self.chunks) if not drugs or c.drug_id in drugs]
 
         # Depois de filtrar pelo medicamento, o nome dele está em todos os candidatos e não

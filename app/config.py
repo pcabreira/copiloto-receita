@@ -15,8 +15,14 @@ except ImportError:  # pragma: no cover
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def _optional_float(name: str) -> float | None:
+    value = os.getenv(name)
+    return float(value) if value else None
+
+
 @dataclass(frozen=True)
 class Settings:
+    # --- provedores ---
     llm_provider: str  # "ollama" (padrão, local e gratuito) ou "anthropic"
     ollama_host: str
     ollama_model: str
@@ -24,10 +30,31 @@ class Settings:
     anthropic_model: str
     embed_provider: str  # "ollama" (busca híbrida) ou "off" (só BM25)
     ollama_embed_model: str
+    # --- recuperação ---
     min_score: float
     min_dense: float
     rel_cutoff: float
     top_k: int
+    # --- falhas e timeout ---
+    llm_timeout_s: float  # por tentativa
+    llm_max_retries: int
+    llm_backoff_s: float
+    request_deadline_s: float  # teto para todas as tentativas de uma pergunta
+    fallback_provider: str  # "none", "ollama" ou "anthropic"
+    breaker_failures: int
+    breaker_cooldown_s: float
+    # --- custo e latência ---
+    llm_max_tokens: int
+    price_in_per_mtok: float | None  # preço por milhão de tokens; só para estimar custo
+    price_out_per_mtok: float | None
+    cache_ttl_s: float
+    cache_max_items: int
+    # --- estado e concorrência ---
+    max_concurrent_llm: int
+    queue_timeout_s: float
+    session_ttl_s: float
+    max_sessions: int
+    # --- caminhos ---
     leaflets_dir: Path
     system_prompt_path: Path
 
@@ -45,6 +72,22 @@ def get_settings() -> Settings:
         min_dense=float(os.getenv("MIN_DENSE", "0.59")),
         rel_cutoff=float(os.getenv("REL_CUTOFF", "0.4")),
         top_k=int(os.getenv("TOP_K", "4")),
+        llm_timeout_s=float(os.getenv("LLM_TIMEOUT_S", "120")),
+        llm_max_retries=int(os.getenv("LLM_MAX_RETRIES", "2")),
+        llm_backoff_s=float(os.getenv("LLM_BACKOFF_S", "0.5")),
+        request_deadline_s=float(os.getenv("REQUEST_DEADLINE_S", "180")),
+        fallback_provider=os.getenv("FALLBACK_PROVIDER", "none").lower(),
+        breaker_failures=int(os.getenv("BREAKER_FAILURES", "3")),
+        breaker_cooldown_s=float(os.getenv("BREAKER_COOLDOWN_S", "30")),
+        llm_max_tokens=int(os.getenv("LLM_MAX_TOKENS", "500")),
+        price_in_per_mtok=_optional_float("PRICE_IN_PER_MTOK"),
+        price_out_per_mtok=_optional_float("PRICE_OUT_PER_MTOK"),
+        cache_ttl_s=float(os.getenv("CACHE_TTL_S", "3600")),
+        cache_max_items=int(os.getenv("CACHE_MAX_ITEMS", "256")),
+        max_concurrent_llm=int(os.getenv("MAX_CONCURRENT_LLM", "1")),
+        queue_timeout_s=float(os.getenv("QUEUE_TIMEOUT_S", "20")),
+        session_ttl_s=float(os.getenv("SESSION_TTL_S", "1800")),
+        max_sessions=int(os.getenv("MAX_SESSIONS", "1000")),
         leaflets_dir=ROOT / "data" / "leaflets",
         system_prompt_path=ROOT / "prompts" / "system.md",
     )

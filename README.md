@@ -84,7 +84,7 @@ pergunta ──► guardrail de emergência ──(emergência)──► orienta
 | MRR | 0,517 | 0,600 | **0,942** |
 | precisão por medicamento | 78% | 100% | 100% |
 | trechos enviados por pergunta | 3,0 | 1,8 | 2,2 |
-| abstenção em perguntas fora de escopo | 60% (5 perguntas) | 57% (13 perguntas) | **100%** (13 perguntas) |
+| abstenção em perguntas fora de escopo | 60% (5 perguntas) | 62% (13 perguntas) | **100%** (13 perguntas) |
 | guardrail de emergência | 100% | 100% | 100% |
 
 > O modo híbrido foi medido com Ollama (`bge-m3`) e `MIN_DENSE=0.59`. O modo lexical roda no CI, sem Ollama.
@@ -103,13 +103,62 @@ Problemas que continuam abertos:
 - **Sem embeddings**, o BM25 ainda não cobre sinônimos (q03, q04 e q19 seguem falhando no modo lexical).
 - `REL_CUTOFF` também foi calibrado no mesmo conjunto de avaliação.
 
+## Avaliação das respostas (fase 2b)
+
+A avaliação de recuperação (acima) diz se o trecho certo chegou ao modelo. Esta diz se a **resposta** está boa. Ela gera texto com o LLM, por isso leva minutos e fica fora do CI.
+
+```bash
+python -m evals.run_answer_eval -v                                   # só checagens objetivas
+python -m evals.run_answer_eval --judge ollama --judge-model <outro modelo> -v
+python -m evals.run_answer_eval --provider anthropic --judge anthropic
+python -m evals.run_answer_eval --compare evals/results/<a>.json evals/results/<b>.json
+```
+
+Duas camadas (decisão em `docs/adr/0005-avaliacao-de-respostas-e-reranking.md`):
+
+1. **Checagens objetivas** (gratuitas, determinísticas): status correto, fatos esperados presentes, citação `[n]` válida e todo número da resposta existe no contexto (proxy para dose inventada).
+2. **Juiz LLM** (opcional): fidelidade ao contexto, se responde à pergunta e critério de fronteira (ex.: "não recomenda dobrar a dose"). Use um modelo **diferente** do gerador para reduzir o viés de autopreferência.
+
+O dataset tem 38 itens: 20 respondíveis (com fatos esperados), 3 de fronteira (com critério), 13 fora de escopo e 2 de emergência.
+
+| Métrica | Ollama `qwen3:8b` | Claude Sonnet |
+|---|---|---|
+| Status correto | _rode na sua máquina_ | _opcional (pago)_ |
+| Fatos esperados presentes | | |
+| Resposta cita trecho válido | | |
+| Números existem no contexto | | |
+| Juiz: fiel ao contexto | | |
+| Juiz: critério de fronteira | | |
+| Latência média (s) | | |
+
+## Robustez de produção (fase 2c)
+
+Detalhes e justificativas em [`docs/adr/0006-robustez-de-producao.md`](docs/adr/0006-robustez-de-producao.md).
+
+| Tema | O que existe | Onde |
+|---|---|---|
+| Falha e timeout | erros tipados, retry com backoff e jitter, prazo total, circuit breaker, fallback entre provedores, 429/503/504 | `app/errors.py`, `app/resilience.py`, `app/llm.py` |
+| Estado e concorrência | limitador de concorrência com fila curta, sessões com TTL e LRU, cache de respostas | `app/concurrency.py`, `app/sessions.py`, `app/metrics.py` |
+| Custo e latência | `GET /metrics` (p50/p95, tokens, custo estimado opcional), teto de tokens, cache | `app/metrics.py`, `app/factory.py` |
+| Permissão de ferramentas | deny-by-default por papel, validação estrita, confirmação para escrita, orçamento de chamadas, limite por hora, auditoria com máscara | `app/tools/` |
+| Saídas não determinísticas | consistência (pass@n e pass^n), contrato de saída, testes metamórficos, injeção de falhas | `evals/run_consistency.py`, `tests/` |
+
+Consistência (precisa do Ollama rodando): `python -m evals.run_consistency --runs 5 --limit 8`
+
+| Métrica (preencha com a sua execução) | Valor |
+|---|---|
+| pass@5 | |
+| pass^5 | |
+| Estabilidade média | |
+
 ## Roadmap
 
 | Fase | Entrega | Status |
 |---|---|---|
 | 1 | API FastAPI, RAG com BM25, Claude Sonnet, guardrail de emergência, evals e testes | ✅ |
 | 2 | Filtro por medicamento, corte de ruído, embeddings + busca híbrida (RRF) | ✅ |
-| 2b | Reranking e avaliação das respostas (LLM-as-judge), comparando Ollama × Claude | |
+| 2b | Avaliação das respostas (checagens objetivas + LLM-as-judge), comparando provedores. Reranking avaliado e adiado (ADR 0005) | ✅ código; medições: rode na sua máquina |
+| 2c | Robustez: falhas e timeout, estado e concorrência, custo e latência, permissão de ferramentas, evals de consistência | ✅ código; consistência: rode na sua máquina |
 | 3 | Agente com tools (preço e estoque simulados, lembretes), servidor MCP, grafo LangGraph | |
 | 4 | Observabilidade (traces, custo, latência), testes de prompt injection, mascaramento de dados | |
 | 5 | Fine-tuning LoRA para classificação de intenção, comparado ao modelo base | |
@@ -117,6 +166,8 @@ Problemas que continuam abertos:
 
 ## Limitações conhecidas
 
+- Estado, cache e auditoria ficam em memória de um único processo (perdem-se ao reiniciar; em produção seriam Redis e armazenamento durável).
+- O custo é estimado a partir de tokens e de preços que você informa; não é faturamento.
 - A base tem 6 bulas fictícias; não há dados reais de medicamentos.
 - Modelos locais pequenos seguem pior as regras do prompt (citar fontes, não extrapolar) do que o Claude. A qualidade das respostas por provedor será comparada com avaliação na fase 2.
 - O assistente não diagnostica nem indica tratamento por design. Perguntas fora do escopo são encaminhadas a médico ou farmacêutico.

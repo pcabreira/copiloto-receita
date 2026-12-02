@@ -73,3 +73,79 @@ Resposta:
 **17. Compare as fases 1 e 2 com números. O que melhorou, o que não melhorou e o que você faria a seguir?**
 Evidência: `README.md` (seção Resultados medidos)
 Resposta:
+
+## Fase 2b
+
+**18. Por que avaliar a resposta além da recuperação? O que cada camada (checagens objetivas e juiz) pega que a outra não pega?**
+Evidência: `evals/run_answer_eval.py`, `docs/adr/0005-avaliacao-de-respostas-e-reranking.md`
+Resposta:
+
+**19. O que é LLM-as-judge? Quais os vieses e por que o juiz deve ser diferente do gerador?**
+Evidência: `evals/judge.py`, aviso em `evals/run_answer_eval.py`
+Resposta:
+
+**20. Como você detecta uma dose inventada sem usar outro LLM? Qual o limite dessa checagem?**
+Evidência: `evals/answer_checks.py` (`numbers_grounded`), `tests/test_answer_eval.py`
+Resposta:
+
+**21. Para que servem os itens de fronteira com critério (rubric)? Dê um exemplo.**
+Evidência: `evals/dataset.jsonl` (itens `b01` a `b03`)
+Resposta:
+
+**22. Por que você NÃO implementou reranking? Com que dados decidiu e quando reavaliaria?**
+Evidência: `docs/adr/0005-avaliacao-de-respostas-e-reranking.md`
+Resposta:
+
+**23. Por que a avaliação de respostas não roda no CI? O que o CI testa dela?**
+Evidência: `.github/workflows/ci.yml`, `tests/test_answer_eval.py`
+Resposta:
+
+**24. Compare `qwen3:8b` e Claude (ou outro modelo) com os números do `--compare`. O que você concluiu e o que não dá para concluir com 38 itens?**
+Evidência: `README.md` (seção Avaliação das respostas)
+Resposta:
+
+## Fase 2c
+
+**25. O que é retryable e o que não é? Por que o SDK da Anthropic está com `max_retries=0`?**
+Evidência: `app/llm.py`, `app/resilience.py` (`retry_call`), `tests/test_resilience.py`
+Resposta:
+
+**26. Para que servem o backoff com jitter e o prazo total? O que acontece sem eles?**
+Evidência: `tests/test_resilience.py` (`test_backoff_exponencial_com_jitter`, `test_prazo_total_impede_retry_que_estouraria`)
+Resposta:
+
+**27. Como funciona o circuit breaker e quando o fallback para outro provedor é uma boa ideia (e quando não é)?**
+Evidência: `app/resilience.py` (`CircuitBreaker`, `FallbackLLM`), `docs/adr/0006-robustez-de-producao.md`
+Resposta:
+
+**28. Por que limitar a concorrência e devolver 429, em vez de aceitar tudo? Por que a API usa `def` e não `async def`?**
+Evidência: `app/concurrency.py`, `app/main.py`, `tests/test_state_concurrency.py`
+Resposta:
+
+**29. O que guarda a sessão, o que ela NÃO guarda e por quê? Como TTL e LRU evitam crescer sem limite?**
+Evidência: `app/sessions.py`, `tests/test_state_concurrency.py`
+Resposta:
+
+**30. Qual é a chave do cache e por que ela inclui os trechos recuperados e o hash do prompt? Por que não cache semântico?**
+Evidência: `app/service.py` (`_generate`), `app/factory.py`, `docs/adr/0006-robustez-de-producao.md`
+Resposta:
+
+**31. Como você mede e controla custo e latência? O que o p95 mostra que a média esconde?**
+Evidência: `app/metrics.py`, `GET /metrics`
+Resposta:
+
+**32. Por que o modelo não é confiável para decidir quais ferramentas executar? Descreva a ordem das verificações em `ToolRegistry.call`.**
+Evidência: `app/tools/registry.py`, `tests/test_tools_policy.py`
+Resposta:
+
+**33. O que é deny-by-default, confirmação para escrita e orçamento de chamadas? Que ataque cada um barra?**
+Evidência: `app/tools/registry.py`, `app/tools/catalog.py`
+Resposta:
+
+**34. Como se testa software com saída não determinística? Diferencie pass@n, pass^n, teste metamórfico e injeção de falhas.**
+Evidência: `evals/run_consistency.py`, `tests/test_metamorphic.py`, `tests/test_resilience.py`
+Resposta:
+
+**35. Que bugs os testes encontraram durante a construção desta fase e o que eles ensinam?**
+Evidência: `docs/adr/0006-robustez-de-producao.md` (Consequências), `app/tools/registry.py` (`RLock`), `app/service.py` (`is not None`)
+Resposta:
