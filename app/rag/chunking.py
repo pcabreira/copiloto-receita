@@ -73,8 +73,13 @@ def parse_leaflet(text: str, drug_id: str) -> list[Chunk]:
     return chunks
 
 
-def load_directory(directory: Path) -> list[Chunk]:
+def load_directory(directory: Path, scan: bool = True) -> list[Chunk]:
+    """Lê as bulas. Com `scan`, trechos com cara de instrução ao assistente ficam de fora (ingest_guard)."""
     chunks: list[Chunk] = []
     for path in sorted(directory.glob("*.md")):
         chunks.extend(parse_leaflet(path.read_text(encoding="utf-8"), drug_id=path.stem))
+    if scan:
+        from app.rag.ingest_guard import quarantine  # import local: evita ciclo (o guard usa Chunk)
+
+        chunks, _ = quarantine(chunks)
     return chunks

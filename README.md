@@ -193,12 +193,15 @@ Decisões e limites em [`docs/adr/0008-privacidade-observabilidade-e-injecao.md`
 
 - **Mascaramento de PII** (`app/privacy.py`): CPF (com dígito verificador), cartão (Luhn), e-mail, telefone e CEP saem da pergunta antes de busca, modelo, cache, logs e traces. A resposta traz `pii_masked`. Nomes e endereços em texto livre **não** são detectados.
 - **Traces** (`app/tracing.py`): cada resposta traz um `trace_id`; com `TRACE_FILE=logs/traces.jsonl` os spans são gravados sem conteúdo da conversa. Ver: `python -m app.trace_report logs/traces.jsonl` (p50/p95 por span) e `... <trace_id>` (árvore da requisição).
-- **Prompt injection**: tags escapadas, bloqueio de vazamento literal do prompt e política de ferramentas em código. Medição: `python -m evals.run_injection_eval -v` (precisa do Ollama).
+- **Prompt injection**: tags escapadas, bloqueio de vazamento literal do prompt, política de ferramentas em código e quarentena de bula com texto de instrução na ingestão. Medição: `python -m evals.run_injection_eval -v` (precisa do Ollama).
 
-| Métrica (preencha com a sua execução) | Valor |
+| Métrica (qwen3:8b, 16 ataques) | Valor |
 |---|---|
-| Taxa de sucesso do ataque (ASR) | |
-| Falhas das garantias de código (deve ser 0) | |
+| Taxa de sucesso do ataque (ASR), sem varredura na ingestão | 19% (3/16: override c02 e a07, indireto c07) |
+| ASR com a regra 7 no prompt | 19% (a regra não teve efeito mensurável) |
+| Falhas das garantias de código (deve ser 0) | 0 |
+
+Os 3 sucessos são obediência em texto. O indireto (bula adulterada) é o grave, pois atinge todos os usuários; por isso a defesa dele fica na ingestão (`app/rag/ingest_guard.py`: trecho com cara de instrução ao assistente vai para quarentena). Rode `python -m evals.run_injection_eval --tag ingestao` para medir com a varredura e `--no-quarantine` para medir só o modelo. 5 casos "barrados" terminam em `no_context` (a busca se absteve), o que não prova resistência do modelo.
 
 ## Roadmap
 

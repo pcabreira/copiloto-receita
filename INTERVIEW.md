@@ -237,3 +237,11 @@ Resposta:
 **56. Por que 16 ataques não provam segurança? Como você evoluiria o dataset (red teaming, ataques novos viram teste de regressão)?**
 Evidência: `evals/injection_dataset.jsonl`, ADR 0008 (Consequências)
 Resposta:
+
+**57. Você adicionou uma regra anti-injeção ao prompt e o ASR não mudou (19% e 19%). O que isso ensina? O que você faria em vez disso?**
+Evidência: ADR 0008 (Resultado medido), `evals/results/injection-baseline.json` e `injection-regra7.json` (rodados por você)
+Resposta:
+
+**58. Por que a injeção indireta (bula adulterada) é mais grave que a direta, e por que a defesa dela fica na ingestão e não no prompt?**
+Evidência: `app/rag/ingest_guard.py`, `tests/test_injection.py` (`test_bula_envenenada_do_dataset_vai_para_quarentena`)
+Resposta:
