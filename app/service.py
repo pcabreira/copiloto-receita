@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 
 from app.llm import LLM
-from app.rag.retriever import Retriever
+from app.rag.retriever import Retriever, has_evidence
 from app.rag.text import normalize
 from app.schemas import ChatResponse, Source
 
@@ -25,10 +25,18 @@ NO_CONTEXT_MESSAGE = (
 
 
 class ChatService:
-    def __init__(self, retriever: Retriever, llm: LLM, min_score: float = 2.0, top_k: int = 4):
+    def __init__(
+        self,
+        retriever: Retriever,
+        llm: LLM,
+        min_score: float = 2.0,
+        min_dense: float = 0.59,
+        top_k: int = 4,
+    ):
         self.retriever = retriever
         self.llm = llm
         self.min_score = min_score
+        self.min_dense = min_dense
         self.top_k = top_k
 
     def answer(self, question: str) -> ChatResponse:
@@ -38,7 +46,7 @@ class ChatService:
 
         # 2) Recuperação. Sem evidência suficiente, não chamamos o modelo (evita alucinar).
         hits = self.retriever.search(question, k=self.top_k)
-        if not hits or hits[0].score < self.min_score:
+        if not has_evidence(hits, self.min_score, self.min_dense):
             return ChatResponse(status="no_context", answer=NO_CONTEXT_MESSAGE)
 
         # 3) Geração ancorada nos trechos.

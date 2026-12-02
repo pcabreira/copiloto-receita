@@ -9,10 +9,11 @@ Assistente que responde dúvidas de pacientes sobre bulas de medicamentos, usand
 Requisitos: Python 3.11+ e [Ollama](https://ollama.com) instalado (custo zero). Opcional: chave da API da Anthropic para usar o Claude.
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/pcabreira/copiloto-receita.git
 cd copiloto-receita
 
 ollama pull qwen3:8b             # ou outro modelo; veja os seus com `ollama list`
+ollama pull bge-m3               # modelo de embeddings (busca híbrida)
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -56,15 +57,15 @@ python -m evals.run_retrieval_eval -v    # métricas de recuperação com lista 
 pergunta ──► guardrail de emergência ──(emergência)──► orienta SAMU/CVV
                   │
                   ▼
-            busca BM25 nas bulas ──(score baixo)──► "não encontrei" (sem chamar o modelo)
+     filtro por medicamento citado ──► BM25 + embeddings ──► fusão RRF ──► corte de ruído
                   │
-                  ▼
+                  ▼  (sem evidência suficiente: "não encontrei", sem chamar o modelo)
         LLM (Ollama ou Claude) responde só com os trechos, citando [1], [2]...
 ```
 
 | Pasta | Conteúdo |
 |---|---|
-| `app/rag/` | Normalização de texto, BM25 feito à mão, chunking por seção, recuperação |
+| `app/rag/` | Texto, BM25 feito à mão, chunking por seção, embeddings, recuperação híbrida |
 | `app/service.py` | Fluxo: emergência → recuperação → decisão → geração |
 | `app/llm.py` | Provedores de LLM (Ollama e Claude) atrás da mesma interface |
 | `prompts/` | Prompt de sistema versionado |
@@ -74,26 +75,41 @@ pergunta ──► guardrail de emergência ──(emergência)──► orienta
 
 ## Resultados medidos
 
-Linha de base da **fase 1** (BM25 puro, 20 perguntas respondíveis):
+20 perguntas respondíveis e 13 fora de escopo, `k=3`. Reproduza com `python -m evals.run_retrieval_eval [--mode hybrid]`.
 
-| Métrica | Fase 1 |
-|---|---|
-| hit@1 | 45% |
-| hit@3 | 60% |
-| MRR | 0,517 |
+| Métrica | Fase 1 (BM25) | Fase 2 lexical (+ filtro e corte) | Fase 2 híbrido (+ embeddings) |
+|---|---|---|---|
+| hit@1 | 45% | 55% | **90%** |
+| hit@3 | 60% | 65% | **100%** |
+| MRR | 0,517 | 0,600 | **0,942** |
+| precisão por medicamento | 78% | 100% | 100% |
+| trechos enviados por pergunta | 3,0 | 1,8 | 2,2 |
+| abstenção em perguntas fora de escopo | 60% (5 perguntas) | 57% (13 perguntas) | **100%** (13 perguntas) |
+| guardrail de emergência | 100% | 100% | 100% |
 
-O que a linha de base mostrou, e que é o roteiro da fase 2:
+> O modo híbrido foi medido com Ollama (`bge-m3`) e `MIN_DENSE=0.59`. O modo lexical roda no CI, sem Ollama.
 
-- **Lacuna de vocabulário:** "efeitos colaterais" não casa com "Reações adversas", "guardar" não casa com "Armazenamento", "dirigir" não casa com a seção que fala de máquinas. BM25 só compara palavras exatas.
-- **Nome do medicamento não é tratado como entidade:** "Qual o máximo de Dorilen por dia?" pode recuperar um trecho de outro remédio que repete "dose" mais vezes.
-- **Abstenção por score não separa bem:** uma pergunta fora de escopo ("remédio para emagrecer rápido") pontua mais alto que perguntas legítimas, só porque compartilha a palavra "rápido" com uma bula.
+O que cada melhoria resolveu (detalhes em `docs/adr/0004-busca-hibrida-e-filtro.md`):
+
+- **Filtro por medicamento:** acabou com trechos de outro remédio no contexto (78% → 100% de precisão).
+- **Corte de ruído:** o modelo recebe 1,8 trechos em vez de 3,0, só os com evidência própria.
+- **Embeddings + RRF:** resolveram a lacuna de vocabulário ("efeitos colaterais" × "Reações adversas"): hit@3 de 65% para 100% e MRR de 0,600 para 0,942.
+- **Abstenção pelo sinal semântico:** a regra `has_evidence` passou a usar a similaridade dos embeddings quando disponível. Aceitar também o BM25 deixava passar perguntas fora de escopo por uma palavra solta em comum (abstenção de 54%); com `MIN_DENSE=0.59` foi a 100%.
+
+Problemas que continuam abertos:
+
+- **Margem estreita no `MIN_DENSE`:** respondíveis têm similaridade mínima de 0,60 e fora de escopo chegam a 0,58. O 0,59 funciona nestes 33 casos, mas foi calibrado no mesmo conjunto que o avalia. O dataset precisa crescer.
+- **Perguntas que pedem recomendação** ("qual o melhor remédio para dormir?") são semanticamente próximas de uma bula e passam pelo filtro. Quem trata isso é o prompt do modelo, e isso será medido na avaliação das respostas (fase 2b).
+- **Sem embeddings**, o BM25 ainda não cobre sinônimos (q03, q04 e q19 seguem falhando no modo lexical).
+- `REL_CUTOFF` também foi calibrado no mesmo conjunto de avaliação.
 
 ## Roadmap
 
 | Fase | Entrega | Status |
 |---|---|---|
 | 1 | API FastAPI, RAG com BM25, Claude Sonnet, guardrail de emergência, evals e testes | ✅ |
-| 2 | Embeddings + busca híbrida, reranking, filtro por medicamento, avaliação das respostas (LLM-as-judge) | |
+| 2 | Filtro por medicamento, corte de ruído, embeddings + busca híbrida (RRF) | ✅ |
+| 2b | Reranking e avaliação das respostas (LLM-as-judge), comparando Ollama × Claude | |
 | 3 | Agente com tools (preço e estoque simulados, lembretes), servidor MCP, grafo LangGraph | |
 | 4 | Observabilidade (traces, custo, latência), testes de prompt injection, mascaramento de dados | |
 | 5 | Fine-tuning LoRA para classificação de intenção, comparado ao modelo base | |

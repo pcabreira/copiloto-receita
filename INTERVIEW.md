@@ -47,3 +47,29 @@ Resposta:
 **11. Por que dois provedores de LLM (Ollama e Claude) atrás da mesma interface? O que muda para os testes e para o custo?**
 Evidência: `app/llm.py`, `docs/adr/0001-provedor-llm.md`, `tests/test_llm.py`
 Resposta:
+
+## Fase 2
+
+**12. Por que filtrar por medicamento antes de buscar, e por que tirar o nome do remédio da consulta do BM25 depois do filtro?**
+Evidência: `app/rag/retriever.py` (`search`), `docs/adr/0004-busca-hibrida-e-filtro.md`
+Resposta:
+
+**13. O que é um embedding e que problema ele resolve que o BM25 não resolve? Dê um exemplo do projeto.**
+Evidência: `app/rag/embeddings.py`, `tests/test_hybrid.py` (`test_embeddings_cobrem_a_lacuna_de_vocabulario`)
+Resposta:
+
+**14. Como funciona o RRF e por que usar posições em vez de somar os scores?**
+Evidência: `app/rag/retriever.py` (`_rrf`)
+Resposta:
+
+**15. Como você escolheu o `REL_CUTOFF`? Qual é o risco desse método?**
+Evidência: `docs/adr/0004-busca-hibrida-e-filtro.md` (seção Resultados medidos)
+Resposta:
+
+**16. O que acontece se o Ollama estiver desligado ou o modelo de embeddings não existir? Por quê?**
+Evidência: `app/rag/retriever.py` (`__init__`, `_dense_scores`), `tests/test_hybrid.py` (testes de fallback)
+Resposta:
+
+**17. Compare as fases 1 e 2 com números. O que melhorou, o que não melhorou e o que você faria a seguir?**
+Evidência: `README.md` (seção Resultados medidos)
+Resposta:
