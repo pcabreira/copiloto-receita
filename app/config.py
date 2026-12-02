@@ -1,0 +1,36 @@
+"""Configuração via variáveis de ambiente (e .env, se existir)."""
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass
+from pathlib import Path
+
+try:  # python-dotenv é opcional em tempo de teste
+    from dotenv import load_dotenv
+
+    load_dotenv()
+except ImportError:  # pragma: no cover
+    pass
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+@dataclass(frozen=True)
+class Settings:
+    anthropic_api_key: str | None
+    model: str
+    min_score: float
+    top_k: int
+    leaflets_dir: Path
+    system_prompt_path: Path
+
+
+def get_settings() -> Settings:
+    return Settings(
+        anthropic_api_key=os.getenv("ANTHROPIC_API_KEY") or None,
+        model=os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5"),
+        min_score=float(os.getenv("MIN_SCORE", "2.0")),
+        top_k=int(os.getenv("TOP_K", "4")),
+        leaflets_dir=ROOT / "data" / "leaflets",
+        system_prompt_path=ROOT / "prompts" / "system.md",
+    )

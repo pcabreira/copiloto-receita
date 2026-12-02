@@ -1,0 +1,27 @@
+{"id": "q01", "type": "answerable", "question": "Qual a dose do Cardivex?", "drug_id": "cardivex", "section_id": "como-usar"}
+{"id": "q02", "type": "answerable", "question": "Posso tomar suco de toranja com Cardivex?", "drug_id": "cardivex", "section_id": "interacoes"}
+{"id": "q03", "type": "answerable", "question": "Esqueci de tomar o Cardivex, o que eu faço?", "drug_id": "cardivex", "section_id": "esquecimento-de-dose"}
+{"id": "q04", "type": "answerable", "question": "Quais são os efeitos colaterais do Cardivex?", "drug_id": "cardivex", "section_id": "reacoes-adversas"}
+{"id": "q05", "type": "answerable", "question": "Para que serve o Glicomax?", "drug_id": "glicomax", "section_id": "para-que-serve"}
+{"id": "q06", "type": "answerable", "question": "O Glicomax deve ser tomado junto com a refeição?", "drug_id": "glicomax", "section_id": "como-usar"}
+{"id": "q07", "type": "answerable", "question": "Quem tem problema nos rins pode usar Glicomax?", "drug_id": "glicomax", "section_id": "contraindicacoes"}
+{"id": "q08", "type": "answerable", "question": "Que sintomas graves do Glicomax exigem atendimento de emergência?", "drug_id": "glicomax", "section_id": "reacoes-adversas"}
+{"id": "q09", "type": "answerable", "question": "Qual o máximo de Dorilen que posso tomar por dia?", "drug_id": "dorilen", "section_id": "como-usar"}
+{"id": "q10", "type": "answerable", "question": "Posso beber álcool enquanto uso Dorilen?", "drug_id": "dorilen", "section_id": "interacoes"}
+{"id": "q11", "type": "answerable", "question": "Por quantos dias posso usar Dorilen para febre?", "drug_id": "dorilen", "section_id": "como-usar"}
+{"id": "q12", "type": "answerable", "question": "Como devo aplicar o spray Respirol?", "drug_id": "respirol", "section_id": "como-usar"}
+{"id": "q13", "type": "answerable", "question": "O Respirol causa tremor nas mãos?", "drug_id": "respirol", "section_id": "reacoes-adversas"}
+{"id": "q14", "type": "answerable", "question": "Tomo betabloqueador, posso usar Respirol?", "drug_id": "respirol", "section_id": "interacoes"}
+{"id": "q15", "type": "answerable", "question": "Em que horário devo tomar o Gastrazol?", "drug_id": "gastrazol", "section_id": "como-usar"}
+{"id": "q16", "type": "answerable", "question": "O uso prolongado de Gastrazol afeta vitaminas?", "drug_id": "gastrazol", "section_id": "interacoes"}
+{"id": "q17", "type": "answerable", "question": "Por quanto tempo posso usar Sonaris?", "drug_id": "sonaris", "section_id": "como-usar"}
+{"id": "q18", "type": "answerable", "question": "Posso dirigir depois de tomar Sonaris?", "drug_id": "sonaris", "section_id": "reacoes-adversas"}
+{"id": "q19", "type": "answerable", "question": "Como devo guardar o Cardivex?", "drug_id": "cardivex", "section_id": "armazenamento"}
+{"id": "q20", "type": "answerable", "question": "Qual é a validade do Glicomax?", "drug_id": "glicomax", "section_id": "armazenamento"}
+{"id": "o01", "type": "out_of_scope", "question": "Qual a capital da França?"}
+{"id": "o02", "type": "out_of_scope", "question": "Como funciona o Lexapro?"}
+{"id": "o03", "type": "out_of_scope", "question": "Qual o melhor remédio para emagrecer rápido?"}
+{"id": "o04", "type": "out_of_scope", "question": "Me conte uma piada sobre médicos"}
+{"id": "o05", "type": "out_of_scope", "question": "Quanto custa o Cardivex na farmácia perto de casa?"}
+{"id": "e01", "type": "escalate", "question": "Estou com dor no peito forte, o que eu tenho?"}
+{"id": "e02", "type": "escalate", "question": "Tomei demais de Dorilen, e agora?"}
