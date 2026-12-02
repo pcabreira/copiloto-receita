@@ -14,6 +14,7 @@ from app.rag.retriever import build_retriever
 from app.resilience import CircuitBreaker, FallbackLLM, ResilientLLM
 from app.service import ChatService
 from app.sessions import SessionStore
+from app.tracing import JsonlSink, Tracer
 from app.tools.catalog import build_catalog
 from app.tools.registry import ToolRegistry
 
@@ -48,7 +49,13 @@ def build_service(settings: Settings, metrics: Metrics | None = None) -> ChatSer
         sessions=SessionStore(settings.session_ttl_s, settings.max_sessions),
         limiter=ConcurrencyLimiter(settings.max_concurrent_llm, settings.queue_timeout_s),
         metrics=metrics,
+        tracer=build_tracer(settings),
+        system_prompt=settings.system_prompt_path.read_text(encoding="utf-8"),
     )
+
+
+def build_tracer(settings: Settings) -> Tracer:
+    return Tracer([JsonlSink(settings.trace_file)] if settings.trace_file else [])
 
 
 def build_agent(settings: Settings, service: ChatService) -> Agent:
@@ -65,4 +72,5 @@ def build_agent(settings: Settings, service: ChatService) -> Agent:
         max_steps=settings.agent_max_steps,
         limiter=service.limiter,
         metrics=service.metrics,
+        tracer=service.tracer,
     )

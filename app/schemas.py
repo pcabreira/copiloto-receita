@@ -18,7 +18,7 @@ class Source(BaseModel):
     score: float
 
 
-Status = Literal["answered", "no_context", "emergency"]
+Status = Literal["answered", "no_context", "emergency", "blocked"]
 
 
 class ChatResponse(BaseModel):
@@ -27,6 +27,8 @@ class ChatResponse(BaseModel):
     sources: list[Source] = []
     cached: bool = False
     latency_ms: int | None = None
+    trace_id: str | None = None
+    pii_masked: list[str] = []  # tipos de dado pessoal detectados e removidos da pergunta (ex.: ["CPF"])
 
 
 class AgentRequest(BaseModel):
@@ -43,6 +45,8 @@ class AgentResponse(BaseModel):
     answer: str
     steps: list[AgentStep] = []
     confirmation_id: str | None = None
+    trace_id: str | None = None
+    pii_masked: list[str] = []
 
 
 class ConfirmRequest(BaseModel):

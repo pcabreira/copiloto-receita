@@ -70,6 +70,9 @@ class MeteredLLM:
     def chat(self, system: str, user: str, json_mode: bool = False) -> str:
         return self._measure(lambda: self._inner.chat(system, user, json_mode))
 
+    def last_usage(self):
+        return getattr(self._inner, "last_usage", lambda: None)()
+
     def _measure(self, call) -> str:
         start = self._clock()
         self._metrics.incr("llm_calls")

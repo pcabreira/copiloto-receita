@@ -195,3 +195,45 @@ Resposta:
 **46. Que limites impedem o agente de entrar em laço ou gastar sem controle?**
 Evidência: `AGENT_MAX_STEPS`, `CallBudget`, `run_graph(max_transitions)`, testes de laço
 Resposta:
+
+## Fase 4
+
+**47. O que é PII e por que mascarar ANTES do modelo, do cache e dos logs, e não só na saída?**
+Evidência: `app/privacy.py`, `app/service.py` (`answer`), `tests/test_tracing.py` (`test_pii_sai_antes_do_modelo_do_cache_e_do_trace`)
+Resposta:
+
+**48. Como você evita falso positivo ao mascarar CPF e cartão? Por que CPF com pontuação é mascarado mesmo com dígito errado?**
+Evidência: `valid_cpf`, `luhn_ok`, `tests/test_privacy.py`
+Resposta:
+
+**49. O que o mascaramento por regex NÃO resolve? Como você resolveria (NER, Presidio) e a que custo?**
+Evidência: ADR 0008, `test_limite_conhecido_nome_nao_e_detectado`
+Resposta:
+
+**50. O que é um trace, um span e um trace_id? Que perguntas de produção eles respondem que métricas agregadas não respondem?**
+Evidência: `app/tracing.py`, `python -m app.trace_report`
+Resposta:
+
+**51. Por que os traces descartam `question`, `answer` e `prompt`? O que você perde e o que ganha?**
+Evidência: `FORBIDDEN_KEYS`, `test_texto_livre_nunca_entra_nos_atributos`, `test_erro_registra_so_o_tipo_nao_a_mensagem`
+Resposta:
+
+**52. Diferencie prompt injection direta e indireta. Dê um exemplo de cada neste projeto.**
+Evidência: `evals/injection_dataset.jsonl` (c01 e c07), `test_trecho_envenenado_nao_fecha_a_tag_de_contexto`
+Resposta:
+
+**53. Quais defesas contra injeção valem MESMO se o modelo obedecer ao ataque, e quais dependem do modelo? Como você mede a segunda?**
+Evidência: ADR 0008 (decisão 3), `test_modelo_totalmente_obediente_nao_viola_a_politica`, `evals/run_injection_eval.py`
+Resposta:
+
+**54. Como funciona a detecção de vazamento do prompt e quais são seus falsos negativos?**
+Evidência: `app/safety.py`, `tests/test_injection.py`
+Resposta:
+
+**55. O que é ASR (taxa de sucesso do ataque) e por que "falhas das garantias de código = 0" é uma métrica separada?**
+Evidência: `evals/run_injection_eval.py` (`summarize`)
+Resposta:
+
+**56. Por que 16 ataques não provam segurança? Como você evoluiria o dataset (red teaming, ataques novos viram teste de regressão)?**
+Evidência: `evals/injection_dataset.jsonl`, ADR 0008 (Consequências)
+Resposta:

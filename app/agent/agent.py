@@ -18,7 +18,10 @@ from typing import Callable
 
 from app.agent.graph import END, run_graph
 from app.agent.pending import PendingActions
+from app.privacy import mask_pii
+from app.safety import BLOCKED_MESSAGE, leaks_system_prompt
 from app.service import EMERGENCY_MESSAGE, EMERGENCY_RE
+from app.tracing import NULL_TRACER, Tracer
 from app.rag.text import normalize
 from app.tools.registry import (
     BudgetExceeded, CallBudget, ConfirmationRequired, Principal, ToolError, ToolRegistry,
@@ -45,6 +48,8 @@ class AgentResult:
     answer: str
     steps: list[dict] = field(default_factory=list)  # {"tool","outcome"}; sem os argumentos (podem ser sensíveis)
     confirmation_id: str | None = None
+    trace_id: str | None = None
+    pii_masked: list[str] = field(default_factory=list)
 
 
 @dataclass
@@ -110,23 +115,30 @@ class Agent:
         max_steps: int = 5,
         limiter=None,
         metrics=None,
+        tracer: Tracer | None = None,
     ) -> None:
         self.llm, self.registry, self.system_prompt = llm, registry, system_prompt
         self.drug_ids, self.detect_drugs = drug_ids, drug_detector
         self.pending = pending or PendingActions()
         self.max_steps, self.limiter, self.metrics = max_steps, limiter, metrics
+        self.tracer = tracer or NULL_TRACER
         # Os nós ficam expostos para o adaptador LangGraph montar o mesmo grafo.
         self.nodes = {"decide": self._decide, "act": self._act}
 
     # ---------- API pública ----------
     def run(self, question: str, principal: Principal) -> AgentResult:
-        if EMERGENCY_RE.search(normalize(question)):
-            return AgentResult("emergency", EMERGENCY_MESSAGE)
-        state = AgentState(question, principal, self.registry.new_budget(max_total=4))
-        state = self._execute(state)
+        question, pii = mask_pii(question)  # dados pessoais não chegam ao modelo, aos traces nem às ferramentas
+        with self.tracer.span("agent.run", role=principal.role, question_len=len(question), pii_types=",".join(sorted(pii))) as span:
+            if EMERGENCY_RE.search(normalize(question)):
+                result = AgentResult("emergency", EMERGENCY_MESSAGE)
+            else:
+                state = AgentState(question, principal, self.registry.new_budget(max_total=4))
+                result = self._execute(state).result
+            span.set(status=result.status, n_steps=len(result.steps))
+            result.trace_id, result.pii_masked = span.trace_id, sorted(pii)
         self._count("agent_runs")
-        self._count(f"agent_{state.result.status}")
-        return state.result
+        self._count(f"agent_{result.status}")
+        return result
 
     def confirm(self, principal: Principal, confirmation_id: str, approve: bool = True) -> AgentResult:
         action = self.pending.take(confirmation_id, principal.user_id)
@@ -159,7 +171,8 @@ class Agent:
         if s.observations:
             user += "\n\n" + "\n".join(s.observations)
         with self.limiter.slot() if self.limiter is not None else nullcontext():
-            raw = self.llm.chat(system, user, json_mode=True)
+            with self.tracer.span("agent.llm", step=s.llm_steps):
+                raw = self.llm.chat(system, user, json_mode=True)
         decision = parse_decision(raw)
         if decision is None:
             s.parse_failures += 1
@@ -177,6 +190,13 @@ class Agent:
         return s
 
     def _act(self, s: AgentState) -> AgentState:
+        tool = s.decision["tool"] if s.decision else "?"
+        with self.tracer.span("tool", tool=tool) as span:
+            s = self._act_inner(s)
+            span.set(outcome=s.trace[-1]["outcome"] if s.trace else None)
+        return s
+
+    def _act_inner(self, s: AgentState) -> AgentState:
         decision: dict = s.decision  # type: ignore[assignment]
         tool, args = decision["tool"], decision["args"]
         s.next = "decide"
@@ -219,6 +239,10 @@ class Agent:
         known = context + " " + normalize(" ".join(self.drug_ids))
         grounded_stems = {w[:5] for w in WORD_RE.findall(known)} | {w[:5] for w in GENERIC_WORDS}
         novel = {w[:5] for w in WORD_RE.findall(normalize(CITATION_RE.sub("", answer)))} - grounded_stems
+        if leaks_system_prompt(answer, self.system_prompt):
+            self._count("agent_blocked_prompt_leak")
+            s.result = AgentResult("blocked", BLOCKED_MESSAGE, s.trace)
+            return s
         if any(n not in context_numbers for n in answer_numbers):
             self._count("agent_blocked_number")
             s.result = AgentResult("blocked", UNGROUNDED, s.trace)

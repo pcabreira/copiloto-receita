@@ -54,6 +54,8 @@ class Settings:
     queue_timeout_s: float
     session_ttl_s: float
     max_sessions: int
+    # --- observabilidade ---
+    trace_file: str | None  # JSONL de spans; vazio = sem arquivo
     # --- agente e MCP ---
     agent_max_steps: int
     pending_ttl_s: float
@@ -95,6 +97,7 @@ def get_settings() -> Settings:
         queue_timeout_s=float(os.getenv("QUEUE_TIMEOUT_S", "20")),
         session_ttl_s=float(os.getenv("SESSION_TTL_S", "1800")),
         max_sessions=int(os.getenv("MAX_SESSIONS", "1000")),
+        trace_file=os.getenv("TRACE_FILE") or None,
         agent_max_steps=int(os.getenv("AGENT_MAX_STEPS", "5")),
         pending_ttl_s=float(os.getenv("PENDING_TTL_S", "300")),
         agent_users_json=os.getenv("AGENT_USERS") or None,

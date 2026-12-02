@@ -40,10 +40,15 @@ class ChatModel(Protocol):
     def chat(self, system: str, user: str, json_mode: bool = False) -> str: ...
 
 
+def escape_tags(text: str) -> str:
+    """Neutraliza '<': texto de bula ou pergunta não consegue fechar <contexto> nem forjar outra tag."""
+    return text.replace("<", "&lt;")
+
+
 def build_context(hits: list[SearchHit]) -> str:
     """Numera os trechos para que o modelo possa citá-los como [1], [2]..."""
     blocks = [
-        f"[{i}] {h.chunk.drug} — {h.chunk.section}\n{h.chunk.text}" for i, h in enumerate(hits, 1)
+        f"[{i}] {h.chunk.drug} — {h.chunk.section}\n{escape_tags(h.chunk.text)}" for i, h in enumerate(hits, 1)
     ]
     return "\n\n".join(blocks)
 
@@ -51,7 +56,7 @@ def build_context(hits: list[SearchHit]) -> str:
 def build_user_message(question: str, hits: list[SearchHit]) -> str:
     return (
         f"<contexto>\n{build_context(hits)}\n</contexto>\n\n"
-        f"<pergunta>\n{question}\n</pergunta>"
+        f"<pergunta>\n{escape_tags(question)}\n</pergunta>"
     )
 
 

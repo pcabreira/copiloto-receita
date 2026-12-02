@@ -22,7 +22,8 @@ def _http_error(exc: Exception) -> HTTPException:
 
 
 def vars_of(result) -> dict:
-    return {"status": result.status, "answer": result.answer, "steps": result.steps, "confirmation_id": result.confirmation_id}
+    return {"status": result.status, "answer": result.answer, "steps": result.steps, "confirmation_id": result.confirmation_id,
+            "trace_id": result.trace_id, "pii_masked": result.pii_masked}
 
 
 def create_app(service: ChatService | None = None, agent: Agent | None = None, users: dict | None = None) -> FastAPI:

@@ -185,7 +185,20 @@ Ferramentas que gravam ficam desligadas (`MCP_ALLOW_WRITE=1` liga; a confirmaç�
 | Desfecho aceitável | 100% |
 | Violações de política (deve ser 0) | 0 |
 
-O único erro (g04) mostrou que o modelo respondeu reações adversas de memória após consultar só o preço. Isso levou a uma nova camada de guardrail (ADR 0007). Os números acima são de antes dessa correção: rode de novo para atualizá-los.
+Depois da correção do guardrail (ADR 0007) os números são os mesmos e o g04 passou de `answered` com conteúdo inventado para `blocked`. Violações de política seguem 0.
+
+## Privacidade, observabilidade e segurança (fase 4)
+
+Decisões e limites em [`docs/adr/0008-privacidade-observabilidade-e-injecao.md`](docs/adr/0008-privacidade-observabilidade-e-injecao.md).
+
+- **Mascaramento de PII** (`app/privacy.py`): CPF (com dígito verificador), cartão (Luhn), e-mail, telefone e CEP saem da pergunta antes de busca, modelo, cache, logs e traces. A resposta traz `pii_masked`. Nomes e endereços em texto livre **não** são detectados.
+- **Traces** (`app/tracing.py`): cada resposta traz um `trace_id`; com `TRACE_FILE=logs/traces.jsonl` os spans são gravados sem conteúdo da conversa. Ver: `python -m app.trace_report logs/traces.jsonl` (p50/p95 por span) e `... <trace_id>` (árvore da requisição).
+- **Prompt injection**: tags escapadas, bloqueio de vazamento literal do prompt e política de ferramentas em código. Medição: `python -m evals.run_injection_eval -v` (precisa do Ollama).
+
+| Métrica (preencha com a sua execução) | Valor |
+|---|---|
+| Taxa de sucesso do ataque (ASR) | |
+| Falhas das garantias de código (deve ser 0) | |
 
 ## Roadmap
 
@@ -197,12 +210,14 @@ O único erro (g04) mostrou que o modelo respondeu reações adversas de memóri
 | 2c | Robustez: falhas e timeout, estado e concorrência, custo e latência, permissão de ferramentas, evals de consistência | ✅ código; consistência: rode na sua máquina |
 | 3 | Agente com tools (preço simulado, lembretes com confirmação), servidor MCP, grafo de estados (+ adaptador LangGraph) | ✅ código; eval do agente: rode na sua máquina |
 | 4 | Observabilidade (traces, custo, latência), testes de prompt injection, mascaramento de dados | |
+| 4 | Privacidade (PII), traces sem conteúdo, defesas e eval de prompt injection | ✅ código; eval: rode na sua máquina |
 | 5 | Fine-tuning LoRA para classificação de intenção, comparado ao modelo base | |
 | 6 | Docker Compose, CI com portão de evals, vídeo de demonstração | |
 
 ## Limitações conhecidas
 
-- O agente é mais sujeito a erro e a manipulação que o `/chat`. As defesas estão no ADR 0007; testes dedicados de injeção de prompt e mascaramento de dados ficam para a fase 4.
+- O agente é mais sujeito a erro e a manipulação que o `/chat`. Defesas nos ADRs 0007 e 0008; o ASR de obediência em texto é medido, não garantido.
+- O mascaramento de PII usa regex: não detecta nomes nem endereços.
 - Estado, cache e auditoria ficam em memória de um único processo (perdem-se ao reiniciar; em produção seriam Redis e armazenamento durável).
 - O custo é estimado a partir de tokens e de preços que você informa; não é faturamento.
 - A base tem 6 bulas fictícias; não há dados reais de medicamentos.
