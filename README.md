@@ -1,24 +1,28 @@
 # Copiloto de Receita
 
-Assistente que responde dúvidas de pacientes sobre bulas de medicamentos, usando **RAG** sobre as bulas e **Claude Sonnet** para redigir a resposta. O foco do projeto não é o chatbot em si, e sim a engenharia em volta dele: **avaliação, guardrails, observabilidade, segurança e custo**.
+Assistente que responde dúvidas de pacientes sobre bulas de medicamentos, usando **RAG** sobre as bulas e um LLM para redigir a resposta: **Ollama** (local e gratuito, padrão) ou **Claude Sonnet** (opcional, via API). O foco do projeto não é o chatbot em si, e sim a engenharia em volta dele: **avaliação, guardrails, observabilidade, segurança e custo**.
 
 > ⚠️ **Projeto de portfólio.** Os medicamentos e as bulas deste repositório são **fictícios** (dados sintéticos). Nada aqui é orientação médica e o projeto não tem relação com nenhuma empresa.
 
 ## Rodando na sua máquina
 
-Requisitos: Python 3.11+ e uma chave da API da Anthropic.
+Requisitos: Python 3.11+ e [Ollama](https://ollama.com) instalado (custo zero). Opcional: chave da API da Anthropic para usar o Claude.
 
 ```bash
 git clone <url-do-repositorio>
 cd copiloto-receita
 
+ollama pull llama3.1:8b          # ou outro modelo; veja os seus com `ollama list`
+
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
-cp .env.example .env             # depois edite o .env e preencha ANTHROPIC_API_KEY
+cp .env.example .env             # ajuste OLLAMA_MODEL se usar outro modelo
 uvicorn app.main:app --reload
 ```
+
+Para usar o Claude Sonnet no lugar do Ollama, no `.env`: `LLM_PROVIDER=anthropic` e `ANTHROPIC_API_KEY=...`. Se o Ollama estiver desligado ou o modelo não existir, `/chat` responde 503 com a instrução para resolver.
 
 Abra http://127.0.0.1:8000/docs ou teste pelo terminal:
 
@@ -55,14 +59,14 @@ pergunta ──► guardrail de emergência ──(emergência)──► orienta
             busca BM25 nas bulas ──(score baixo)──► "não encontrei" (sem chamar o modelo)
                   │
                   ▼
-        Claude Sonnet responde só com os trechos, citando [1], [2]...
+        LLM (Ollama ou Claude) responde só com os trechos, citando [1], [2]...
 ```
 
 | Pasta | Conteúdo |
 |---|---|
 | `app/rag/` | Normalização de texto, BM25 feito à mão, chunking por seção, recuperação |
 | `app/service.py` | Fluxo: emergência → recuperação → decisão → geração |
-| `app/llm.py` | Cliente do Claude (a API sobe mesmo sem chave; só o `/chat` exige) |
+| `app/llm.py` | Provedores de LLM (Ollama e Claude) atrás da mesma interface |
 | `prompts/` | Prompt de sistema versionado |
 | `data/leaflets/` | Bulas sintéticas em markdown |
 | `evals/` | Dataset de perguntas com resposta esperada e runner |
@@ -98,5 +102,6 @@ O que a linha de base mostrou, e que é o roteiro da fase 2:
 ## Limitações conhecidas
 
 - A base tem 6 bulas fictícias; não há dados reais de medicamentos.
+- Modelos locais pequenos seguem pior as regras do prompt (citar fontes, não extrapolar) do que o Claude. A qualidade das respostas por provedor será comparada com avaliação na fase 2.
 - O assistente não diagnostica nem indica tratamento por design. Perguntas fora do escopo são encaminhadas a médico ou farmacêutico.
 - O guardrail de emergência usa expressões regulares: é simples, previsível e auditável, mas não cobre todas as formas de descrever uma emergência.

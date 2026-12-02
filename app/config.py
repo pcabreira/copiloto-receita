@@ -17,8 +17,11 @@ ROOT = Path(__file__).resolve().parent.parent
 
 @dataclass(frozen=True)
 class Settings:
+    llm_provider: str  # "ollama" (padrão, local e gratuito) ou "anthropic"
+    ollama_host: str
+    ollama_model: str
     anthropic_api_key: str | None
-    model: str
+    anthropic_model: str
     min_score: float
     top_k: int
     leaflets_dir: Path
@@ -27,8 +30,11 @@ class Settings:
 
 def get_settings() -> Settings:
     return Settings(
+        llm_provider=os.getenv("LLM_PROVIDER", "ollama").lower(),
+        ollama_host=os.getenv("OLLAMA_HOST", "http://localhost:11434").rstrip("/"),
+        ollama_model=os.getenv("OLLAMA_MODEL", "llama3.1:8b"),
         anthropic_api_key=os.getenv("ANTHROPIC_API_KEY") or None,
-        model=os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5"),
+        anthropic_model=os.getenv("ANTHROPIC_MODEL", "claude-sonnet-5-5"),
         min_score=float(os.getenv("MIN_SCORE", "2.0")),
         top_k=int(os.getenv("TOP_K", "4")),
         leaflets_dir=ROOT / "data" / "leaflets",

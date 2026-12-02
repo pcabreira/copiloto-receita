@@ -8,7 +8,7 @@ from __future__ import annotations
 from fastapi import FastAPI, HTTPException
 
 from app.config import get_settings
-from app.llm import ClaudeLLM, LLMNotConfigured
+from app.llm import LLMUnavailable, build_llm
 from app.rag.retriever import Retriever
 from app.schemas import ChatRequest, ChatResponse
 from app.service import ChatService
@@ -25,7 +25,7 @@ def create_app(service: ChatService | None = None) -> FastAPI:
         settings = get_settings()
         service = ChatService(
             Retriever.from_directory(settings.leaflets_dir),
-            ClaudeLLM(settings),
+            build_llm(settings),
             min_score=settings.min_score,
             top_k=settings.top_k,
         )
@@ -38,7 +38,7 @@ def create_app(service: ChatService | None = None) -> FastAPI:
     def chat(request: ChatRequest) -> ChatResponse:
         try:
             return service.answer(request.question)
-        except LLMNotConfigured as exc:
+        except LLMUnavailable as exc:
             raise HTTPException(status_code=503, detail=str(exc)) from exc
 
     return app

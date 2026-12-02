@@ -43,3 +43,7 @@ Resposta:
 **10. Quais são as limitações do projeto e o que você faria com mais tempo?**
 Evidência: `README.md` (seção Limitações)
 Resposta:
+
+**11. Por que dois provedores de LLM (Ollama e Claude) atrás da mesma interface? O que muda para os testes e para o custo?**
+Evidência: `app/llm.py`, `docs/adr/0001-provedor-llm.md`, `tests/test_llm.py`
+Resposta:
