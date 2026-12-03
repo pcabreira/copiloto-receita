@@ -14,6 +14,7 @@ dependencies = [
 [project.optional-dependencies]
 mcp = ["mcp>=1.2"]          # servidor MCP (app/mcp_server.py); aceita mcp 1.x e 2.x
 graph = ["langgraph>=0.2"]  # adaptador LangGraph opcional (app/agent/graph.py)
+train = ["transformers>=4.40", "peft>=0.10"]  # fine-tuning LoRA (training/train_lora.py). Instale o torch com CUDA à parte (ver README)
 dev = [
     "pytest>=8",
     "httpx>=0.27",
@@ -25,7 +26,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["app*", "evals*"]
+include = ["app*", "evals*", "training*"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

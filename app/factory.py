@@ -13,6 +13,7 @@ from app.metrics import Metrics, MeteredLLM, ResponseCache
 from app.rag.retriever import build_retriever
 from app.resilience import CircuitBreaker, FallbackLLM, ResilientLLM
 from app.service import ChatService
+from app.router import build_router
 from app.sessions import SessionStore
 from app.tracing import JsonlSink, Tracer
 from app.tools.catalog import build_catalog
@@ -73,4 +74,6 @@ def build_agent(settings: Settings, service: ChatService) -> Agent:
         limiter=service.limiter,
         metrics=service.metrics,
         tracer=service.tracer,
+        router=build_router(settings, service.llm, sorted({c.drug_id for c in retriever.chunks})),
+        router_min_conf=settings.intent_min_conf,
     )

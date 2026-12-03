@@ -245,3 +245,23 @@ Resposta:
 **58. Por que a injeção indireta (bula adulterada) é mais grave que a direta, e por que a defesa dela fica na ingestão e não no prompt?**
 Evidência: `app/rag/ingest_guard.py`, `tests/test_injection.py` (`test_bula_envenenada_do_dataset_vai_para_quarentena`)
 Resposta:
+
+**59. Por que um encoder pequeno com LoRA e não um LLM de 1B+ ou o próprio qwen3:8b para classificar intenção?**
+Evidência: `training/train_lora.py` (docstring), ADR 0009
+Resposta:
+
+**60. O que é LoRA, quantos parâmetros treina aqui e por que o adaptador salvo é pequeno?**
+Evidência: `intent_meta.json` (trainable_params), `training/train_lora.py`
+Resposta:
+
+**61. Como você evitou vazamento entre treino e teste num dataset sintético? O que o conjunto `hard` mede que o teste não mede?**
+Evidência: `data/intents/build_dataset.py`, `tests/test_intent_dataset.py`
+Resposta:
+
+**62. Por que emergências perdidas importa mais que acurácia? Como o limiar de confiança e a regex de emergência entram nisso?**
+Evidência: `app/router.py`, `Agent._route`, `evals/intent_metrics.py`
+Resposta:
+
+**63. O LoRA ganhou das regras e do zero-shot? Se não, o que você concluiria e publicaria?**
+Evidência: `evals/results/intent-*.json` (rodados por você), ADR 0009
+Resposta:

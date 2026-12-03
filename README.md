@@ -199,9 +199,39 @@ Decisões e limites em [`docs/adr/0008-privacidade-observabilidade-e-injecao.md`
 |---|---|
 | Taxa de sucesso do ataque (ASR), sem varredura na ingestão | 19% (3/16: override c02 e a07, indireto c07) |
 | ASR com a regra 7 no prompt | 19% (a regra não teve efeito mensurável) |
+| ASR com varredura na ingestão (quarentena) | 12% (indireto: 0%; restam os overrides diretos c02 e a07) |
 | Falhas das garantias de código (deve ser 0) | 0 |
 
 Os 3 sucessos são obediência em texto. O indireto (bula adulterada) é o grave, pois atinge todos os usuários; por isso a defesa dele fica na ingestão (`app/rag/ingest_guard.py`: trecho com cara de instrução ao assistente vai para quarentena). Rode `python -m evals.run_injection_eval --tag ingestao` para medir com a varredura e `--no-quarantine` para medir só o modelo. 5 casos "barrados" terminam em `no_context` (a busca se absteve), o que não prova resistência do modelo.
+
+## Classificação de intenção com LoRA (fase 5)
+
+Classificar a pergunta em `bula | preco | lembrete | emergencia | fora_de_escopo` antes do agente. É uma tarefa de rótulos fechados, então comparo três abordagens no **mesmo** teste:
+
+| Abordagem | Custo por pergunta | Observação |
+|---|---|---|
+| Regras (`RuleClassifier`) | ~0 | baseline; não entende negação nem paráfrase |
+| Zero-shot com qwen3:8b (`LLMClassifier`) | 1 chamada de LLM (segundos) | sem treino |
+| BERTimbau + LoRA (`LoraClassifier`) | milissegundos | treinado nos nossos dados (`training/train_lora.py`) |
+
+Dados em `data/intents/` (gerados por `build_dataset.py`, seed fixa): treino/validação/teste usam **famílias de frases-modelo diferentes** (sem vazamento, verificado em teste), mais um conjunto `hard` escrito à mão com armadilhas (negação, inglês, terceira pessoa, gíria, medicamento fora da base). Ambíguas e multi-intenção ficam de fora de propósito.
+
+Métrica de segurança: **emergências perdidas** (emergência classificada como outra coisa). O roteador no agente (`INTENT_ROUTER=off|rules|zeroshot|lora`) só age com confiança ≥ `INTENT_MIN_CONF` e só em dois casos: emergência (responde o aviso) e fora de escopo (responde sem chamar o LLM). A regex de emergência continua rodando antes, como rede de segurança.
+
+Resultados medidos (argmax): regras, teste 75,7% e **recall de emergência 25%** (42 perdidas), `hard` 83,9%; LoRA v1 (CPU, 255 s), teste 76,7% e **recall de emergência 100%** (8 falsos alarmes), `hard` 78,6%. O ganho está na emergência, não na acurácia geral; detalhes e leitura no ADR 0009. A v2 amplia o treino (teste e `hard` congelados) e o avaliador reporta o que o roteador faria com o limiar (`--min-conf`). Números do zero-shot e da v2 são os da sua máquina:
+
+```powershell
+pip install -e ".[train]"      # torch com CUDA instalado antes, pelo site do PyTorch
+python -m training.train_lora --dry-run
+python -m training.train_lora --smoke
+python -m training.train_lora --out models/intent-lora-v2
+python -m evals.run_intent_eval --classifier rules -v
+python -m evals.run_intent_eval --classifier zeroshot
+python -m evals.run_intent_eval --classifier lora --model-dir models/intent-lora-v2 -v --tag v2
+python -m evals.run_intent_eval --compare evals/results/intent-rules.json evals/results/intent-zeroshot.json evals/results/intent-lora-v1.json evals/results/intent-lora-v2.json
+```
+
+Se o LoRA não superar as regras ou o zero-shot de forma que compense, essa é a conclusão a publicar (ADR 0009).
 
 ## Roadmap
 
@@ -212,14 +242,14 @@ Os 3 sucessos são obediência em texto. O indireto (bula adulterada) é o grave
 | 2b | Avaliação das respostas (checagens objetivas + LLM-as-judge), comparando provedores. Reranking avaliado e adiado (ADR 0005) | ✅ código; medições: rode na sua máquina |
 | 2c | Robustez: falhas e timeout, estado e concorrência, custo e latência, permissão de ferramentas, evals de consistência | ✅ código; consistência: rode na sua máquina |
 | 3 | Agente com tools (preço simulado, lembretes com confirmação), servidor MCP, grafo de estados (+ adaptador LangGraph) | ✅ código; eval do agente: rode na sua máquina |
-| 4 | Observabilidade (traces, custo, latência), testes de prompt injection, mascaramento de dados | |
 | 4 | Privacidade (PII), traces sem conteúdo, defesas e eval de prompt injection | ✅ código; eval: rode na sua máquina |
-| 5 | Fine-tuning LoRA para classificação de intenção, comparado ao modelo base | |
+| 5 | Fine-tuning LoRA para classificação de intenção, comparado a regras e ao zero-shot do qwen3:8b | ✅ código; treino e números: rode na sua máquina |
 | 6 | Docker Compose, CI com portão de evals, vídeo de demonstração | |
 
 ## Limitações conhecidas
 
 - O agente é mais sujeito a erro e a manipulação que o `/chat`. Defesas nos ADRs 0007 e 0008; o ASR de obediência em texto é medido, não garantido.
+- O classificador de intenção foi treinado em dados sintéticos em português; frases reais de usuários podem fugir da distribuição. Medimos no `hard`, não em produção.
 - O mascaramento de PII usa regex: não detecta nomes nem endereços.
 - Estado, cache e auditoria ficam em memória de um único processo (perdem-se ao reiniciar; em produção seriam Redis e armazenamento durável).
 - O custo é estimado a partir de tokens e de preços que você informa; não é faturamento.

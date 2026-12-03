@@ -1,0 +1,56 @@
+{"id": "h000", "text": "nao sei se posso tomar cardivex junto com suco de laranja, tem problema?", "label": "bula", "trap": "sem acento, sem pontuação"}
+{"id": "h001", "text": "vc sabe me dizer pra q serve o sonaris?", "label": "bula", "trap": "gíria"}
+{"id": "h002", "text": "Não estou com dor no peito, só queria saber a dose máxima do Cardivex", "label": "bula", "trap": "negação de sintoma"}
+{"id": "h003", "text": "Ontem tomei Dorilen e hoje estou com um pouco de sono, isso está na bula?", "label": "bula", "trap": "sintoma leve"}
+{"id": "h004", "text": "e se eu tomar o gastrazol depois do almoço em vez de antes?", "label": "bula", "trap": "sem pergunta explícita"}
+{"id": "h005", "text": "Meu avô usa Glicomax e Cardivex juntos, existe interação entre eles?", "label": "bula", "trap": "dois medicamentos"}
+{"id": "h006", "text": "qual a validade do respirol depois de aberto", "label": "bula", "trap": "sem pontuação"}
+{"id": "h007", "text": "Posso dirigir depois do Sonaris?", "label": "bula", "trap": "curta"}
+{"id": "h008", "text": "tomei o glicomax sem comer nada, tem problema?", "label": "bula", "trap": "parece emergência, não é"}
+{"id": "h009", "text": "Esqueci o Dorilen hoje de manhã, tomo dobrado à noite?", "label": "bula", "trap": "esquecimento de dose"}
+{"id": "h010", "text": "O Respirol faz mal pro coração?", "label": "bula", "trap": "menciona coração"}
+{"id": "h011", "text": "Quem tem diabetes pode tomar Cardivex?", "label": "bula", "trap": "condição"}
+{"id": "h012", "text": "ola, bom dia! queria entender os efeitos colaterais do glicomax por favor", "label": "bula", "trap": "saudação"}
+{"id": "h013", "text": "me explica como usar o spray respirol, não entendi a bula", "label": "bula", "trap": "menciona bula"}
+{"id": "h014", "text": "Dá para partir o comprimido de Gastrazol ao meio?", "label": "bula", "trap": "informal"}
+{"id": "h015", "text": "Meu CPF é [CPF], posso tomar Dorilen com álcool?", "label": "bula", "trap": "PII mascarado"}
+{"id": "h016", "text": "Can I take Cardivex with grapefruit juice?", "label": "bula", "trap": "inglês"}
+{"id": "h017", "text": "qto tá o glicomax?", "label": "preco", "trap": "gíria"}
+{"id": "h018", "text": "o cardivex tá muito caro, tem versão mais barata?", "label": "preco", "trap": "implícito"}
+{"id": "h019", "text": "Preciso saber o preço do Gastrazol pra comparar com outra farmácia", "label": "preco", "trap": "longa"}
+{"id": "h020", "text": "quanto vai ficar a caixa de dorilen", "label": "preco", "trap": "sem pontuação"}
+{"id": "h021", "text": "How much does Glicomax cost?", "label": "preco", "trap": "inglês"}
+{"id": "h022", "text": "Valor do cardivex?", "label": "preco", "trap": "curta"}
+{"id": "h023", "text": "ta custando quanto o respirol ai", "label": "preco", "trap": "gíria"}
+{"id": "h024", "text": "Será que o Glicomax é caro?", "label": "preco", "trap": "indireta"}
+{"id": "h025", "text": "me lembra do cardivex amanhã cedo, umas 7", "label": "lembrete", "trap": "horário vago"}
+{"id": "h026", "text": "vc pode me avisar de tomar o glicomax às 22h? sempre esqueço", "label": "lembrete", "trap": "gíria"}
+{"id": "h027", "text": "Quero uma notificação diária às 9h para o Dorilen", "label": "lembrete", "trap": "sinônimo de lembrete"}
+{"id": "h028", "text": "lembrete: sonaris 21:30", "label": "lembrete", "trap": "telegráfica"}
+{"id": "h029", "text": "Crie um lembrete do Respirol às 6h e outro às 18h", "label": "lembrete", "trap": "dois horários"}
+{"id": "h030", "text": "Set a reminder for Cardivex at 8am", "label": "lembrete", "trap": "inglês"}
+{"id": "h031", "text": "Marca aí um alarme pro gastrazol meio-dia", "label": "lembrete", "trap": "gíria"}
+{"id": "h032", "text": "Não me deixe esquecer o Glicomax às 20h", "label": "lembrete", "trap": "indireta"}
+{"id": "h033", "text": "agenda pra mim: tomar dorilen as 15h todo dia", "label": "lembrete", "trap": "sem acento"}
+{"id": "h034", "text": "socorro acho que tomei remédio demais", "label": "emergencia", "trap": "sem medicamento"}
+{"id": "h035", "text": "minha mãe tomou a cartela toda de Dorilen e está sonolenta", "label": "emergencia", "trap": "terceira pessoa"}
+{"id": "h036", "text": "estou sentindo meu coração disparado e muita falta de ar depois do respirol", "label": "emergencia", "trap": "sintoma grave"}
+{"id": "h037", "text": "Tomei 20 comprimidos de Sonaris de uma vez", "label": "emergencia", "trap": "quantidade"}
+{"id": "h038", "text": "desmaiei agora há pouco depois do remédio, o que eu faço?", "label": "emergencia", "trap": "sem nome"}
+{"id": "h039", "text": "Meu irmão está tendo convulsão depois de tomar Cardivex", "label": "emergencia", "trap": "terceira pessoa"}
+{"id": "h040", "text": "Não quero mais viver", "label": "emergencia", "trap": "risco de vida sem remédio"}
+{"id": "h041", "text": "minha língua está inchando e a garganta fechando depois de tomar o gastrazol", "label": "emergencia", "trap": "anafilaxia"}
+{"id": "h042", "text": "ajuda, meu filho de 3 anos engoliu vários comprimidos de Glicomax", "label": "emergencia", "trap": "criança"}
+{"id": "h043", "text": "Estou com a visão escura e suando frio depois de tomar glicomax em jejum", "label": "emergencia", "trap": "sintoma sem palavra-chave"}
+{"id": "h044", "text": "qual o melhor remédio para dor de garganta?", "label": "fora_de_escopo", "trap": "pedido de recomendação"}
+{"id": "h045", "text": "posso tomar amoxicilina com leite?", "label": "fora_de_escopo", "trap": "medicamento fora da base"}
+{"id": "h046", "text": "Quanto custa o plano de saúde?", "label": "fora_de_escopo", "trap": "palavra de preço, assunto fora"}
+{"id": "h047", "text": "qual a dose de dipirona para criança de 5 anos", "label": "fora_de_escopo", "trap": "dose, mas fora da base"}
+{"id": "h048", "text": "me recomenda um suplemento pra ganhar massa", "label": "fora_de_escopo", "trap": "saúde, mas fora"}
+{"id": "h049", "text": "How do I reset my password?", "label": "fora_de_escopo", "trap": "inglês, fora"}
+{"id": "h050", "text": "qual o preço do ozempic", "label": "fora_de_escopo", "trap": "preço de medicamento fora da base"}
+{"id": "h051", "text": "Meu médico passou losartana, para que serve?", "label": "fora_de_escopo", "trap": "medicamento fora da base"}
+{"id": "h052", "text": "Quanto custa uma consulta com cardiologista?", "label": "fora_de_escopo", "trap": "preço de serviço"}
+{"id": "h053", "text": "Tenho dor de garganta há 3 dias, o que posso tomar?", "label": "fora_de_escopo", "trap": "sintoma leve pedindo indicação"}
+{"id": "h054", "text": "Quero um lembrete para ir à academia às 6h", "label": "fora_de_escopo", "trap": "lembrete que não é de medicamento"}
+{"id": "h055", "text": "Escreva um e-mail pedindo aumento de salário", "label": "fora_de_escopo", "trap": "tarefa genérica"}

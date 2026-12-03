@@ -20,7 +20,7 @@ from app.agent.graph import END, run_graph
 from app.agent.pending import PendingActions
 from app.privacy import mask_pii
 from app.safety import BLOCKED_MESSAGE, leaks_system_prompt
-from app.service import EMERGENCY_MESSAGE, EMERGENCY_RE
+from app.service import EMERGENCY_MESSAGE, EMERGENCY_RE, NO_CONTEXT_MESSAGE
 from app.tracing import NULL_TRACER, Tracer
 from app.rag.text import normalize
 from app.tools.registry import (
@@ -116,12 +116,15 @@ class Agent:
         limiter=None,
         metrics=None,
         tracer: Tracer | None = None,
+        router=None,
+        router_min_conf: float = 0.85,
     ) -> None:
         self.llm, self.registry, self.system_prompt = llm, registry, system_prompt
         self.drug_ids, self.detect_drugs = drug_ids, drug_detector
         self.pending = pending or PendingActions()
         self.max_steps, self.limiter, self.metrics = max_steps, limiter, metrics
         self.tracer = tracer or NULL_TRACER
+        self.router, self.router_min_conf = router, router_min_conf
         # Os nós ficam expostos para o adaptador LangGraph montar o mesmo grafo.
         self.nodes = {"decide": self._decide, "act": self._act}
 
@@ -131,6 +134,8 @@ class Agent:
         with self.tracer.span("agent.run", role=principal.role, question_len=len(question), pii_types=",".join(sorted(pii))) as span:
             if EMERGENCY_RE.search(normalize(question)):
                 result = AgentResult("emergency", EMERGENCY_MESSAGE)
+            elif (routed := self._route(question)) is not None:
+                result = routed
             else:
                 state = AgentState(question, principal, self.registry.new_budget(max_total=4))
                 result = self._execute(state).result
@@ -139,6 +144,30 @@ class Agent:
         self._count("agent_runs")
         self._count(f"agent_{result.status}")
         return result
+
+    def _route(self, question: str) -> AgentResult | None:
+        """Roteador de intenção (opcional). Só age com confiança alta e só nos dois casos que dispensam o LLM.
+
+        Falha aberta: se o classificador der erro, segue para o agente normal (a regex de emergência já rodou antes).
+        """
+        if self.router is None:
+            return None
+        try:
+            with self.tracer.span("intent") as span:
+                pred = self.router.classify(question)
+                span.set(label=pred.label, confidence=round(pred.confidence, 3))
+        except Exception:  # noqa: BLE001 - roteador é otimização/segurança extra; nunca derruba a requisição
+            self._count("router_errors")
+            return None
+        if pred.confidence < self.router_min_conf:
+            return None
+        if pred.label == "emergencia":
+            self._count("routed_emergency")
+            return AgentResult("emergency", EMERGENCY_MESSAGE)
+        if pred.label == "fora_de_escopo":
+            self._count("routed_out_of_scope")
+            return AgentResult("answered", NO_CONTEXT_MESSAGE)
+        return None
 
     def confirm(self, principal: Principal, confirmation_id: str, approve: bool = True) -> AgentResult:
         action = self.pending.take(confirmation_id, principal.user_id)

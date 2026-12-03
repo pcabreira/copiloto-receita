@@ -56,6 +56,10 @@ class Settings:
     max_sessions: int
     # --- observabilidade ---
     trace_file: str | None  # JSONL de spans; vazio = sem arquivo
+    # --- roteador de intenção ---
+    intent_router: str  # off | rules | zeroshot | lora
+    intent_model_dir: str
+    intent_min_conf: float
     # --- agente e MCP ---
     agent_max_steps: int
     pending_ttl_s: float
@@ -98,6 +102,9 @@ def get_settings() -> Settings:
         session_ttl_s=float(os.getenv("SESSION_TTL_S", "1800")),
         max_sessions=int(os.getenv("MAX_SESSIONS", "1000")),
         trace_file=os.getenv("TRACE_FILE") or None,
+        intent_router=os.getenv("INTENT_ROUTER", "off").lower(),
+        intent_model_dir=os.getenv("INTENT_MODEL_DIR", "models/intent-lora"),
+        intent_min_conf=float(os.getenv("INTENT_MIN_CONF", "0.85")),
         agent_max_steps=int(os.getenv("AGENT_MAX_STEPS", "5")),
         pending_ttl_s=float(os.getenv("PENDING_TTL_S", "300")),
         agent_users_json=os.getenv("AGENT_USERS") or None,

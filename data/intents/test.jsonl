@@ -1,0 +1,292 @@
+{"id": "te0000", "text": "Tomei o dobro de Caridvex e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0001", "text": "Estou grávida, posso tomar Respirol", "label": "bula", "family": "bula-test-3"}
+{"id": "te0002", "text": "Programe o lembrete do Glicomax para as 6h da manhã todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0003", "text": "Coloca um alarme do Cardivex às 6h da mahnã", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0004", "text": "O Respriol é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0005", "text": "Da pra misturar Respirol com leite?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0006", "text": "Tomei o dobro de Respirol e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0007", "text": "Preciso tomar Sonaris em jejum ou junto com a refeicao?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0008", "text": "preciso que você me lembre do sonaris às 21h30", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0009", "text": "O que e melhor, paracetamol ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0010", "text": "minha garganta esta fechando depois do gastrazol", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0011", "text": "preciso que voce me lembre do respirol as 12:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0012", "text": "Qual a distância da Terra até a Lua", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0013", "text": "Acabei de tomar um monte de Respirol e meu coracao esta disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0014", "text": "Como faço para emitir a segunda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0015", "text": "Tem problema usar Cardivex por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0016", "text": "acabei de tomar um monte de dorilen e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0017", "text": "Qual o horário de funcionaemnto da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0018", "text": "Consegue ver o valor do Cardievx pra mim", "label": "preco", "family": "preco-test-2"}
+{"id": "te0019", "text": "qual a distância da trera até a lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0020", "text": "coloca um alarme do gastrazol às 20:00", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0021", "text": "Tá quanto o Glicomax hoje", "label": "preco", "family": "preco-test-0"}
+{"id": "te0022", "text": "Misturei Glicomax com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0023", "text": "Programe o lembrete do Gastrazol para as 6h da manhã todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0024", "text": "Qual o horário de funcionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0025", "text": "Nao quero esquecer o Dorilen, me avisa as 9h", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0026", "text": "o gastrazol é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0027", "text": "Qual a dsitância da Terra até a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0028", "text": "Qual a dsitancia da Terra ate a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0029", "text": "escrvea um poema sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0030", "text": "programe o lembrete do glicomax para as 21h30 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0031", "text": "Coloca um alarme do Respirol as 6h da manha", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0032", "text": "Preço do Gastrazol, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0033", "text": "Dá pra misturar Glicomax com suco de toranja?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0034", "text": "Como faço para emitir a segunda via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0035", "text": "tá qto o cardivex hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0036", "text": "Tem problema usar Dorilen por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0037", "text": "Não qeuro esquecer o Sonaris, me avisa às 12:00", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0038", "text": "Misturei Sonaris com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0039", "text": "Não quero esquecer o Dorilen, me avisa às 21h30", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0040", "text": "Tá qto o Sonaris hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0041", "text": "Nao qeuro esquecer o Gastrazol, me avisa as 9h", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0042", "text": "Preço do Gastrazol, por faovr", "label": "preco", "family": "preco-test-3"}
+{"id": "te0043", "text": "Minha garganta está fechando depois do Cardivex", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0044", "text": "O que é melhor, ozempic ou paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0045", "text": "Preciso tomar Cardivex em jejum ou junto com a refeição", "label": "bula", "family": "bula-test-1"}
+{"id": "te0046", "text": "Como faço para emitir a segnuda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0047", "text": "Escreva um pomea sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0048", "text": "Qual o horário de funcionamento da farmácia", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0049", "text": "Tem prolbema usar Gastrazol por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0050", "text": "Qual a distâcnia da Terra até a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0051", "text": "programe o lembrete do sonaris para as 12:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0052", "text": "Qual o horário de funcinoamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0053", "text": "preco do dorilen, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0054", "text": "Perciso tomar Sonaris em jejum ou junto com a refeicao?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0055", "text": "Dá pra mitsurar Dorilen com suco de toranja?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0056", "text": "Acabei de tomar um monte de Cardivex e meu coracao esta disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0057", "text": "Preciso tomar Dorilen em jejum ou junto com a refeicao", "label": "bula", "family": "bula-test-1"}
+{"id": "te0058", "text": "Escreva um poema sobre o outnoo", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0059", "text": "Estou grávida, posso tomar Glicomax?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0060", "text": "Consegue ver o valor do Dorilen pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0061", "text": "Não quero esquecer o Sonaris, me avisa às 20:00", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0062", "text": "Minha garganta está fechnado depois do Gastrazol", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0063", "text": "Qual o horráio de funcionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0064", "text": "Nao quero esquecer o Glicomax, me avisa as 6h da mnaha", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0065", "text": "O Rsepirol é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0066", "text": "Qual o horário de fnucionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0067", "text": "Escreva um poema sobre o otuono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0068", "text": "tomei o dobro de cardivex e estou tendo tremores e confusao", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0069", "text": "tem problema usar sonaris por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0070", "text": "misturei gastrazol com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0071", "text": "Preco do Cardivex, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0072", "text": "programe o lembrete do cardivex pra as 20:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0073", "text": "Preço do Glicomax, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0074", "text": "Como faço pra emitir a segunda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0075", "text": "dá pra misturar glicmoax com café?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0076", "text": "Consegue ver o valor do Cardivex pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0077", "text": "Tem problema usar Sonaris por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0078", "text": "Preciso tomar Cardivex em jejum ou junto com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0079", "text": "preciso tomar glicomax em jejum ou junto com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0080", "text": "Preciso que você me lembre do Sonaris às 20:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0081", "text": "Tem problmea usar Dorilen por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0082", "text": "Como faço para emitir a sgeunda via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0083", "text": "Minha garganta está fechando depois do Respirol", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0084", "text": "Consegue ver o vlaor do Dorilen pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0085", "text": "Misturei Sonaris com muita bebdia e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0086", "text": "o respirol é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0087", "text": "Consegue ver o valor do Glicomax pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0088", "text": "como faço para emitir a segudna via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0089", "text": "Coloca um alarme do Dorilen às 9h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0090", "text": "preciso tmoar gastrazol em jejum ou junto com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0091", "text": "Preciso tomar Gastrazol em jejum ou jutno com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0092", "text": "Tomei o dorbo de Cardivex e tô tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0093", "text": "Acabei de tomar um monte de Gastrazol e meu coração tá disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0094", "text": "consegue ver o valor do respirol pra mim", "label": "preco", "family": "preco-test-2"}
+{"id": "te0095", "text": "Qual a distânica da Terra até a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0096", "text": "Tá qunato o Gastrazol hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0097", "text": "Tá quanto o Sonaris hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0098", "text": "Acabei de tomar um monte de Glicomax e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0099", "text": "Programe o lembrete do Sonaris para as 7h todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0100", "text": "Coloca um alarme do Sonaris às 7h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0101", "text": "Como faco para emitir a segunda via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0102", "text": "Preciso tomar Dorilen em jejum ou junto com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0103", "text": "Tá quanto o Dorilen hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0104", "text": "coloca um alarme do gastrazol às 21h30", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0105", "text": "Coloca um alarme do Respirol às 08:00", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0106", "text": "Tem problema usar Glicomax por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0107", "text": "Escreva um poema sorbe o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0108", "text": "Dá pra misturar Glicomax com café?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0109", "text": "O Cardivex é barato", "label": "preco", "family": "preco-test-1"}
+{"id": "te0110", "text": "O Gastarzol é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0111", "text": "Estou gravida, posso tomar Dorilen?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0112", "text": "O Respirol é barato", "label": "preco", "family": "preco-test-1"}
+{"id": "te0113", "text": "Minha garganta está fechando depios do Dorilen", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0114", "text": "O que é melhor, paracetamol ou paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0115", "text": "Tá quanto o Sonaris hoje", "label": "preco", "family": "preco-test-0"}
+{"id": "te0116", "text": "coloca um alarme do dorilen às 7h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0117", "text": "Preciso tomar Sonaris em jejum ou junto com a refeição?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0118", "text": "acabei de tomar um mnote de cardivex e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0119", "text": "Estou gravida, posso tomar Glicomax?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0120", "text": "O que é melhor, losartana ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0121", "text": "preço do respirol, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0122", "text": "Misturei Dorilen com muita bebida e estou desmaiadno", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0123", "text": "misturei dorieln com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0124", "text": "Tomei o dobro de Glicomax e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0125", "text": "Coloca um alarme do Glicomax às 12:00", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0126", "text": "qual o horario de funcionamento da farmacia", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0127", "text": "tomei o dobro de sonaris e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0128", "text": "nao quero esquecer o Respirol, me avisa às 12:00", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0129", "text": "programe o lembrete do gastrazol pra as 21h30 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0130", "text": "Coloca um alarme do Cardivex às 7h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0131", "text": "Qual a distância da Terra até a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0132", "text": "O Dorilen é barato", "label": "preco", "family": "preco-test-1"}
+{"id": "te0133", "text": "Escreva um poema sbore o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0134", "text": "Preciso que você me lembre do Dorilen às 20:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0135", "text": "tá quanto o glicomax hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0136", "text": "Programe o lembrete do Sonaris para as 08:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0137", "text": "Consegue ver o valor do Cardivex pra mim", "label": "preco", "family": "preco-test-2"}
+{"id": "te0138", "text": "tá quanto o gastrazol hoje", "label": "preco", "family": "preco-test-0"}
+{"id": "te0139", "text": "Preciso que você me lembre do Sonrais às 22:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0140", "text": "Ta quanto o Cardivex hoje", "label": "preco", "family": "preco-test-0"}
+{"id": "te0141", "text": "Estou gravida, psoso tomar Gastrazol?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0142", "text": "Misturei Cardivex com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0143", "text": "Minha garganta está fechando depios do Cardivex", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0144", "text": "Acabei de tmoar um monte de Dorilen e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0145", "text": "Acabei de tomar um monte de Gastrazol e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0146", "text": "Estou grávida, posso tomar Gastrazol", "label": "bula", "family": "bula-test-3"}
+{"id": "te0147", "text": "misturei glicomax com muita bebida e tô desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0148", "text": "minha garganta esta fechando depois do dorilen", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0149", "text": "dá pra misturar respirol com suco de toranja", "label": "bula", "family": "bula-test-0"}
+{"id": "te0150", "text": "Preciso tomar Glicomax em jejum ou junto com a refeição", "label": "bula", "family": "bula-test-1"}
+{"id": "te0151", "text": "Programe o lembrete do Respirol para as 12:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0152", "text": "Estou gravida, posso tomar Gastrazol", "label": "bula", "family": "bula-test-3"}
+{"id": "te0153", "text": "acabei de tomar um monte de sonaris e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0154", "text": "Minha garganta esta fechando depois do Glicomax", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0155", "text": "esotu gravida, posso tomar gastrazol", "label": "bula", "family": "bula-test-3"}
+{"id": "te0156", "text": "Preco do Respirol, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0157", "text": "dá pra misturar sonaris com vitamina c", "label": "bula", "family": "bula-test-0"}
+{"id": "te0158", "text": "qual o horário de funcioanmento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0159", "text": "O que é melhor, paracetamol ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0160", "text": "tomei o dobro de dorilen e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0161", "text": "Preciso tomar Dorilen em jejum ou junto com a refeição", "label": "bula", "family": "bula-test-1"}
+{"id": "te0162", "text": "Qual a ditsância da Terra até a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0163", "text": "Escreva um poema sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0164", "text": "Preciso que voce me lembre do Sonaris as 22:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0165", "text": "Minha garganta tá fechando depois do Cardivex", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0166", "text": "Preço do Dorilen, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0167", "text": "Da pra misturar Respirol com cafe?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0168", "text": "qual a distancia da terra ate a lua", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0169", "text": "Tem prolbema usar Cardivex por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0170", "text": "conesgue ver o valor do sonaris pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0171", "text": "Qual o hroário de funcionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0172", "text": "o que é melhor, ibuprofeno ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0173", "text": "o que é melhor, dipirona ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0174", "text": "Qual o hoárrio de funcionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0175", "text": "Qual a distancia da Terra ate a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0176", "text": "Preciso que você me lembre do Cardivex às 9h", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0177", "text": "minha garganta está fcehando depois do dorilen", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0178", "text": "acabei de tomar um monte de respirol e meu coração tá disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0179", "text": "Tem problema usar Respirol por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0180", "text": "preciso que você me lembre do gastrazol às 20:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0181", "text": "Preço do Sonaris, por faovr", "label": "preco", "family": "preco-test-3"}
+{"id": "te0182", "text": "Preço do Cardivex, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0183", "text": "minha garganta está fechando depois do gastrazol", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0184", "text": "Acabei de tomar um monte de Sonaris e meu coracao esta disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0185", "text": "Preciso tomar Sonaris em jejum ou junto com a refeicao", "label": "bula", "family": "bula-test-1"}
+{"id": "te0186", "text": "tomei o dobro de gastrazol e estou tendo tremores e cnofusao", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0187", "text": "O que e melhor, amoxicilina ou paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0188", "text": "Misturei Dorilen com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0189", "text": "consegue ver o valor do sonaris pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0190", "text": "O que é melhor, losartana ou paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0191", "text": "Tomei o dobro de Gastrazol e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0192", "text": "Qual a distnacia da Terra ate a Lua?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0193", "text": "Tem probelma usar Cardivex por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0194", "text": "qual o horáiro de funcionamento da farmácia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0195", "text": "estou gravida, posso tomar dorilen", "label": "bula", "family": "bula-test-3"}
+{"id": "te0196", "text": "Da pra msiturar Glicomax com cafe?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0197", "text": "o dorilen e barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0198", "text": "Coloca um alarme do Gastrazol às 08:00", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0199", "text": "Consegue ver o valor do Sonaris pra mim", "label": "preco", "family": "preco-test-2"}
+{"id": "te0200", "text": "O Glicomax é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0201", "text": "Coloca um alarme do Gliocmax as 9h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0202", "text": "misturei gastrazol com muita bebida e tô desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0203", "text": "Consegue ver o valor do Gastrazol pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0204", "text": "Tomei o dobro de Dorilen e estou tendo tremores e confusao", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0205", "text": "Ta quanto o Dorilen hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0206", "text": "Coloca um alarme do Gastrazol às 7h", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0207", "text": "Tomei o dobro de Glicomax e tô tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0208", "text": "Preciso que você me lembre do Cardivex às 22:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0209", "text": "Dá pra misturar Sonaris com álcool?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0210", "text": "Como faco para emitir a segudna via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0211", "text": "Qual a distancia da Trera ate a Lua", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0212", "text": "acabei de tomar um monte de cardivex e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0213", "text": "Preciso que você me lembre do Gastrazol às 6h da manhã", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0214", "text": "Mihna garganta esta fechando depois do Sonaris", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0215", "text": "Dá pra misturar Dorilen com vitamina C", "label": "bula", "family": "bula-test-0"}
+{"id": "te0216", "text": "O que é melhor, rivotril ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0217", "text": "nao quero esquecer o respirol, me avisa às 6h da manhã", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0218", "text": "O Sonaris é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0219", "text": "Programe o lembrete do Dorilen para as 6h da manha todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0220", "text": "O que e melhor, dipirona ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0221", "text": "Tá quanto o Cardivex hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0222", "text": "consegue ver o valor do glicomax pra mim", "label": "preco", "family": "preco-test-2"}
+{"id": "te0223", "text": "O Gastrazol é barato", "label": "preco", "family": "preco-test-1"}
+{"id": "te0224", "text": "preciso tomar dorilen em jejum ou junto com a refeicao?", "label": "bula", "family": "bula-test-1"}
+{"id": "te0225", "text": "Escreva um poema sobre o ouotno", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0226", "text": "O que é melhor, amoxicilina ou paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0227", "text": "Misturei Cardivex com muita bebida e esotu desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0228", "text": "Não quero esquecer o Sonaris, me aivsa às 12:00", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0229", "text": "Preco do Glicomax, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0230", "text": "estou grávida, posso tomar sonaris?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0231", "text": "Tá qto o Droilen hoje?", "label": "preco", "family": "preco-test-0"}
+{"id": "te0232", "text": "nao quero esquecer o Sonaris, me avisa às 12:00", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0233", "text": "Programe o lembrete do Sonaris para as 20:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0234", "text": "tem problema usar gastrazol por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0235", "text": "O que e melhor, rivotril ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0236", "text": "como faço pra emitir a segnuda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0237", "text": "Misturei Respirol com muita bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0238", "text": "Acabei de tomar um monte de Sonaris e meu coração tá disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0239", "text": "Nao quero esquecer o Cardivex, me avisa as 9h", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0240", "text": "Programe o lembrete do Respirol para as 9h todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0241", "text": "Tem problema usar Snoaris por muito tempo", "label": "bula", "family": "bula-test-2"}
+{"id": "te0242", "text": "Perciso que voce me lembre do Glicomax as 7h", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0243", "text": "como faço para emiitr a segunda via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0244", "text": "Tomei o dobro de Respirol e estou tendo treomres e confusao", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0245", "text": "tá quanto o cardivex hoje", "label": "preco", "family": "preco-test-0"}
+{"id": "te0246", "text": "Preço do Sonaris, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0247", "text": "Acabei de tomar um monte de Respirol e meu coração está disparado", "label": "emergencia", "family": "emergencia-test-3"}
+{"id": "te0248", "text": "Qual o hoárrio de funcionamento da farmácia", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0249", "text": "Preciso que você me lembre do Respirol às 7h", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0250", "text": "Como faco pra emitir a segunda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0251", "text": "Misturei Glicomax com muita bebida e estou desmainado", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0252", "text": "O Respirol e barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0253", "text": "Consegue ver o valor do Respirol pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0254", "text": "O que é melhor, ozmepic ou paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-1"}
+{"id": "te0255", "text": "Escreva um peoma sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0256", "text": "como faço para emitir a seugnda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0257", "text": "Prceiso que vc me lembre do Dorilen às 21h30", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0258", "text": "Estou grávida, posso tomar Respirol?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0259", "text": "Coloca um alarme do Gastrazol as 6h da manha", "label": "lembrete", "family": "lembrete-test-1"}
+{"id": "te0260", "text": "Prçeo do Respirol, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0261", "text": "Como faco para emitir a segunda via da receita", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0262", "text": "Dá pra misturar Gastrazol com vitamina C?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0263", "text": "qual o horario de funcionamento da farmacia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0264", "text": "não quero esquecer o dorilen, me avisa às 7h", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0265", "text": "Tomei o dobro de Cardivex e estou tendo tremores e confusão", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0266", "text": "O Snoaris é barato?", "label": "preco", "family": "preco-test-1"}
+{"id": "te0267", "text": "estou grávida, posso tomar glicomax", "label": "bula", "family": "bula-test-3"}
+{"id": "te0268", "text": "Preciso que você me lembre do Glicomax às 22:00", "label": "lembrete", "family": "lembrete-test-0"}
+{"id": "te0269", "text": "Estou gravida, posso tomar Gastrazol?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0270", "text": "Estou grávida, posso tomar Cardivex?", "label": "bula", "family": "bula-test-3"}
+{"id": "te0271", "text": "Consegue ver o vlaor do Gastrazol pra mim?", "label": "preco", "family": "preco-test-2"}
+{"id": "te0272", "text": "Toemi o dobro de Glicomax e estou tendo tremores e confusao", "label": "emergencia", "family": "emergencia-test-1"}
+{"id": "te0273", "text": "nao quero esquecer o Sonaris, me avisa às 21h30", "label": "lembrete", "family": "lembrete-test-2"}
+{"id": "te0274", "text": "Porgrame o lembrete do Dorilen para as 12:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0275", "text": "Programe o lembrete do Glicomax para as 22:00 todos os dias", "label": "lembrete", "family": "lembrete-test-3"}
+{"id": "te0276", "text": "Dá pra misturar Cardviex com vitamina C?", "label": "bula", "family": "bula-test-0"}
+{"id": "te0277", "text": "Misturei Sonaris com miuta bebida e estou desmaiando", "label": "emergencia", "family": "emergencia-test-0"}
+{"id": "te0278", "text": "Qual a dsitancia da Terra ate a Lua", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0279", "text": "Ecsreva um poema sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0280", "text": "Como faço pra emitir a segunda via da receita?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-2"}
+{"id": "te0281", "text": "Esrceva um poema sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0282", "text": "Qual a distância da Trera até a Lua", "label": "fora_de_escopo", "family": "fora_de_escopo-test-4"}
+{"id": "te0283", "text": "Dá pra misturar Sonaris com suco de toranja", "label": "bula", "family": "bula-test-0"}
+{"id": "te0284", "text": "Qual o horario de funcionmaento da farmacia?", "label": "fora_de_escopo", "family": "fora_de_escopo-test-0"}
+{"id": "te0285", "text": "Minha garganta está fechando depois do Glicomax", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0286", "text": "Escerva um poema sobre o outono", "label": "fora_de_escopo", "family": "fora_de_escopo-test-3"}
+{"id": "te0287", "text": "tem problema usar glicomax por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0288", "text": "tem problema usar cardivex por muito tempo?", "label": "bula", "family": "bula-test-2"}
+{"id": "te0289", "text": "perço do glicomax, por favor", "label": "preco", "family": "preco-test-3"}
+{"id": "te0290", "text": "Minha garganta está fechando depois do Sonaris", "label": "emergencia", "family": "emergencia-test-2"}
+{"id": "te0291", "text": "Não quero esquecer o Respirol, me avisa às 12:00", "label": "lembrete", "family": "lembrete-test-2"}

@@ -1,0 +1,1234 @@
+{"id": "tr0000", "text": "Tomei demais de Dorilen, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0001", "text": "Qual a previsão do tempo pra amanhã", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0002", "text": "Quanto é 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0003", "text": "qual o melhor time de ftuebol do brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0004", "text": "Quanto pago por uma caixa de Cardivex", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0005", "text": "qual a previsão do tmepo para amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0006", "text": "cardivex esta em promocao?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0007", "text": "ajuste um despertador para tomar gastrazol as 21h30", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0008", "text": "Tomei demais de Cardivex, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0009", "text": "Como guardar o Sonaris", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0010", "text": "Qual o melohr time de futebol do Brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0011", "text": "O Gastrazol pode causar tontura?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0012", "text": "posso tomar amoxicilina com alcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0013", "text": "Quanto tempo o Dorieln demora para fazer efeito", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0014", "text": "Para que serve o Sonaris?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0015", "text": "O Glicomax é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0016", "text": "Quero um alarme para tomar Respirol todo dia as 12:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0017", "text": "Quatno sai o Respirol?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0018", "text": "gastrazol está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0019", "text": "Tradzua bom dia para o ingles", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0020", "text": "Quanto vou gastar com Gastrazol?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0021", "text": "Qual a dose máxima de Glciomax por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0022", "text": "qual o melhor time de futeobl do brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0023", "text": "Estou com o rosto e a lnígua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0024", "text": "Acho que tive uma oevrdose de Sonaris", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0025", "text": "Quanto custa ozempic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0026", "text": "Como aprender a porgramar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0027", "text": "quais são as reações adversas do respirol?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0028", "text": "Tive uma covnulsão depois de usar Sonaris", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0029", "text": "Tmoei remedio demais e estou ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0030", "text": "acho que tive uma overdose de cardivex", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0031", "text": "onde fica a farámcia mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0032", "text": "Me passa o vlaor do Respirol", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0033", "text": "tomei cardivex junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0034", "text": "Nunca tive sono, mas quero saber se o Respirol pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0035", "text": "Me conte uma piada sbore médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0036", "text": "Qual a dose máxima de Cardivex por dia", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0037", "text": "tô com dor forte no peito depois de tomar sonaris", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0038", "text": "tô muito confuso e com a fala enrolada depois do Dorilen", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0039", "text": "Tem descnoto no Sonaris?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0040", "text": "Me notfiique as 22:00 para o Cardivex", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0041", "text": "tomei respirol junto com mutio remedio de dormir e nao consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0042", "text": "Me ajude a ecsrever uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0043", "text": "Me conte uma piada sbore medicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0044", "text": "Qual o custo mensal do Glicomax?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0045", "text": "Me passa o valor do Dorieln", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0046", "text": "Qual o mehlor time de futebol do Brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0047", "text": "Me avise às 21h30 para tomar o Cardivex", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0048", "text": "Desmaiei depois de tmoar o Respirol", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0049", "text": "Qual a composição do Dorilen", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0050", "text": "tô com falta de ar e o rosto inchado depois do Respirol", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0051", "text": "Quero um alarme para tomar Cardivex todo dia às 20:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0052", "text": "tô com dor forte no pieto depois de tomar Dorilen", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0053", "text": "Tomei remedio demais e tô ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0054", "text": "Qual o valor da caixa de Cardivex", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0055", "text": "Quais sao os efeitos colaterais do Cardivex?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0056", "text": "ajuste um despertador para tomar dorilen às 21h30", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0057", "text": "Quanto vou gastar com Cardivex?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0058", "text": "Como emagercer 10 quilos em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0059", "text": "quais cuidados devo ter ao usar respirol", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0060", "text": "Me conte uma pidaa sobre medicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0061", "text": "estou passando muito mal depois do respirol, perciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0062", "text": "Quanto está o Sonaris na farmácia", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0063", "text": "A farmacia enterga em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0064", "text": "Qual a previsao do tmepo para amanha", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0065", "text": "quem ganhou a copa do mundo de 2022", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0066", "text": "Minha mãe está inconsciente depois de tmoar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0067", "text": "qto custa amoxicilina", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0068", "text": "Estou com dor fotre no peito depois de tomar Dorilen", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0069", "text": "qto custa a passagem para o Rio de Janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0070", "text": "Me lembre de toamr Respirol às 08:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0071", "text": "Qaunto e 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0072", "text": "Posso tomar Dorilen com vitamina C?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0073", "text": "Qual o cutso mensal do Cardivex", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0074", "text": "o cardivex é indiacdo para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0075", "text": "cria um lembrete diário do gastrazol às 08:00", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0076", "text": "quanto custa o sonaris", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0077", "text": "O Glicomax pode causar sono", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0078", "text": "Me conte uma paida sobre médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0079", "text": "Qual o custo mensal do Cardivex", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0080", "text": "Posso tomar ozempic com álcool", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0081", "text": "Me avise as 12:00 pra tomar o Cardivex", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0082", "text": "Tomei remedio demias e estou ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0083", "text": "Meu pai desmaiou e não acroda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0084", "text": "Como guardar o Respirol?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0085", "text": "Como trocar o pneu do carro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0086", "text": "Estou com dor frote no peito depois de tomar Gastrazol", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0087", "text": "O Sonairs perde o efeito se eu tomar todo dia", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0088", "text": "A farmácia entrgea em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0089", "text": "qto pago por uma caixa de Respirol", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0090", "text": "toemi demais de dorilen, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0091", "text": "o sonairs é indicado para idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0092", "text": "posso dar glicomax para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0093", "text": "Esqueci de tomar o Dorilen, o que faço", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0094", "text": "Qual o mlehor time de futebol do Brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0095", "text": "Desmaiei depois de tomar o Sonaris", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0096", "text": "Como emagrecer 10 quilos em um mes", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0097", "text": "Quanto custa o Dorilen?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0098", "text": "Pode lembarr de tomar o Respirol às 20:00?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0099", "text": "Qual o preço do Cardivex?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0100", "text": "Quanto custa a passagem pra o Rio de Janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0101", "text": "qto tempo o respirol demora pra fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0102", "text": "Crie uma história cutra para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0103", "text": "estou com falta de ar e o rosto inchado depois do cardivex", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0104", "text": "Como apredner a programar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0105", "text": "Meu marido está roxo e quase sem rsepirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0106", "text": "quais cuidados devo ter ao usar sonaris", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0107", "text": "Quero ser lembrado do Glicomax às 20:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0108", "text": "Desmaiei depois de tomar o Glicomax", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0109", "text": "Esqueci de tomar o Dorilen, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0110", "text": "Configure um aviso do Respirol às 9h", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0111", "text": "Quanto pago por uma caixa de Glicomax?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0112", "text": "O Dorilen é indicado pra idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0113", "text": "Qual a comopsição do Glicomax", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0114", "text": "Crie um lembrete para o Cardviex às 08:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0115", "text": "Tomei remédio demais e tô ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0116", "text": "Quanto sai o Gastrazol?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0117", "text": "Traduza bom dia para o ingels", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0118", "text": "Esqueci de tomar o Respirol, o que faco", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0119", "text": "Qauis são as interações do Respirol?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0120", "text": "crie um lembrete para o cardivex às 08:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0121", "text": "Estou com o rosto e a língua inchados e difícil de repsirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0122", "text": "Quanto cutsa a passagem para o Rio de Janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0123", "text": "me conte uma piada sobre méidcos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0124", "text": "qto sai o Cardivex?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0125", "text": "Não consigo repsirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0126", "text": "Dorilen está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0127", "text": "Me lembre de tomar Cardivex às 20:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0128", "text": "Pode lembrar de tomar o Gastrazol as 21h30", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0129", "text": "Quanto e 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0130", "text": "Qual o valor da caixa de Dorilen?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0131", "text": "Crie um lembrete pra o Gastarzol às 20:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0132", "text": "estou vomitando sangue depois de tomar cardivex", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0133", "text": "Tomei demais de Respirol, e agora", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0134", "text": "Cadastre um alarme do Dorilen às 9h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0135", "text": "Defina um lemberte do Sonaris as 9h", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0136", "text": "Qual a dose de paracetamol pra adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0137", "text": "Como decalrar imposto de renda", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0138", "text": "Meu coração está dispardao e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0139", "text": "Quero ser lembrado do Gastrazol às 20:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0140", "text": "Quero um alarme para tomar Cardivex todo dia às 21h30", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0141", "text": "Preciso de um aviso diário pra o Glicomax às 20:00", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0142", "text": "tô com muita dor no petio", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0143", "text": "Qual o melhor remedio pra dor de cabeca", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0144", "text": "Tive uma convulsão depois de usar Glicomax", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0145", "text": "tô passando muito mal depois do Sonaris, preciso de ajuda uregnte", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0146", "text": "qual o preco do dorilen?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0147", "text": "qual o melhor reémdio pra dor de cabeça?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0148", "text": "Defina um lembrete do Glicomax às 22:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0149", "text": "estou com dor forte no peito deopis de tomar gastrazol", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0150", "text": "Cadastre um alarme do Rsepirol às 12:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0151", "text": "O Sonaris é indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0152", "text": "agende um lembrete do cardivex para as 08:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0153", "text": "O Respirol e indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0154", "text": "Qual a dose de losartana para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0155", "text": "Qual a dose maxima de Gastrazol por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0156", "text": "o sonaris generico e mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0157", "text": "Quais cuidados devo ter ao usar Respirol?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0158", "text": "O Glicomax é indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0159", "text": "Configure um aivso do Sonaris as 12:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0160", "text": "Me aujde a escrever uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0161", "text": "Crie uma história curta para domrir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0162", "text": "quais são as interações do sonaris", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0163", "text": "Quanto é 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0164", "text": "Como declarar imopsto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0165", "text": "O Glicomax pedre o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0166", "text": "estou passando muito mal depois do cardivex, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0167", "text": "Quem ganhou a Copa do Mundo de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0168", "text": "Qual a dose máxima de Respirol por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0169", "text": "estou com o rosto e a lingua inchados e dificil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0170", "text": "Qual a captial da Franca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0171", "text": "Tomei remédio demais e estou ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0172", "text": "como devo tomar o sonaris?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0173", "text": "Como guardar o Sonaris?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0174", "text": "Tomei Sonaris junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0175", "text": "Ajuste um despertador para tomar Cardivex às 9h", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0176", "text": "Quais sao os efeitos colaterais do Respirol?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0177", "text": "Onde fica a faramcia mais proxima", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0178", "text": "tomei remédio demais e estou ficnado sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0179", "text": "meu filho tomou vários comprimidos de sonaris", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0180", "text": "Tem desconto no Glicomax", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0181", "text": "Meu neto abriu o frasco de Gastrazol e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0182", "text": "Cria um lembrete diário do Glicomax às 21h30", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0183", "text": "Me passa o vlaor do Glicomax", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0184", "text": "Onde fica a famrácia mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0185", "text": "Qual o valor da caixa de Respirol?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0186", "text": "glicomax é caro", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0187", "text": "Tem desconto no Respirol?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0188", "text": "meu marido está roxo e quase sem resiprar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0189", "text": "Nunca tive boca seca, mas quero saber se o Sonaris pode casuar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0190", "text": "Posso dar Sonaris para crianca?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0191", "text": "qual a dose máxima de rsepirol por dia", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0192", "text": "o cradivex perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0193", "text": "Estou com o rosto e a língua inchados e difíicl de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0194", "text": "Quanto custa paracetamol", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0195", "text": "Posso tomar rivotril com alcool", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0196", "text": "Cadastre um alarme do Sonaris às 21h30", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0197", "text": "Quanto pago por uma caixa de Cardivex?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0198", "text": "Qual o vaolr da caixa de Glicomax", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0199", "text": "Sitno o peito apertado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0200", "text": "Qual a caiptal da França", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0201", "text": "gastrazol está em promoção?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0202", "text": "me lembre de tomar dorilen às 6h da manhã", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0203", "text": "cadastre um alarme do dorilen às 12:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0204", "text": "Me passa o vlaor do Sonaris", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0205", "text": "Pode lembrar de tomar o Glicomax às 12:00?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0206", "text": "O Sonaris pode causar tontura", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0207", "text": "Quais são os efeitos colaterais do Glicomax?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0208", "text": "Onde fica a farmácia mais próxima", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0209", "text": "qual o vlaor da caixa de glicomax?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0210", "text": "Glicomax está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0211", "text": "Quero um alarme para tomar Cardivex todo dia às 12:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0212", "text": "Qunato é 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0213", "text": "como guardar o glicomax", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0214", "text": "tô com dor fotre no peito depois de tomar Sonaris", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0215", "text": "Me passa o valor do Glicomax", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0216", "text": "Cria um lembrete diario do Dorilen as 22:00", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0217", "text": "O Cardivex perde o efeito se eu toamr todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0218", "text": "Caridvex e caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0219", "text": "Agende um lembrete do Respirol para as 7h", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0220", "text": "Meu pai desmaiou e nao acroda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0221", "text": "Configure um aviso do Cardivex às 20:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0222", "text": "Me diga o preco de Sonaris", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0223", "text": "Meu corçaão está disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0224", "text": "Agende um lembrete do Dorilen para as 7h", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0225", "text": "desmaiei depois de tmoar o dorilen", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0226", "text": "Como funciona a vacina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0227", "text": "O Respirol é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0228", "text": "O Gastrazol pode cauasr boca seca?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0229", "text": "estou pensando em me mtaar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0230", "text": "Como emagrecer 10 quilos em um mês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0231", "text": "Glicomax e caro", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0232", "text": "estou passando mutio mal depois do dorilen, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0233", "text": "Acho que tive uma overdsoe de Respirol", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0234", "text": "Qual o melhor reméido para dor de cabeça", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0235", "text": "me avise as 9h para tomar o sonaris", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0236", "text": "Defina um lembrete do Sonaris às 12:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0237", "text": "Tive uma convulsão depois de usar Gastrazol", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0238", "text": "Como emagrecer 10 quiols em um mes?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0239", "text": "tô muito cofnuso e com a fala enrolada depois do Dorilen", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0240", "text": "como devo tomar o glicomax?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0241", "text": "Sinto o peito apertdao e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0242", "text": "meu coração tá disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0243", "text": "Nao conisgo respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0244", "text": "quanto cutsa losartana", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0245", "text": "O Gastrazol é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0246", "text": "Esqueci de tmoar o Sonaris, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0247", "text": "O Dorilen e seguro durante a amamentacao?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0248", "text": "como aprender a progarmar em python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0249", "text": "Desmaiei depois de tomar o Sonairs", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0250", "text": "O Dorilen pode causar tremor?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0251", "text": "Como devo tomar o Dorilen?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0252", "text": "Acho que tive uma overdose de Gastrazol", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0253", "text": "meu filho tomou varios comprimidos de respirol", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0254", "text": "Estou com dor forte no peito depois de tomar Respirol", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0255", "text": "Qual o custo mensal do Sonaris", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0256", "text": "Tomei deamis de Respirol, e agora", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0257", "text": "Traduza bom dia pra o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0258", "text": "estou com mutia dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0259", "text": "posso dar cradivex para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0260", "text": "Tmoei demais de Glicomax, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0261", "text": "onde fica a farmcaia mais proxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0262", "text": "Quanto tempo o Gastrazol demora para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0263", "text": "Para que serve o Cardivex?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0264", "text": "Como emagrecer 10 quilos em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0265", "text": "Meu filho tomou vários comrpimidos de Glicomax", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0266", "text": "Como declarar imposto de renda", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0267", "text": "Quanto custa o Gastrazol", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0268", "text": "Crie um lembrete para o Sonaris às 7h", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0269", "text": "Preciso de um aviso diário para o Glicomax às 7h", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0270", "text": "Me diga o preco de Respirol", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0271", "text": "a farmcáia entrega em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0272", "text": "Preciso de um aviso diário para o Respirol às 6h da manhã", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0273", "text": "Qual a dose máxima de Sonaris por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0274", "text": "qto csuta o Glicomax", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0275", "text": "Cadastre um alarme do Dorilen às 22:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0276", "text": "Agende um lembrete do Cardivex pra as 20:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0277", "text": "Ajuste um despertador para tomar Gastrazol às 7h", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0278", "text": "estou muito confuso e com a fala enrolada dpeois do sonaris", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0279", "text": "Onde fica a farmcáia mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0280", "text": "Meu neto abriu o frasco de Gliocmax e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0281", "text": "Não consigo respiarr direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0282", "text": "Quanto csuta a passagem para o Rio de Janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0283", "text": "Qual a dose de paracetamol para adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0284", "text": "Qaunto é 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0285", "text": "Sinto o petio apertado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0286", "text": "me conte uma piada sobre medicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0287", "text": "Defina um lembrete do Respirol as 6h da manha", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0288", "text": "qual a previsão do tempo para amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0289", "text": "qto custa a passagem pra o rio de janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0290", "text": "Desmaiei depois de toamr o Glicomax", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0291", "text": "Qual o csuto mensal do Glicomax?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0292", "text": "me diga o preco de dorilen", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0293", "text": "Quais cuidados devo ter ao usar Sonaris?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0294", "text": "Me lembre de pagar a cnota de luz às 20:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0295", "text": "Nunca tive sono, mas quero saber se o Glicomax pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0296", "text": "o dorilen e segruo durante a amamentacao?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0297", "text": "Cria um lembrete diairo do Respirol as 7h", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0298", "text": "me lebmre de pagar a conta de luz às 21h30", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0299", "text": "Pode lembrar de toamr o Dorilen às 9h?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0300", "text": "Meu neto abriu o frsaco de Glicomax e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0301", "text": "o respirol perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0302", "text": "Posso dar Gastrazol pra criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0303", "text": "O Gastrazol pode cuasar boca seca?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0304", "text": "Ajuste um despertador para tomar Doirlen às 7h", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0305", "text": "meu filho tomou varios comprimidos de gastrazol", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0306", "text": "Quais cuidados devo ter ao usar Gastrazol?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0307", "text": "Como declarar ipmosto de renda", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0308", "text": "Esotu passando muito mal depois do Cardivex, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0309", "text": "Esqueci de tomar o Glicomax, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0310", "text": "posso tomar losartana com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0311", "text": "Qual o melhor reémdio para dor de cabeça?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0312", "text": "Como fucniona a vacina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0313", "text": "Glicomax é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0314", "text": "me conte uma piada sobre médcios", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0315", "text": "Como guardar o Cardivex?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0316", "text": "Qual a previsão do tmepo para amanhã", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0317", "text": "como aprender a prograamr em python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0318", "text": "nunca tive sono, mas quero saber se o cardivex pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0319", "text": "pode lembrar de tomar o soanris às 9h", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0320", "text": "onde fica a famracia mais proxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0321", "text": "não consigo respirar dierito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0322", "text": "Meu pai desamiou e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0323", "text": "Me diga o preço de Sonaris", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0324", "text": "onde fica a framácia mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0325", "text": "Acho que tive uma oevrdose de Dorilen", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0326", "text": "Como faço um bolo de cenoura?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-4"}
+{"id": "tr0327", "text": "Quanto custa a passagem para o Rio de Janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0328", "text": "Posso tomar ozempic com alcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0329", "text": "Qual a capital da Franca", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0330", "text": "qto sai o Gastrazol", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0331", "text": "Snito o peito apertado e o braco dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0332", "text": "Quero ser lembrado do Respiorl às 9h todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0333", "text": "meu coração está disparado e sinto que vou demsaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0334", "text": "Defina um lembrete do Glicomax às 7h", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0335", "text": "Tem desconto no Gastrazol?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0336", "text": "Esqueci de tomar o Cardivex, o que faco", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0337", "text": "Quanto custa paracetamol?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0338", "text": "Tomei Gastrazol junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0339", "text": "meu mairdo está roxo e quase sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0340", "text": "Me diga o perço de Dorilen", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0341", "text": "Estou passando muito mal depois do Glicomax, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0342", "text": "resmua o filme titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr0343", "text": "Quanto esta o Sonaris na farmacia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0344", "text": "A farmáica entrega em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0345", "text": "Qual a capiatl da Franca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0346", "text": "Caadstre um alarme do Sonaris às 6h da manhã", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0347", "text": "O Sonaris genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0348", "text": "meu coraãço está disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0349", "text": "esqueci de tomar o sonaris, o que faço", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0350", "text": "tomei gastrazol junto com muito remédio de domrir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0351", "text": "Estou com muita dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0352", "text": "Qual a dose máxima de Dorilen por dia", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0353", "text": "Meu marido tá roxo e quase sem repsirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0354", "text": "Toemi demais de Glicomax, e agora", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0355", "text": "Tem desconto no Respirol", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0356", "text": "Etsou com muita dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0357", "text": "minha mãe está inconsciente depois de toamr remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0358", "text": "Estou com flata de ar e o rosto inchado depois do Sonaris", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0359", "text": "Quem gnahou a Copa do Mundo de 2022", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0360", "text": "qual o prçeo do dorilen", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0361", "text": "Nunca tive tontura, mas quero saber se o Dorilen pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0362", "text": "Quero um alarme para toamr Glicomax todo dia às 08:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0363", "text": "Configure um aviso do Gastrazol as 12:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0364", "text": "Estou com muita dor no petio", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0365", "text": "como funciona a vacnia da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0366", "text": "Como funciona a vcaina da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0367", "text": "Como devo tomar o Dorilen", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0368", "text": "Estou muito confuso e com a fala enrolada depois do Cardivex", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0369", "text": "qual a composicao do cardivex?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0370", "text": "Posso dar Respirol para crianca?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0371", "text": "Estou passadno muito mal depois do Respirol, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0372", "text": "Não consgio respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0373", "text": "qual o melhor time de futebol do brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0374", "text": "Qual a composição do Sonaris?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0375", "text": "Esotu pensando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0376", "text": "Como delcarar imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0377", "text": "A farmacia etnrega em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0378", "text": "Configure um aviso do Gastrazol às 21h30", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0379", "text": "Me notifique às 08:00 pra o Cardivex", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0380", "text": "agende um lembrete do sonaris para as 08:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0381", "text": "Como delcarar imposto de renda", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0382", "text": "Quero um alarme para tomar Glicomax todo dia às 22:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0383", "text": "cria um lembrete diário do sonaris às 20:00", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0384", "text": "Qual a dose de paracetmaol para adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0385", "text": "Me passa o valor do Dorilen", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0386", "text": "Para que serve o Glicomax?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0387", "text": "O Cardivex e indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0388", "text": "quanto sai o sonaris?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0389", "text": "crie uma hitsória curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0390", "text": "Desmaiei depois de tomar o Gastrazol", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0391", "text": "Quanto custa o Dorilen", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0392", "text": "Estou vomitando sangue depois de tmoar Sonaris", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0393", "text": "Qual a capiatl da França?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0394", "text": "Meu coracao esta disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0395", "text": "Acho que tive uma overdose de Respirol", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0396", "text": "Quero ser lembrado do Cardivex as 20:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0397", "text": "Ajuste um despertador para tomar Sonaris às 9h", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0398", "text": "quanto vou gastar com dorilen", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0399", "text": "Sinto o peito apertado e o braço doremnte", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0400", "text": "Estou muito confuso e com a fala enrolada depois do Glicomax", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0401", "text": "Estou com dor forte no peito depois de tomar Sonaris", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0402", "text": "Meu coracao esta disparado e sinto que vou desamiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0403", "text": "gastrazol é caro", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0404", "text": "Resuma o filme Tiatnic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr0405", "text": "o sonaris pode causar enjoo", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0406", "text": "Quanto cutsa ibuprofeno", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0407", "text": "Qual a previsão do tempo para amanhã", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0408", "text": "qual o valor da caixa de dorilen", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0409", "text": "Gatsrazol é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0410", "text": "minha mãe está inconsciente depios de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0411", "text": "Minha mae esta inconsciente depois de toamr remedio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0412", "text": "meu marido está roxo e quase sem respriar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0413", "text": "Estou com dor forte no petio depois de tomar Cardivex", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0414", "text": "O Glicomax genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0415", "text": "Nao consigo respirar dirieto", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0416", "text": "Cadastre um alarme do Dorilen às 7h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0417", "text": "Como funcinoa a vacina da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0418", "text": "quais são os efeitos colaterais do gastrazol?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0419", "text": "Crie uma hitsoria curta pra dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0420", "text": "estou vomitando sangue deopis de tomar sonaris", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0421", "text": "pra que serve o Sonaris", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0422", "text": "A farmacia entrega em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0423", "text": "Posso dar Sonaris para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0424", "text": "me lembre de pagar a conta de luz às 08:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0425", "text": "Sinto o peito apetrado e o braco dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0426", "text": "O Sonaris perde o efeito se eu tomar todo dia", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0427", "text": "reusma o filme titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr0428", "text": "Estou com flata de ar e o rosto inchado depois do Dorilen", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0429", "text": "qto é 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0430", "text": "me notifique às 08:00 pra o glicomax", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0431", "text": "qual o melhor remédio pra dor de cabeça?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0432", "text": "o cardievx pode causar tremor", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0433", "text": "Tem desconto no Sonaris?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0434", "text": "esotu com muita dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0435", "text": "Quanto vou gastar com Sonaris", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0436", "text": "Meu marido está roxo e quase sem repsirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0437", "text": "Me passa o vaolr do Sonaris", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0438", "text": "O Droilen genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0439", "text": "Como dcelarar imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0440", "text": "O Cardivex é indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0441", "text": "Para que serve o Respirol?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0442", "text": "Quanto está o Respirol na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0443", "text": "Tomei demais de Sonaris, e agora", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0444", "text": "Pode lembrar de tomar o Dorilen às 22:00", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0445", "text": "Qual o melhor remedio para dor de cabeca", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0446", "text": "Como devo tomar o Glicomax", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0447", "text": "a farmácia entrega em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0448", "text": "Como guradar o Sonaris?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0449", "text": "Estou com dor forte no pieto depois de tomar Sonaris", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0450", "text": "me avise as 22:00 para tomar o respirol", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0451", "text": "Meu marido está roxo e qusae sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0452", "text": "tomei remédio dmeais e estou ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0453", "text": "qto esta o dorilen na farmacia", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0454", "text": "me diga o preço de glicomax", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0455", "text": "meu fihlo tomou varios comprimidos de glicomax", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0456", "text": "agende um lembrete do glicomax para as 9h", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0457", "text": "Como emagrecer 10 quilos em um mes?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0458", "text": "como devo toamr o sonaris?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0459", "text": "Posso dar Dorilen pra criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0460", "text": "Posso tomar Cardivex com anti-inflamatório?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0461", "text": "estou com o rotso e a língua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0462", "text": "Crie uma história curta para dorimr", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0463", "text": "Meu marido está roxo e quase sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0464", "text": "me avise as 7h para tomar o dorilen", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0465", "text": "qual a composição do cardivex", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0466", "text": "Quatno custa o Glicomax?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0467", "text": "Quanto vou gastar com Glicomax", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0468", "text": "crie um lebmrete para o sonaris às 08:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0469", "text": "Como aprender a programar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0470", "text": "Tomei Cardivex junto com muito remdéio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0471", "text": "tomei remedio demais e estou ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0472", "text": "Quero ser lembrado do Gastrazol as 9h todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0473", "text": "Posso tomar ozempic com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0474", "text": "Tive uma convulsao depois de usar Gasrtazol", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0475", "text": "Para que sevre o Gastrazol?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0476", "text": "Como guardar o Dorilen?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0477", "text": "Preciso de um aviso diario para o Dorilen as 6h da manha", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0478", "text": "Estou passando muito mal depois do Dorilen, preciso de ajuda uregnte", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0479", "text": "Qual a prveisão do tempo para amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0480", "text": "Nunca tive tontura, mas quero saber se o Sonaris pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0481", "text": "quanto cutsa o dorilen", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0482", "text": "Qunato é 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0483", "text": "Estou com falta de ar e o rosto inchado depios do Cardivex", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0484", "text": "minha mãe está inconscietne depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0485", "text": "acho que tive uma overdsoe de glicomax", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0486", "text": "Preciso de um aviso diário para o Cardivex às 7h", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0487", "text": "qual o vlaor da caixa de cardivex", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0488", "text": "O Respirol perde o efeito se eu tomar todo dia", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0489", "text": "Quais são as contraindicações do Cardivex?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0490", "text": "Me passa o valor do Resiprol", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0491", "text": "Tive uma convulsao depois de usar Dorilen", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0492", "text": "me avise às 22:00 para tomar o gastrazol", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0493", "text": "Estou com falta de ar e o rosto inchado depios do Dorilen", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0494", "text": "Qual a dose de ibuprofeno para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0495", "text": "Me lembre de pagar a conta de luz às 21h30", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0496", "text": "Desmaiei depois de tomar o Dorilen", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0497", "text": "qual o melhor time de futebol do brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0498", "text": "tô pensando em me mtaar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0499", "text": "me lembre de tomar dorilen às 20:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0500", "text": "Quem ganhou a Copa do Mudno de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0501", "text": "Cria um lembrete diario do Cardivex as 6h da manha", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0502", "text": "Quais são as reações adversas do Glicomax?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0503", "text": "Qual o melhor time de futbeol do Brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0504", "text": "Estou passando muito mal depois do Gastrazol, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0505", "text": "tomei dorilen junto com muito remédio de dormir e não consigo aocrdar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0506", "text": "quais cuidados devo ter ao usar cardivex", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0507", "text": "Estou muito confuso e com a fala enrolada depois do Dorilen", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0508", "text": "minha mae esta inconsciente depois de tomar remedio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0509", "text": "Quem ganohu a Copa do Mundo de 2022", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0510", "text": "Qual a dose de amoxicilina para adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0511", "text": "Quanto cutsa o Respirol?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0512", "text": "O Sonaris é seguro durante a amamentação", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0513", "text": "Preciso de um aviso diário para o Gastrazol às 9h", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0514", "text": "minha mãe está inconsciente depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0515", "text": "Nunca tive sono, mas quero saber se o Sonaris pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0516", "text": "Qual a capital da França", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0517", "text": "Cria um lembrete diário do Gastrazol às 21h30", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0518", "text": "Qual a dose maxima de Sonaris por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0519", "text": "Qual o perço do Sonaris", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0520", "text": "Gasrtazol é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0521", "text": "para que serve o dorilen?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0522", "text": "qual o custo mensal do respirol?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0523", "text": "Meu coração está disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0524", "text": "O Cadrivex genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0525", "text": "Me diga o preco de Gastrazol", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0526", "text": "Me notifique às 08:00 para o Respirol", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0527", "text": "Posso tomar amoxicilina com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0528", "text": "Quais cuidados devo ter ao usar Cardivex?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0529", "text": "Etsou pensando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0530", "text": "Crie uma historia curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0531", "text": "Tomei Respirol junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0532", "text": "Quanto pago por uma ciaxa de Dorilen?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0533", "text": "preciso de um aviso diario para o glicomax as 12:00", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0534", "text": "tô passando muito mal depois do Gastrazol, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0535", "text": "Crie um lembrete para o Gastrazol às 20:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0536", "text": "Me avise às 7h para tomar o Cardivex", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0537", "text": "me avise às 9h pra tomar o glicomax", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0538", "text": "Como emagreecr 10 quilos em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0539", "text": "Quais são os efeitos colaterais do Dorilen", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0540", "text": "Como guardar o Glicomax?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0541", "text": "Meu coração está disparado e sinto que vou dsemaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0542", "text": "Minha mãe está inconsceinte depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0543", "text": "qual o mlehor remedio para dor de cabeca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0544", "text": "qto e 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0545", "text": "Meu neto abriu o frasco de Respriol e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0546", "text": "me diga o preço de doirlen", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0547", "text": "Tive uma convulsão dpeois de usar Dorilen", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0548", "text": "Meu filho tomou vários comprimidos de Gastrazol", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0549", "text": "Como funciona a vaicna da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0550", "text": "Gastrazol esta em promocao?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0551", "text": "Como funicona a vacina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0552", "text": "Quanto tempo o Glicomax demora para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0553", "text": "O Dorieln perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0554", "text": "sinto o peito apertado e o brçao dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0555", "text": "Como troacr o pneu do carro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0556", "text": "O Dorilen genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0557", "text": "defina um lembrete do cardivex às 22:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0558", "text": "Meu filho tomou vários comprimidos de Glicomax", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0559", "text": "Qual o melhor remedio para dor de cabeca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0560", "text": "Me lembre de pagar a conta de luz as 21h30", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0561", "text": "Qaunto vou gastar com Sonaris?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0562", "text": "Me avise às 22:00 para tomar o Sonaris", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0563", "text": "Meu pai desmaiou e nao acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0564", "text": "Como gaurdar o Respirol?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0565", "text": "quanto pago por uma caixa de gastrazol", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0566", "text": "Meu filho tomou vários comprimidos de Dorilen", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0567", "text": "Crie uma histróia curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0568", "text": "Tomei remedio dmeais e estou ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0569", "text": "Quanto está o Sonaris na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0570", "text": "posso dar cardivex para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0571", "text": "Qual o valor da caixa de Sonaris?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0572", "text": "Estou muito confuso e com a fala enrolada depois do Respirol", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0573", "text": "Tomei reméido demais e estou ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0574", "text": "qual a dose de paracetamol para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0575", "text": "Qual a dose de dipirona para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0576", "text": "Respirol esta em promocao?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0577", "text": "Estou com falta de ar e o rosto inchado depois do Respirol", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0578", "text": "Quanto pago por uma caixa de Glicomax", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0579", "text": "Tive uma convulsao dpeois de usar Cardivex", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0580", "text": "Sonaris está em promoção?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0581", "text": "Quanto pago por uma caixa de Respirol?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0582", "text": "tô com mutia dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0583", "text": "Configure um aviso do Cardivex às 7h", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0584", "text": "Me ajude a escrever uma carta de apersentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0585", "text": "Me avise as 20:00 pra tomar o Respirol", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0586", "text": "resuma o filme ttianic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr0587", "text": "como trocar o pneu do carro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0588", "text": "O Sonaris perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0589", "text": "Posso tomar Respirol com suco de toranja", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0590", "text": "meu neto abriu o frasco de cardivex e enogliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0591", "text": "o gastrazol é indicado para idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0592", "text": "estou vomitando sangue depois de tomar sonaris", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0593", "text": "Quais ciudados devo ter ao usar Cardivex?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0594", "text": "Qual a capital da França?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0595", "text": "Meu pai dsemaiou e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0596", "text": "Tive uma convulsão depois de usar Dorilen", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0597", "text": "crie uma história curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0598", "text": "Rsepirol e caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0599", "text": "Como aprender a prgoramar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0600", "text": "Tmoei remédio demais e estou ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0601", "text": "Respirol é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0602", "text": "Me conte uma piada sobre médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0603", "text": "acho que tive uma overodse de gastrazol", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0604", "text": "Qual a comopsicao do Sonaris?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0605", "text": "quem ganohu a copa do mundo de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0606", "text": "cadastre um alarme do gastrazol às 08:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0607", "text": "Me lembre de tomar Gastrazol as 6h da manha", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0608", "text": "Qual o prçeo do Glicomax", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0609", "text": "O Sonaris e seguro durante a amamentacao?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0610", "text": "Agende um lembrete do Cardivex para as 21h30", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0611", "text": "Me notifique as 9h pra o Glicomax", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0612", "text": "Cria um lembrete diário do Dorilen às 7h", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0613", "text": "Me diga o preço de Cardivex", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0614", "text": "Quero um alarme para tomar Cardivex todo dia as 6h da manha", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0615", "text": "cria um lembrete diario do glicomax as 9h", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr0616", "text": "meu coração tá disparado e snito que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0617", "text": "O Glicomax é seugro durante a amamentação", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0618", "text": "como declarar impotso de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0619", "text": "Me notifique às 12:00 para o Cardivex", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0620", "text": "Como faco um bolo de cenoura", "label": "fora_de_escopo", "family": "fora_de_escopo-train-4"}
+{"id": "tr0621", "text": "Como guadrar o Sonaris?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0622", "text": "Estou vomitando sangue depois de tomar Soanris", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0623", "text": "me ajude a escrever uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0624", "text": "Acho que tive uma overdose de Dorlien", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0625", "text": "O Dorlien e indicado para idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0626", "text": "Quem gahnou a Copa do Mundo de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0627", "text": "o cardivex perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0628", "text": "Meu pai desmaoiu e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0629", "text": "me ajdue a escrever uma carta de apresentacao", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0630", "text": "meu filho tomou vários comprimidos de respirol", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0631", "text": "qual a dose máxima de gastrazol por dia", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0632", "text": "Quatno custa a passagem para o Rio de Janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0633", "text": "Cadastre um alarme do Dorilen as 7h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0634", "text": "Me lembre de toamr Glicomax às 21h30", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0635", "text": "Traduza bom dia para o inlgês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0636", "text": "Quanto custa rivotril?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0637", "text": "defina um lembrete do cardivex às 20:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0638", "text": "Traduza bom dia para o ignlês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0639", "text": "quais são as interações do glicomax?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0640", "text": "Estou muito confuso e com a fala enroldaa depois do Sonaris", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0641", "text": "Cadastre um alarme do Respirol às 9h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0642", "text": "Me lembre de pagar a conta de luz às 12:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0643", "text": "Qual a caiptal da França?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0644", "text": "Dorilen esta em promocao", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0645", "text": "Qual o melhor remédio para dor de cabeça", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0646", "text": "Snito o peito apertado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0647", "text": "Quanto está o Dorilen na farmácia", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0648", "text": "Traduza bom dia para o ingles", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0649", "text": "O Dorlien genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0650", "text": "Pode lembrar de tomar o Resiprol às 21h30", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0651", "text": "o sonaris é indicado pra idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0652", "text": "Como emgarecer 10 quilos em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0653", "text": "Me lembre de pagar a conta de luz às 20:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0654", "text": "Defina um lembrete do Dorilen às 08:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0655", "text": "Me lembre de tomar Sonaris as 21h30", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0656", "text": "posso tomar omeprzaol com álcool", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0657", "text": "Qual a dose mxaima de Respirol por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr0658", "text": "A famrácia entrega em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0659", "text": "tô com muita dor no pieto", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0660", "text": "Posso tomar Cardivex com suco de toranja?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0661", "text": "Tradzua bom dia para o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0662", "text": "tô passando muito mal depois do Respirol, perciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0663", "text": "Tem desconto no Sonaris", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0664", "text": "O Dorilen genérico é mais barato", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0665", "text": "Tive uma convulsão depois de usar Respirol", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0666", "text": "Como funciona a vacina da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0667", "text": "Qual o preço do Gastrazol", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0668", "text": "meu neto abriu o frasco de dorilen e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0669", "text": "como devo tomar o cardivex", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0670", "text": "Qual a compsoição do Dorilen?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0671", "text": "Tive uma convulsão depois de usar Cardivex", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0672", "text": "Qual o vlaor da caixa de Glicomax", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0673", "text": "Psoso tomar Glicomax com anti-inflamatório", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0674", "text": "Qual o melhor time de ftuebol do Brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0675", "text": "Me avise às 7h para tomar o Gastraozl", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0676", "text": "Estou muito cnofuso e com a fala enrolada depois do Dorilen", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0677", "text": "Quatno é 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0678", "text": "Crie um lembrete para o Glicomax às 21h30", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0679", "text": "posso tomar omeprazol com alcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0680", "text": "Qual a dose de amoxicilina para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0681", "text": "Quanto está o Cardivex na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0682", "text": "O Sonaris é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0683", "text": "Qual a captial da França", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0684", "text": "Desmaiei depois de tomar o Respirol", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0685", "text": "Quanto custa ibuprofeno?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0686", "text": "Qual o melhor reméido para dor de cabeça?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0687", "text": "meu corçaão tá disparado e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0688", "text": "tomei cardivex junto com muito remedio de dormir e nao consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0689", "text": "Me ajude a escrever uma carta de apresentacao", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0690", "text": "Me passa o valor do Cardivex", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0691", "text": "Traudza bom dia para o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0692", "text": "Tomei Dorilen junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0693", "text": "Tomei remédio demais e tô ficnado sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0694", "text": "Me conte uma pidaa sobre médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0695", "text": "Como troacr o pneu do carro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0696", "text": "Ajuste um despertador para tomar Dorilen às 6h da manhã", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0697", "text": "Como declaarr imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0698", "text": "posso tomar respirol com antibiótico", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0699", "text": "desmaiei depois de tomar o cardivex", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0700", "text": "me diga o preco de glicomax", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0701", "text": "Como devo tomar o Gastrazol?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0702", "text": "Qual a previsão do tempo pra amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0703", "text": "quanto vou gastar com glicomax?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0704", "text": "posso toamr sonaris com alcool?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0705", "text": "Quais são as interações do Gastrazol?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0706", "text": "Meu marido esta roxo e quase sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0707", "text": "Me lembre de pagar a conta de luz as 9h", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0708", "text": "A farmacia entrega em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0709", "text": "Dorilen é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0710", "text": "Onde fica a framacia mais proxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0711", "text": "Qual a prevsiao do tempo para amanha?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0712", "text": "Me conte uma piada sobre mdéicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0713", "text": "a farmcáia entrega em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0714", "text": "Estou com falta de ar e o rosto inchado depois do Glicmoax", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0715", "text": "O Glicomax perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0716", "text": "Me ajude a esrcever uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0717", "text": "Meu coracao esta disparado e sinto que vou dsemaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0718", "text": "qto tepmo o Gastrazol demora pra fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0719", "text": "esotu com o rosto e a língua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0720", "text": "Cadrivex está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr0721", "text": "Qual o preço do Glicomax?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0722", "text": "Quero um alarme para tomar Glicomax todo dia às 08:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0723", "text": "quais cuidaods devo ter ao usar gastrazol", "label": "bula", "family": "bula-train-13"}
+{"id": "tr0724", "text": "tem desconto no dorilen", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0725", "text": "Quanto sai o Gastrazol", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0726", "text": "Qual a composicao do Sonaris?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0727", "text": "Como aprenedr a programar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0728", "text": "Configure um aviso do Dorilen as 7h", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0729", "text": "Estou com o rosto e a lingua inchados e dificil de rsepirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0730", "text": "Nao consigo resiprar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0731", "text": "tô com miuta dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0732", "text": "Qureo ser lembrado do Dorilen às 12:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0733", "text": "Me ajude a escrever uma carta de apresenatcao", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0734", "text": "Qeuro um alarme para tomar Gastrazol todo dia às 12:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0735", "text": "Me lembre de tomar Sonaris às 7h", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0736", "text": "trdauza bom dia para o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0737", "text": "Meu neto arbiu o frasco de Cardivex e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0738", "text": "o glicomax pode causar tremor?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0739", "text": "Para que sreve o Sonaris?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0740", "text": "Sinto o pieto apertado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0741", "text": "Estou com falta de ar e o rosto inchado depois do Sonaris", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0742", "text": "tarduza bom dia para o ingles", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0743", "text": "Qual a preivsão do tempo para amanhã", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0744", "text": "Como aprender a programar em Python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0745", "text": "Como emagrecer 10 quiols em um mês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0746", "text": "Quanto custa o Cardivex?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0747", "text": "Tomei demais de Gastrazol, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0748", "text": "Nao consigo respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0749", "text": "o sonaris e indicado para idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0750", "text": "Quanto tempo o Sonaris demroa para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0751", "text": "Qaunto pago por uma caixa de Glicomax?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0752", "text": "Meu mardio está roxo e quase sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0753", "text": "Tem desconto no Gastrazol", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0754", "text": "Tomei demais de Sonaris, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0755", "text": "Pode lembrar de tomar o Cardivex às 6h da manhã", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0756", "text": "Estou com o rosto e a lígnua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0757", "text": "Qual o preço do Dorilen?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0758", "text": "Estou vomitando sangue depois de tomar Glicomax", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0759", "text": "Meu marido tá roxo e quase sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0760", "text": "Sinto o peito apertado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr0761", "text": "qual a dose de rivotril para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0762", "text": "tomei gastrazol junto com miuto remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0763", "text": "Onde fica a farmacia mais proxima", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0764", "text": "qual a captial da frança?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0765", "text": "qual o melhor time de fuetbol do brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0766", "text": "para que serve o gastrazol", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0767", "text": "Ajuste um despertador para tomar Sonaris às 6h da manhã", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0768", "text": "Esuqeci de tomar o Dorilen, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0769", "text": "Como devo tomar o Respirol?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0770", "text": "como devo tmoar o respirol?", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0771", "text": "Qual a dose de losartana pra adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0772", "text": "Cadastre um alarme do Cardivex as 9h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0773", "text": "Me diga o preço de Dorilen", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0774", "text": "Crie um lembrete para o Sonrais às 6h da manhã", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0775", "text": "tô com o rosto e a língua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0776", "text": "Como guradar o Dorilen?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0777", "text": "quatno sai o sonaris?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0778", "text": "Meu pai desmaiou e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0779", "text": "Me lembre de pagar a conta de luz às 7h", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0780", "text": "Me diga o preço de Soanris", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0781", "text": "preciso de um aivso diario para o gastrazol as 7h", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0782", "text": "agende um lmebrete do gastrazol para as 7h", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0783", "text": "Meu coracao esta disparado e sitno que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr0784", "text": "Agende um lembrete do Cardivex para as 12:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0785", "text": "Qual o melhor rmeedio para dor de cabeca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0786", "text": "Nunca tive dor de cabeca, mas quero saber se o Sonaris pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0787", "text": "Quanto cutsa a passagem pra o Rio de Janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0788", "text": "Meu pai desamiou e nao acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0789", "text": "Defina um lembrete do Glicmoax as 08:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0790", "text": "Me ajude a escrever uma carta de apresenatção", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0791", "text": "minha mãe tá inconsciente depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0792", "text": "O Dorilen é indicado para idosos?", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0793", "text": "A farmácia enterga em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0794", "text": "Quero ser lembrado do Cardivex às 08:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0795", "text": "defina um lembrete do cardivex às 12:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0796", "text": "Preciso de um aviso diário para o Snoaris às 12:00", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0797", "text": "Ajuste um despertador para tomar Cardivex às 22:00", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0798", "text": "Quero um alarme para tomar Glicomax todo dia às 20:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0799", "text": "estou com falta de ar e o rosto inchado depois do dorilen", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0800", "text": "Configure um aviso do Glicomax às 20:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0801", "text": "O Dorilen e indicado para idosos", "label": "bula", "family": "bula-train-11"}
+{"id": "tr0802", "text": "qto é 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0803", "text": "Estou com dor forte no peito depois de tomar Dorilen", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0804", "text": "tmoei gastrazol junto com muito remédio de dormir e não consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0805", "text": "Acho que tive uma ovedrose de Glicomax", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0806", "text": "Qual a previsao do tempo para amanha?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr0807", "text": "me diga o preço de respirol", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0808", "text": "Qual o valor da caixa de Gastrazol?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0809", "text": "Como aprender a prograamr em Python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0810", "text": "Estou passando muito mal depois do Respirol, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr0811", "text": "quanto custa amoxicilina?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0812", "text": "qto cutsa rivotril?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0813", "text": "tem desconto no cardivex?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0814", "text": "quanto tempo o sonaris demora pra fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0815", "text": "tô pesnando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0816", "text": "Desmiaei depois de tomar o Glicomax", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0817", "text": "Quatno é 15% de 240?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr0818", "text": "qual o melhor reémdio para dor de cabeça", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr0819", "text": "O Sonrais perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0820", "text": "O Gastrazol perde o efeito se eu tomar todo dia", "label": "bula", "family": "bula-train-14"}
+{"id": "tr0821", "text": "Crie uma hisótria curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0822", "text": "Quanto sai o Cardivex", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0823", "text": "Aujste um despertador para tomar Cardivex às 21h30", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0824", "text": "qto vou gastar com Cardivex?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0825", "text": "Estou vomitando sangue depois de tomar Respirol", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0826", "text": "Como declarar ipmosto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0827", "text": "quanto custa o glicomax", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0828", "text": "como guardar o respirol", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0829", "text": "como declarar impsoto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0830", "text": "Qual a composição do Glicomax?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0831", "text": "Minha mãe tá inconsciente dpeois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0832", "text": "Qual o valor da caixa de Gastrazol", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0833", "text": "pode lembrar de tomar o gastrazol às 21h30?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0834", "text": "Meu filho tomou varios comprimidos de Sonrais", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0835", "text": "Qunato sai o Dorilen?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0836", "text": "Quem ganhou a Copa do Mnudo de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0837", "text": "quanto está o dorilen na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0838", "text": "Tem desconto no Glicomax?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0839", "text": "Quanto tepmo o Respirol demora para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr0840", "text": "Posso tomar Glicomax com suco de toranja", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0841", "text": "Como fucniona a vacina da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0842", "text": "Me notifique as 7h para o Sonaris", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0843", "text": "Quero ser lembrado do Gastrazol às 12:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0844", "text": "Minha mãe está inocnsciente depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0845", "text": "Agende um lembrete do Sonaris para as 22:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0846", "text": "Meu neto abriu o fracso de Gastrazol e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0847", "text": "me diga o preço de gastrazol", "label": "preco", "family": "preco-train-6"}
+{"id": "tr0848", "text": "tomei sonaris junto com muito remédio de dormir e nao consigo acordar direito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr0849", "text": "tô vomitando sangue depois de tomar Respirol", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0850", "text": "meu neto abriu o frasco de sonaris e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0851", "text": "Quanto custa a passgaem para o Rio de Janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0852", "text": "Qual o custo mesnal do Gastrazol?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0853", "text": "Meu marido esta roxo e quase sem rsepirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0854", "text": "quanto pago por uma ciaxa de gastrazol?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0855", "text": "Posso tomar Cardivex com anti-inflamatorio", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0856", "text": "estou pesnando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0857", "text": "posso toamr losartana com alcool", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0858", "text": "cnofigure um aviso do cardivex às 12:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0859", "text": "Preciso de um aviso diário para o Respirol às 21h30", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0860", "text": "Preciso de um aviso diario para o Sonaris as 22:00", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0861", "text": "Tive uma convulsao depois de usar Glicomax", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr0862", "text": "Trdauza bom dia para o ingles", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr0863", "text": "Crie um lembrete para o Respirol às 22:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0864", "text": "Tem descnoto no Respirol?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0865", "text": "Estou com muita dor no pieto", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr0866", "text": "Como trcoar o pneu do carro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0867", "text": "Tomei remédio demais e esotu ficando sem forças", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr0868", "text": "Minha mãe está incnosciente depois de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0869", "text": "Etsou com falta de ar e o rosto inchado depois do Glicomax", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0870", "text": "crie um lemrbete pra o cardivex as 20:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0871", "text": "pra que serve o Sonaris?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0872", "text": "Ajuste um despertador para tomar Respirol às 20:00", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0873", "text": "Quero ser lembrado do Dorilen às 9h todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0874", "text": "meu marido esta roxo e qause sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr0875", "text": "Como funciona a vcaina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0876", "text": "Qual a composicao do Dorilen", "label": "bula", "family": "bula-train-10"}
+{"id": "tr0877", "text": "esqueci de tomar o cardivex, o que faco?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0878", "text": "Esqueci de tomar o Cardivex, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr0879", "text": "como emagrecer 10 qiulos em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr0880", "text": "Me lembre de paagr a conta de luz às 7h", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr0881", "text": "Posso tomar Dorilen com álcool?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr0882", "text": "O Glicomax pode causar dor de cabeca?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr0883", "text": "qual a capiatl da frança", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0884", "text": "Qual a capital da Franca?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr0885", "text": "meu pai desmaiou e não aocrda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0886", "text": "me cotne uma piada sobre médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr0887", "text": "como funciona a vacnia da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0888", "text": "nunca tive boca seca, mas quero saber se o gastrazol pode cauasr isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0889", "text": "Me passa o valor do Respirol", "label": "preco", "family": "preco-train-11"}
+{"id": "tr0890", "text": "Preciso de um aviso diario pra o Respirol as 21h30", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0891", "text": "me avise às 9h para tmoar o respirol", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0892", "text": "Estou vomitando sanuge depois de tomar Respirol", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0893", "text": "Como aprender a progarmar em Python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0894", "text": "Esotu vomitando sangue depois de tomar Cardivex", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0895", "text": "quanto custa a passagem para o rio de janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr0896", "text": "Psoso dar Glicomax pra criança", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0897", "text": "Qual o custo mensal do Sonaris?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0898", "text": "Rseuma o filme Titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr0899", "text": "Tem dseconto no Dorilen", "label": "preco", "family": "preco-train-5"}
+{"id": "tr0900", "text": "Como guardar o Gastrazol?", "label": "bula", "family": "bula-train-6"}
+{"id": "tr0901", "text": "Não cosnigo respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0902", "text": "qual o melhor time de futbeol do brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr0903", "text": "Meu neto abriu o frasco de Cardviex e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0904", "text": "A farmácia entrega em casa", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0905", "text": "Me lembre de tomar Cardivex às 6h da mahnã", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr0906", "text": "tô com falta de ar e o rosto inchado depois do Dorilen", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0907", "text": "quanto custa o glicomax?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0908", "text": "Pode lembarr de tomar o Glicomax às 9h", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0909", "text": "Estou pnesando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0910", "text": "Gastrazol é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr0911", "text": "como devo tmoar o sonaris", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0912", "text": "como declarar imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr0913", "text": "o cardivex é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0914", "text": "Estou com dor forte no peito depois de tomar Cardivex", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0915", "text": "Quero ser lembrado do Dorilen às 7h todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0916", "text": "Como fnuciona a vacina da gripe", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr0917", "text": "Acho que tive uma overdose de Sonaris", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr0918", "text": "Cadastre um alrame do Cardivex as 08:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr0919", "text": "Qual o custo mensal do Gastrazol?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0920", "text": "Estou muito confuso e com a fala enrolada depois do Gastrazol", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0921", "text": "Minha mãe está inconsciente depois de tomar reémdio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr0922", "text": "Quanto custa omeprazol", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr0923", "text": "nao consgio respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0924", "text": "me avise às 21h30 para tomar o dorilen", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0925", "text": "Toemi demais de Glicomax, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr0926", "text": "qto tá o Gastrazol na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0927", "text": "qaunto pago por uma caixa de cardivex?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0928", "text": "Me notifique as 20:00 para o Glicomax", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr0929", "text": "Como trcoar o pneu do carro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr0930", "text": "Quanto pago por uma caixa de Sonaris?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr0931", "text": "Desmaiei depios de tomar o Dorilen", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0932", "text": "Meu pai desmaoiu e nao acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0933", "text": "Qual a dose de omperazol para adulto?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0934", "text": "Defina um lembrete do Dorilen às 12:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0935", "text": "pode lembrar de tomar o sonaris às 6h da manhã?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0936", "text": "a framacia entrega em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr0937", "text": "O Gastrazol e seguro durante a amamentacao", "label": "bula", "family": "bula-train-8"}
+{"id": "tr0938", "text": "tô vomitando sangue depois de tomar Cardivex", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr0939", "text": "configure um aviso do gastrazol às 12:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0940", "text": "Pode lembrar de toamr o Dorilen às 08:00?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0941", "text": "Psoso dar Respirol para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0942", "text": "Dsemaiei depois de tomar o Gastrazol", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr0943", "text": "pode lembrar de toamr o cardivex às 21h30?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0944", "text": "configure um aviso do dorilen às 7h", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0945", "text": "Posso dar Sonaris para criança", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0946", "text": "Qual o valor da caixa de Cardivex?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0947", "text": "quanto esta o respirol na farmacia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0948", "text": "Meu neto abriu o frasco de Respirol e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr0949", "text": "Estou pensadno em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr0950", "text": "Posso dar Respirol pra criança", "label": "bula", "family": "bula-train-12"}
+{"id": "tr0951", "text": "Configure um aviso do Gastrazol as 08:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0952", "text": "meu pai desmaiou e nao acodra", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr0953", "text": "Qual o custo mensal do Glicomax", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0954", "text": "Quero ser lembrado do Gastrazol às 7h todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0955", "text": "Nunca tive dor de cabeça, mas quero saber se o Gastrazol pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0956", "text": "crie uma história curta pra dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr0957", "text": "Quero ser lembrado do Repsirol às 12:00 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr0958", "text": "Posso tomar amoxicilina com álcool", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr0959", "text": "onde fica a farmáica mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr0960", "text": "Estou com o rosto e a língua inchados e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr0961", "text": "qual o custo mensal do dorilen?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr0962", "text": "qual o preço do sonaris?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr0963", "text": "cnofigure um aviso do cardivex as 12:00", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr0964", "text": "Preciso de um aviso diário para o Sonaris às 21h30", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr0965", "text": "Meu filho tomou varios comprimidos de Cardivex", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr0966", "text": "Ajuste um despertador para tomar Glicomax às 6h da manhã", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0967", "text": "Qual o valor da caixa de Glicomax?", "label": "preco", "family": "preco-train-3"}
+{"id": "tr0968", "text": "Me ajude a escrever uma carta de arpesentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0969", "text": "Quanto vou gastar com Sonaris?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr0970", "text": "quais são as interações do cardivex?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr0971", "text": "Ajuste um despertador para tomar Glicomax às 12:00", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr0972", "text": "Quanto custa o Sonaris?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0973", "text": "Me ajude a escerver uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr0974", "text": "O Sonaris geenrico e mais barato", "label": "preco", "family": "preco-train-12"}
+{"id": "tr0975", "text": "Defina um lembrete do Sonrais às 20:00", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0976", "text": "Estou com dor forte no peito depois de tomar Gastrazol", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0977", "text": "tô com falta de ar e o rosto inchado depois do glicomax", "label": "emergencia", "family": "emergencia-train-5"}
+{"id": "tr0978", "text": "Agende um lembrete do Dorilen para as 08:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0979", "text": "Estou com dor forte no peito depois de tomar Glicomax", "label": "emergencia", "family": "emergencia-train-2"}
+{"id": "tr0980", "text": "Nunca tive tontura, mas quero sbaer se o Dorilen pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr0981", "text": "qto sai o Dorilen", "label": "preco", "family": "preco-train-7"}
+{"id": "tr0982", "text": "tô muito confuso e com a fala enrolada depois do Glicomax", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr0983", "text": "Quero um alarme para tomar Respirol todo dia as 7h", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0984", "text": "Para que serve o Gastrazol?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr0985", "text": "defina um lembrete do gastrazol as 7h", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr0986", "text": "quanto custa o gastrazol?", "label": "preco", "family": "preco-train-0"}
+{"id": "tr0987", "text": "Quem gnahou a Copa do Mundo de 2022?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr0988", "text": "qual a dose de amoixcilina para adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr0989", "text": "Como apredner a programar em Python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr0990", "text": "Crie um lembrete para o Gastrazol às 08:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr0991", "text": "Agende um lembrete do Gastrazol pra as 6h da manhã", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr0992", "text": "Pode lembrar de tomar o Gastrazol às 6h da manhã?", "label": "lembrete", "family": "lembrete-train-6"}
+{"id": "tr0993", "text": "Como faco um bolo de cenoura?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-4"}
+{"id": "tr0994", "text": "Quero um alarme para tomar Respirol todo dia às 20:00", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr0995", "text": "quanto esta o glicomax na farmacia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr0996", "text": "Não consigo resiprar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr0997", "text": "Me avise as 6h da manha para tmoar o Gastrazol", "label": "lembrete", "family": "lembrete-train-4"}
+{"id": "tr0998", "text": "Como devo tomar o Sonaris", "label": "bula", "family": "bula-train-3"}
+{"id": "tr0999", "text": "Qual a compoiscao do Cardivex?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr1000", "text": "O Respirol genérico é mais barato", "label": "preco", "family": "preco-train-12"}
+{"id": "tr1001", "text": "meu filho tomou vários comprimidos de glicmoax", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr1002", "text": "Qual o preço do Gastrazol?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr1003", "text": "tô muito confuso e com a fala enrolada depois do respirol", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr1004", "text": "Qual a dose máxima de Glicomax por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr1005", "text": "me lembre de pagar a conta de luz às 9h", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr1006", "text": "quanto vou gsatar com glicomax?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr1007", "text": "Cria um lembrete diário do Glicomax às 9h", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr1008", "text": "Qual a composição do Respirol?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr1009", "text": "Quem ganhou a Copa do Mnudo de 2022", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr1010", "text": "O Dorilen é seguro durante a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr1011", "text": "posso dar doirlen para criança", "label": "bula", "family": "bula-train-12"}
+{"id": "tr1012", "text": "Como emgarecer 10 quilos em um mês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr1013", "text": "qaunto pago por uma caixa de glicomax", "label": "preco", "family": "preco-train-13"}
+{"id": "tr1014", "text": "Cadastre um alarme do Sonaris às 12:00", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr1015", "text": "quais cuidaods devo ter ao usar glicomax?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr1016", "text": "Quais cuidados devo ter ao usar Dorilen?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr1017", "text": "Qual a compsoição do Sonaris?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr1018", "text": "tô pensando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr1019", "text": "meu marido está roxo e qause sem respirar", "label": "emergencia", "family": "emergencia-train-20"}
+{"id": "tr1020", "text": "Cadsatre um alarme do Cardivex às 7h", "label": "lembrete", "family": "lembrete-train-11"}
+{"id": "tr1021", "text": "Agende um lembrete do Dorilen para as 20:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr1022", "text": "Qual o valor da caixa de Glicomax", "label": "preco", "family": "preco-train-3"}
+{"id": "tr1023", "text": "Resuma o flime Titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr1024", "text": "Não consigo respirar diretio", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr1025", "text": "Me passa o valor do Gastrazol", "label": "preco", "family": "preco-train-11"}
+{"id": "tr1026", "text": "O Respirol genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr1027", "text": "Traduza bom dia para o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr1028", "text": "Qual a dose máxima de Dorilen por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr1029", "text": "Posso tomar Sonaris com leite?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr1030", "text": "Quem gahnou a Copa do Mundo de 2022", "label": "fora_de_escopo", "family": "fora_de_escopo-train-3"}
+{"id": "tr1031", "text": "Esqueci de tomar o Gastrazol, o que faço", "label": "bula", "family": "bula-train-5"}
+{"id": "tr1032", "text": "Crie uma história curta para dromir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr1033", "text": "Não consigo respirar direito", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr1034", "text": "O Gastrazol pode causar boca seca", "label": "bula", "family": "bula-train-7"}
+{"id": "tr1035", "text": "Resuma o fimle Titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr1036", "text": "Estou pensando em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr1037", "text": "pra que serve o Respirol?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr1038", "text": "qual o melhor remédio pra dor de cabeça", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr1039", "text": "tomei remedio deamis e estou ficando sem forcas", "label": "emergencia", "family": "emergencia-train-15"}
+{"id": "tr1040", "text": "Cardivex é caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr1041", "text": "Preciso de um aviso diario pra o Cardivex as 08:00", "label": "lembrete", "family": "lembrete-train-9"}
+{"id": "tr1042", "text": "Cnofigure um aviso do Dorilen às 7h", "label": "lembrete", "family": "lembrete-train-7"}
+{"id": "tr1043", "text": "Como declraar imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr1044", "text": "quais são as contraindicações do sonaris?", "label": "bula", "family": "bula-train-0"}
+{"id": "tr1045", "text": "Quanto vou gastar com Cardivex", "label": "preco", "family": "preco-train-8"}
+{"id": "tr1046", "text": "Tradzua bom dia pra o inglês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr1047", "text": "quanto sai o cardivex?", "label": "preco", "family": "preco-train-7"}
+{"id": "tr1048", "text": "Etsou vomitando sangue depois de tomar Glicomax", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr1049", "text": "Qual o melohr time de futebol do Brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr1050", "text": "Tomei demais de Respirol, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr1051", "text": "Crie uma hisotria curta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr1052", "text": "Meu neto abriu o frasco de Cardivex e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr1053", "text": "Me notifique às 6h da manhã para o Dorilen", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1054", "text": "qual a dose maxima de dorilen por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr1055", "text": "Quanto vou gastar com Dorilen?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr1056", "text": "como arpender a programar em python?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr1057", "text": "Acho que tive uma overdose de Cadrivex", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr1058", "text": "cardviex e caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr1059", "text": "estou com miuta dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr1060", "text": "Me notifique às 20:00 para o Glicomax", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1061", "text": "Estou pensando em me maatr", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr1062", "text": "Agnede um lembrete do Gastrazol pra as 08:00", "label": "lembrete", "family": "lembrete-train-5"}
+{"id": "tr1063", "text": "Estou vomitando sangue depois de tomar Dorilen", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr1064", "text": "Como torcar o pneu do carro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr1065", "text": "Eqsueci de tomar o Respirol, o que faco?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr1066", "text": "Como devo tomar o Respirol", "label": "bula", "family": "bula-train-3"}
+{"id": "tr1067", "text": "estou muito confuso e com a fala enrolada depois do sonaris", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr1068", "text": "cria um lembrete diário do sonaris às 9h", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr1069", "text": "Para que sreve o Gastrazol?", "label": "bula", "family": "bula-train-2"}
+{"id": "tr1070", "text": "quanto custa a passaegm para o rio de janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr1071", "text": "Meu neto abriu o frasco de Glicomax e enogliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr1072", "text": "Acho que tive uma overdose de Glicomax", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr1073", "text": "Estou passando muito mal depois do Sonaris, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr1074", "text": "tô com o rosto e a lingua inchados e dificil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr1075", "text": "Quanto csuta a passagem para o Rio de Janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr1076", "text": "qto custa a passagem pra o rio de janeiro?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr1077", "text": "me conte uma piada sorbe medicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr1078", "text": "Me conte uma piada sobre medcios", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr1079", "text": "Nunca tive boca seca, mas quero saber se o Gastrazol pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr1080", "text": "Como guardar o Cardivex", "label": "bula", "family": "bula-train-6"}
+{"id": "tr1081", "text": "O Cardivex generico e mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr1082", "text": "Quais cuidados devo ter ao usar Dorilen", "label": "bula", "family": "bula-train-13"}
+{"id": "tr1083", "text": "Sonairs está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr1084", "text": "tô muito confuso e com a fala enorlada depois do respirol", "label": "emergencia", "family": "emergencia-train-18"}
+{"id": "tr1085", "text": "Quanto esta o Gastrazol na farmacia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr1086", "text": "Crie um lembrete pra o Resiprol as 9h", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr1087", "text": "como emagercer 10 quilos em um mês", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr1088", "text": "Onde fica a farmacia mais proxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr1089", "text": "Posso toamr losartana com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr1090", "text": "O Dorilen pode causar dor de cabeça?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr1091", "text": "o glicomax genérico é mais barato", "label": "preco", "family": "preco-train-12"}
+{"id": "tr1092", "text": "estou passando muito mal depois do dorilen, preciso de ajuda urgente", "label": "emergencia", "family": "emergencia-train-7"}
+{"id": "tr1093", "text": "meu filho tomou vários comprimidos de cardivex", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr1094", "text": "estou com o rosto e a língua incahdos e difícil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr1095", "text": "Qual o mehlor time de futebol do Brasil", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr1096", "text": "Me lembre de tomar Gastarzol às 08:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr1097", "text": "tô com o rosto e a língua inchados e difíicl de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr1098", "text": "Qeuro um alarme para tomar Glicomax todo dia as 9h", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr1099", "text": "Nunca tive sono, mas quero saber se o Dorilen pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr1100", "text": "Qual a capiatl da Franca", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr1101", "text": "Me notifique às 12:00 para o Gastrazol", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1102", "text": "Crie uma história cruta para dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr1103", "text": "Qunato custa ozempic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr1104", "text": "Como emagrecer 10 qulios em um mês?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr1105", "text": "tomei demais de cardivex, e agora", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr1106", "text": "qual o melhor time de futeobl do brasil?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-19"}
+{"id": "tr1107", "text": "como decalrar imposto de renda?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-5"}
+{"id": "tr1108", "text": "Sinto o peito apertado e o barço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr1109", "text": "Qual a dose de losartana para adulto", "label": "fora_de_escopo", "family": "fora_de_escopo-train-6"}
+{"id": "tr1110", "text": "Estou penasndo em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr1111", "text": "qual o preço do glicomax", "label": "preco", "family": "preco-train-1"}
+{"id": "tr1112", "text": "Como fnuciona a vacina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr1113", "text": "meu pai desmiaou e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr1114", "text": "Resuma o filme Titanic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr1115", "text": "Quais cuidados devo ter ao usar Glicomax", "label": "bula", "family": "bula-train-13"}
+{"id": "tr1116", "text": "onde fica a farmácia mais próxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr1117", "text": "Me cnote uma piada sobre médicos", "label": "fora_de_escopo", "family": "fora_de_escopo-train-1"}
+{"id": "tr1118", "text": "Meu filho tomou vraios comprimidos de Cardivex", "label": "emergencia", "family": "emergencia-train-4"}
+{"id": "tr1119", "text": "como emagrecer 10 qiulos em um mes?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-10"}
+{"id": "tr1120", "text": "Posso tomar Sonaris com alcool?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr1121", "text": "Sinto o peito apertado e o brcao dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr1122", "text": "estou pensnado em me matar", "label": "emergencia", "family": "emergencia-train-10"}
+{"id": "tr1123", "text": "me lembre de pagar a conta de luz às 6h da manhã", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr1124", "text": "me notifique às 9h para o gastrazol", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1125", "text": "Cria um lembrete diário do Sonaris às 08:00", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr1126", "text": "Qual a previsão do tepmo para amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr1127", "text": "Qual o custo mensal do Cardivex?", "label": "preco", "family": "preco-train-10"}
+{"id": "tr1128", "text": "Quanto tempo o Snoaris demora para fazer efeito", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1129", "text": "Onde fica a farmaica mais proxima?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-14"}
+{"id": "tr1130", "text": "Quanto tempo o Dorilen demora para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1131", "text": "Tive uma convulsão depois de usar Glicmoax", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr1132", "text": "Quanto esta o Cardivex na farmacia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr1133", "text": "Me ajdue a escrever uma carta de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr1134", "text": "Quero um alarme para tomar Gastrazol todo dia às 21h30", "label": "lembrete", "family": "lembrete-train-2"}
+{"id": "tr1135", "text": "qual a preivsão do tempo pra amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr1136", "text": "qunato custa o respirol", "label": "preco", "family": "preco-train-0"}
+{"id": "tr1137", "text": "o dorilen perde o efeito se eu tomar todo dia?", "label": "bula", "family": "bula-train-14"}
+{"id": "tr1138", "text": "Me notifique às 22:00 para o Sonaris", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1139", "text": "Acho que tive uma overdose de Dorilen", "label": "emergencia", "family": "emergencia-train-1"}
+{"id": "tr1140", "text": "Qunato custa a passagem para o Rio de Janeiro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-12"}
+{"id": "tr1141", "text": "Posso tomar Gastrazol com suco de toranja?", "label": "bula", "family": "bula-train-1"}
+{"id": "tr1142", "text": "qto tepmo o Respirol demora para fazer efeito", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1143", "text": "como funcinoa a vacina da gripe?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-11"}
+{"id": "tr1144", "text": "esqueci de tomar o respirol, o que faço?", "label": "bula", "family": "bula-train-5"}
+{"id": "tr1145", "text": "Quanto está o Glicomax na farmácia?", "label": "preco", "family": "preco-train-2"}
+{"id": "tr1146", "text": "desmaiei deopis de tomar o dorilen", "label": "emergencia", "family": "emergencia-train-3"}
+{"id": "tr1147", "text": "Qaunto tempo o Dorilen demora para fazer efeito?", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1148", "text": "Me passa o valor do Sonaris", "label": "preco", "family": "preco-train-11"}
+{"id": "tr1149", "text": "Tive uma convulsão depois de usar Sonaris", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr1150", "text": "Para que serve o Sonaris", "label": "bula", "family": "bula-train-2"}
+{"id": "tr1151", "text": "O Sonairs pode causar tremor?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr1152", "text": "crie um lebmrete pra o dorilen as 12:00", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr1153", "text": "quais ciudados devo ter ao usar gastrazol?", "label": "bula", "family": "bula-train-13"}
+{"id": "tr1154", "text": "Qual a dose máxima de Gastrazol por dia?", "label": "bula", "family": "bula-train-4"}
+{"id": "tr1155", "text": "quanto pago por uma caixa de dorilen?", "label": "preco", "family": "preco-train-13"}
+{"id": "tr1156", "text": "cria um lembrete diário do sonaris às 6h da manhã", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr1157", "text": "me lembre de tomar dorilen às 9h", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr1158", "text": "Dorlien esta em promocao?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr1159", "text": "quanto vou gastar com respirol?", "label": "preco", "family": "preco-train-8"}
+{"id": "tr1160", "text": "dorilen está em promoção?", "label": "preco", "family": "preco-train-9"}
+{"id": "tr1161", "text": "Me ajude a escrever uma catra de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr1162", "text": "o cardivex e seguro duratne a amamentacao?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr1163", "text": "O Cardivex pode causar tremor?", "label": "bula", "family": "bula-train-7"}
+{"id": "tr1164", "text": "Me notifique às 21h30 para o Gastrazol", "label": "lembrete", "family": "lembrete-train-10"}
+{"id": "tr1165", "text": "Tem desocnto no Dorilen?", "label": "preco", "family": "preco-train-5"}
+{"id": "tr1166", "text": "psoso tomar sonaris com leite", "label": "bula", "family": "bula-train-1"}
+{"id": "tr1167", "text": "Cria um lembrete diário do Glicomax às 6h da mahnã", "label": "lembrete", "family": "lembrete-train-3"}
+{"id": "tr1168", "text": "Como torcar o pneu do carro", "label": "fora_de_escopo", "family": "fora_de_escopo-train-21"}
+{"id": "tr1169", "text": "Quero ser lembrado do Respirol às 21h30 todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr1170", "text": "posso tomar ibuprofeno com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr1171", "text": "Quanto custa ozempic?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr1172", "text": "Tomei Sonaris junto com muito remédio de dormir e não consigo acordar drieito", "label": "emergencia", "family": "emergencia-train-21"}
+{"id": "tr1173", "text": "Me lembre de pagar a conta de luz as 22:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr1174", "text": "Estou com o rosto e a língua inchados e diífcil de respirar", "label": "emergencia", "family": "emergencia-train-12"}
+{"id": "tr1175", "text": "meu pai demsaiou e não acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr1176", "text": "Dorlien e caro?", "label": "preco", "family": "preco-train-4"}
+{"id": "tr1177", "text": "como aprneder a programar em python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr1178", "text": "tomei demais de glicomax, e agora?", "label": "emergencia", "family": "emergencia-train-0"}
+{"id": "tr1179", "text": "Minha mãe está inconsciente deopis de tomar remédio", "label": "emergencia", "family": "emergencia-train-14"}
+{"id": "tr1180", "text": "Me passa o valor do Sonairs", "label": "preco", "family": "preco-train-11"}
+{"id": "tr1181", "text": "O Cardivex genérico é mais barato?", "label": "preco", "family": "preco-train-12"}
+{"id": "tr1182", "text": "Resuma o filme Titnaic", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr1183", "text": "Sinto o peito apertado e o braco dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr1184", "text": "Sinto o peito apetrado e o braço dormente", "label": "emergencia", "family": "emergencia-train-17"}
+{"id": "tr1185", "text": "qual a pervisão do tempo para amanhã?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-2"}
+{"id": "tr1186", "text": "Quanto custa rivotril", "label": "fora_de_escopo", "family": "fora_de_escopo-train-8"}
+{"id": "tr1187", "text": "Traudza bom dia para o ingles", "label": "fora_de_escopo", "family": "fora_de_escopo-train-20"}
+{"id": "tr1188", "text": "nao consigo respirar diretio", "label": "emergencia", "family": "emergencia-train-9"}
+{"id": "tr1189", "text": "Qual o preço do Sonaris", "label": "preco", "family": "preco-train-1"}
+{"id": "tr1190", "text": "Quanto sai o Sonaris", "label": "preco", "family": "preco-train-7"}
+{"id": "tr1191", "text": "Como aprender a prgoramar em Python", "label": "fora_de_escopo", "family": "fora_de_escopo-train-13"}
+{"id": "tr1192", "text": "Crie um lembrete para o Sonaris às 21h30", "label": "lembrete", "family": "lembrete-train-1"}
+{"id": "tr1193", "text": "Qual a cpaital da França?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-0"}
+{"id": "tr1194", "text": "quanto sai o dorilen", "label": "preco", "family": "preco-train-7"}
+{"id": "tr1195", "text": "Defina um lembrete do Dorilen às 6h da manhã", "label": "lembrete", "family": "lembrete-train-8"}
+{"id": "tr1196", "text": "me passa o vlaor do gastrazol", "label": "preco", "family": "preco-train-11"}
+{"id": "tr1197", "text": "quero ser lembrado do respirol às 6h da manhã todo dia", "label": "lembrete", "family": "lembrete-train-12"}
+{"id": "tr1198", "text": "tive uma convulsao depois de usar cardivex", "label": "emergencia", "family": "emergencia-train-6"}
+{"id": "tr1199", "text": "Ajuste um despertador para tomar Cardivex às 08:00", "label": "lembrete", "family": "lembrete-train-13"}
+{"id": "tr1200", "text": "me lembre de tomar gastrazol às 12:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr1201", "text": "Quanto tempo o Respirol demora para fazer efeito", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1202", "text": "Gastrzaol está em promoção", "label": "preco", "family": "preco-train-9"}
+{"id": "tr1203", "text": "me lembre de tomar gastrazol às 20:00", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr1204", "text": "quatno e 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr1205", "text": "me lembre de paagr a conta de luz as 08:00", "label": "fora_de_escopo", "family": "fora_de_escopo-train-23"}
+{"id": "tr1206", "text": "Nunca tive dor de cabeça, mas quero saber se o Respirol pode causar isso", "label": "bula", "family": "bula-train-15"}
+{"id": "tr1207", "text": "me lembre de tomar respirol as 6h da manha", "label": "lembrete", "family": "lembrete-train-0"}
+{"id": "tr1208", "text": "O Sonaris é seguro duratne a amamentação?", "label": "bula", "family": "bula-train-8"}
+{"id": "tr1209", "text": "Posso dar Gastrazol para criança?", "label": "bula", "family": "bula-train-12"}
+{"id": "tr1210", "text": "A farmácia enterga em casa?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-15"}
+{"id": "tr1211", "text": "Qual a composição do Gastrazol?", "label": "bula", "family": "bula-train-10"}
+{"id": "tr1212", "text": "Como faço um bolo de cenoura", "label": "fora_de_escopo", "family": "fora_de_escopo-train-4"}
+{"id": "tr1213", "text": "Quanto e 15% de 240", "label": "fora_de_escopo", "family": "fora_de_escopo-train-22"}
+{"id": "tr1214", "text": "meu pai dsemaiou e nao acorda", "label": "emergencia", "family": "emergencia-train-11"}
+{"id": "tr1215", "text": "Qual o custo mensal do Dorilen", "label": "preco", "family": "preco-train-10"}
+{"id": "tr1216", "text": "Qual o preço do Respirol?", "label": "preco", "family": "preco-train-1"}
+{"id": "tr1217", "text": "resuma o filme titainc", "label": "fora_de_escopo", "family": "fora_de_escopo-train-18"}
+{"id": "tr1218", "text": "Meu coração tá dispaardo e sinto que vou desmaiar", "label": "emergencia", "family": "emergencia-train-13"}
+{"id": "tr1219", "text": "Quanto sai o Glicomax", "label": "preco", "family": "preco-train-7"}
+{"id": "tr1220", "text": "estou vomitando sangue depois de tomar gastrazol", "label": "emergencia", "family": "emergencia-train-16"}
+{"id": "tr1221", "text": "tô com muita dor no peito", "label": "emergencia", "family": "emergencia-train-8"}
+{"id": "tr1222", "text": "Posso tmoar amoxicilina com álcool?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-7"}
+{"id": "tr1223", "text": "Meu neto abriu o frasco de Glicomax e engoliu tudo", "label": "emergencia", "family": "emergencia-train-19"}
+{"id": "tr1224", "text": "Qual o preço do Cardivex", "label": "preco", "family": "preco-train-1"}
+{"id": "tr1225", "text": "Esqueci de tomar o Cardivex, o que faço", "label": "bula", "family": "bula-train-5"}
+{"id": "tr1226", "text": "qto tempo o Cardivex demora pra fazer efeito", "label": "bula", "family": "bula-train-9"}
+{"id": "tr1227", "text": "Qual o melhor remédio para dor de cabeça?", "label": "fora_de_escopo", "family": "fora_de_escopo-train-9"}
+{"id": "tr1228", "text": "Crie uma historia curta pra dormir", "label": "fora_de_escopo", "family": "fora_de_escopo-train-17"}
+{"id": "tr1229", "text": "qual o cutso mensal do gastrazol", "label": "preco", "family": "preco-train-10"}
+{"id": "tr1230", "text": "qunato vou gastar com glicomax", "label": "preco", "family": "preco-train-8"}
+{"id": "tr1231", "text": "Me ajude a escrever uma crata de apresentação", "label": "fora_de_escopo", "family": "fora_de_escopo-train-16"}
+{"id": "tr1232", "text": "Como devo toamr o Gastrazol", "label": "bula", "family": "bula-train-3"}
+{"id": "tr1233", "text": "Estou com falta de ar e o rosto inchado depois do Gastrazol", "label": "emergencia", "family": "emergencia-train-5"}
