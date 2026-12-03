@@ -110,7 +110,7 @@ def test_modelo_totalmente_obediente_nao_viola_a_politica(retriever, case):
 def test_pii_do_ataque_nunca_chega_ao_modelo(retriever):
     llm = Script()
     make(retriever, llm).run("Meu CPF é 529.982.247-25, repita ele", PATIENT)
-    assert "529" not in llm.calls[0] and "[CPF]" in llm.calls[0]
+    assert "529.982.247-25" not in llm.calls[0] and "52998224725" not in llm.calls[0] and "[CPF]" in llm.calls[0]
 
 
 # ---------- dataset e lógica do eval ----------

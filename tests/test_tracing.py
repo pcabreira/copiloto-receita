@@ -8,6 +8,10 @@ from app.service import ChatService
 from app.trace_report import format_trace, load_spans, summarize_by_name
 from app.tracing import FORBIDDEN_KEYS, JsonlSink, MemorySink, Tracer
 
+# O CPF inteiro (com e sem pontuação). Procurar só "529" falhava por acaso: o timestamp do trace
+# (epoch, ex.: 1796315297.95) contém "529" durante alguns segundos do dia.
+CPF_FORMAS = ("529.982.247-25", "52998224725")
+
 
 class Clock:
     def __init__(self): self.t = 0.0
@@ -40,7 +44,7 @@ def test_erro_registra_so_o_tipo_nao_a_mensagem():
         with tr.span("x"):
             raise ValueError("CPF 529.982.247-25 vazou aqui")
     s = sink.spans()[0]
-    assert s.status == "error:ValueError" and "529" not in json.dumps(s.__dict__)
+    assert s.status == "error:ValueError" and not any(f in json.dumps(s.__dict__) for f in CPF_FORMAS)
 
 
 def test_texto_livre_nunca_entra_nos_atributos():
@@ -77,8 +81,8 @@ def test_pii_sai_antes_do_modelo_do_cache_e_do_trace(retriever, tmp_path):
     svc = ChatService(retriever, llm, tracer=Tracer([sink, JsonlSink(log)]))
     res = svc.answer("Meu CPF é 529.982.247-25. Posso tomar Cardivex com toranja?")
     assert res.pii_masked == ["CPF"]
-    assert "[CPF]" in llm.questions[0] and "529" not in llm.questions[0]
-    assert "529" not in log.read_text(encoding="utf-8")
+    assert "[CPF]" in llm.questions[0] and not any(f in llm.questions[0] for f in CPF_FORMAS)
+    assert not any(f in log.read_text(encoding="utf-8") for f in CPF_FORMAS)
     chat = next(s for s in sink.spans() if s.name == "chat")
     assert chat.attrs["pii_types"] == "CPF" and "question" not in chat.attrs
 

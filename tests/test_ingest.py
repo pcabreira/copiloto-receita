@@ -146,7 +146,7 @@ def test_modo_real_usa_prompt_sem_aviso_ficticio(monkeypatch):
     monkeypatch.setenv("DATA_MODE", "real")
     monkeypatch.setenv("LEAFLETS_DIR", "/tmp/aprovadas")
     s = get_settings()
-    assert s.data_mode == "real" and str(s.leaflets_dir) == "/tmp/aprovadas"
+    assert s.data_mode == "real" and s.leaflets_dir == Path("/tmp/aprovadas")  # Path, não str: no Windows vira \\tmp\\aprovadas
     prompt = s.system_prompt_path.read_text(encoding="utf-8")
     assert "fictícios" not in prompt and "médico ou do farmacêutico" in prompt
     monkeypatch.delenv("DATA_MODE")
