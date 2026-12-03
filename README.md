@@ -1,8 +1,18 @@
 # Copiloto de Receita
 
-Assistente que responde dúvidas de pacientes sobre bulas de medicamentos, usando **RAG** sobre as bulas e um LLM para redigir a resposta: **Ollama** (local e gratuito, padrão) ou **Claude Sonnet** (opcional, via API). O foco do projeto não é o chatbot em si, e sim a engenharia em volta dele: **avaliação, guardrails, observabilidade, segurança e custo**.
+[![CI](https://github.com/pcabreira/copiloto-receita/actions/workflows/ci.yml/badge.svg)](https://github.com/pcabreira/copiloto-receita/actions/workflows/ci.yml)
 
-> ⚠️ **Projeto de portfólio.** Os medicamentos e as bulas deste repositório são **fictícios** (dados sintéticos). Nada aqui é orientação médica e o projeto não tem relação com nenhuma empresa.
+Assistente RAG que responde dúvidas sobre bulas de medicamentos fictícios, rodando local (**Ollama**, qwen3:8b, gratuito) ou com **Claude Sonnet** (opcional, via API). O produto é simples de propósito; o projeto é sobre a **engenharia em volta do LLM**: avaliar, proteger, medir e decidir com número.
+
+**O que está medido neste repositório**
+
+- **Recuperação híbrida (BM25 + embeddings):** hit@3 de 65% para 100% sobre a busca lexical, com abstenção de 100% em perguntas fora de escopo.
+- **Agente com ferramentas e MCP:** permissão por papel em código, confirmação para ações que gravam, 0 violações de política nos evals.
+- **Prompt injection:** taxa de sucesso do ataque de 19% para 12% com quarentena na ingestão; a regra anti-injeção no prompt, sozinha, não mudou nada (medido e documentado).
+- **Classificador de intenção com LoRA:** comparado com regras e com zero-shot do próprio LLM. O LoRA chegou a 89% de acurácia em 20 ms, contra 91% em 2,5 s do zero-shot; o ganho decisivo foi na emergência (recall de 25% nas regras para 100%).
+- **Qualidade como código:** 254 testes, evals com portão de regressão (`python -m evals.gate`), CI com build da imagem e Docker Compose.
+
+> ⚠️ **Projeto de portfólio.** Os medicamentos e as bulas deste repositório são **fictícios** (dados sintéticos). Nada aqui é orientação médica e o projeto não tem relação com nenhuma empresa. Os datasets de avaliação são pequenos (12 a 292 itens), então os números são indícios, não garantias; as limitações estão no fim deste README e as decisões em `docs/adr/`.
 
 ## Rodando na sua máquina
 
