@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copiloto de Receita</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1c2430; --muted:#5b6675; --brand:#1f6feb; --warn:#fff4d6; --warnb:#e0b43a; --danger:#fde8e8; --dangerb:#d14343; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:760px; margin:0 auto; padding:16px; display:flex; flex-direction:column; min-height:100vh; }
+  h1 { font-size:1.3rem; margin:8px 0 4px; }
+  .aviso { background:var(--warn); border:1px solid var(--warnb); border-radius:8px; padding:10px 12px; font-size:.9rem; margin:8px 0 12px; }
+  #log { flex:1; display:flex; flex-direction:column; gap:10px; padding:4px 0 12px; }
+  .msg { max-width:92%; padding:10px 12px; border-radius:12px; background:var(--card); border:1px solid #dde2e8; white-space:pre-wrap; word-wrap:break-word; }
+  .user { align-self:flex-end; background:var(--brand); color:#fff; border-color:var(--brand); }
+  .emergency { background:var(--danger); border-color:var(--dangerb); font-weight:600; }
+  .meta { font-size:.8rem; color:var(--muted); margin-top:6px; }
+  form { display:flex; gap:8px; position:sticky; bottom:0; background:var(--bg); padding:8px 0 12px; }
+  textarea { flex:1; resize:none; padding:10px; border:1px solid #c5ccd6; border-radius:8px; font:inherit; }
+  button { padding:0 18px; border:0; border-radius:8px; background:var(--brand); color:#fff; font:inherit; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:default; }
+  #uso { font-size:.85rem; color:var(--muted); margin:0 0 6px; }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Copiloto de Receita</h1>
+  <div class="aviso"><strong>Dados fictícios.</strong> Os medicamentos e as bulas deste serviço são inventados para demonstração. Isto não é orientação médica.
+    Em emergência ligue <strong>192 (SAMU)</strong>.</div>
+  <p id="uso" aria-live="polite"></p>
+  <section id="log" aria-live="polite" aria-label="Conversa"></section>
+  <form id="form">
+    <textarea id="pergunta" rows="2" maxlength="500" placeholder="Ex.: Posso tomar suco de toranja com Cardivex?" aria-label="Sua pergunta" required></textarea>
+    <button id="enviar" type="submit">Enviar</button>
+  </form>
+</main>
+<script>
+const log = document.getElementById("log"), form = document.getElementById("form"),
+      campo = document.getElementById("pergunta"), botao = document.getElementById("enviar"), uso = document.getElementById("uso");
+const sessao = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
+
+function bolha(texto, classe, meta) {
+  const d = document.createElement("div");
+  d.className = "msg " + (classe || "");
+  d.textContent = texto;                       // textContent: nunca interpreta HTML (sem XSS)
+  if (meta) { const m = document.createElement("div"); m.className = "meta"; m.textContent = meta; d.appendChild(m); }
+  log.appendChild(d); d.scrollIntoView({ behavior: "smooth", block: "end" });
+  return d;
+}
+
+async function atualizarUso() {
+  try {
+    const u = await (await fetch("/usage")).json();
+    uso.textContent = u.enabled ? `Perguntas restantes hoje: ${u.remaining} de ${u.limit}` : "";
+  } catch (e) { uso.textContent = ""; }
+}
+
+form.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const pergunta = campo.value.trim();
+  if (pergunta.length < 3) return;
+  bolha(pergunta, "user"); campo.value = ""; botao.disabled = true;
+  const espera = bolha("Consultando as bulas…");
+  try {
+    const r = await fetch("/chat", { method: "POST", headers: { "content-type": "application/json" },
+                                     body: JSON.stringify({ question: pergunta, session_id: sessao }) });
+    const dados = await r.json();
+    espera.remove();
+    if (r.status === 429) {
+      const d = dados.detail || {};
+      const m = bolha(d.message || "Limite de uso atingido. Tente novamente mais tarde.");
+      if (d.upgrade_url) { const a = document.createElement("a"); a.href = d.upgrade_url; a.textContent = " Quero mais perguntas"; a.rel = "noopener"; m.appendChild(a); }
+    } else if (!r.ok) {
+      bolha(typeof dados.detail === "string" ? dados.detail : "O serviço está indisponível agora. Tente de novo em instantes.");
+    } else {
+      const fontes = (dados.sources || []).map(s => `[${s.id}] ${s.drug}, ${s.section}`).join(" · ");
+      bolha(dados.answer, dados.status === "emergency" ? "emergency" : "", fontes ? "Fontes: " + fontes : "");
+    }
+  } catch (e) {
+    espera.remove(); bolha("Não consegui falar com o serviço. Verifique sua conexão.");
+  } finally { botao.disabled = false; campo.focus(); atualizarUso(); }
+});
+campo.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+atualizarUso();
+</script>
+</body>
+</html>

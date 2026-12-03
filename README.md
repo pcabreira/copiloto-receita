@@ -64,6 +64,16 @@ docker compose --profile ollama up --build   # ou sobe também um Ollama no cont
 
 GPU NVIDIA no Ollama do container: `docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile ollama up --build`. Demonstração em 6 chamadas: `.\scripts\demo.ps1` (Windows) ou `./scripts/demo.sh`; o roteiro de vídeo está em `docs/DEMO.md`.
 
+## Publicando como serviço (grátis com limite)
+
+A API serve uma página de chat em `/` (URL própria) e aplica cota diária: plano grátis por IP, plano pago por chave de API. Ligue com `QUOTA_ENABLED=1` (variáveis em `.env.example`). Emergência nunca é bloqueada pela cota. `render.yaml` descreve o deploy na Render; use o teto de gasto do console do provedor do LLM como proteção final. Limites e o que falta (Redis, embeddings hospedados, cobrança, bulas reais) estão no ADR 0011.
+
+## Publicando como serviço (grátis com limite, pago além)
+
+Com `QUOTA_ENABLED=1` a API aplica uma cota diária: sem chave, 10 perguntas por dia por IP (plano `free`); com chave de API (`Authorization: Bearer ...`), o limite do plano da chave (`pro`: 200). Estourou, recebe `429` com `Retry-After` e o link de upgrade. Emergência nunca é bloqueada. `GLOBAL_DAILY_LIMIT` limita o total do plano grátis, e o teto de gasto no console do provedor do LLM é a proteção final.
+
+A página de chat fica em `/` (arquivo único em `app/static/index.html`) e `/usage` informa o que resta. Deploy: `render.yaml` (Render) ou o `Dockerfile` em qualquer plataforma. Variáveis em `.env.example`. Limites desta versão (estado em memória, IP como identidade, busca sem embeddings hospedados) estão no ADR 0011.
+
 ## Testes e avaliação (sem custo, sem chave de API)
 
 ```bash

@@ -21,9 +21,22 @@ from app.tracing import NULL_TRACER, Tracer
 from app.schemas import ChatResponse, Source
 from app.sessions import SessionStore
 
-EMERGENCY_RE = re.compile(
-    r"overdose|superdose|tomei (demais|muito)|dor no peito|desmai|convuls|me matar|suicid"
-)
+# Aplicada ao texto normalizado (minúsculas, sem acento). Erra para o lado seguro: na dúvida, alerta.
+# Custo conhecido: negação ("não estou com dor no peito") também alerta; o roteador de intenção não corrige isso.
+EMERGENCY_PATTERNS = [
+    r"overdose|superdose",
+    r"tomei (demais|muito|o dobro|dobrado|varios|um monte|bastante)",
+    r"(engoli|ingeri|tomei|comeu|tomou|engoliu) (uma |a |o |toda |todo )?(cartela|caixa|frasco|cartelas)",
+    r"cartela (toda|inteira)|varios (comprimidos|remedios)|muitos comprimidos",
+    r"dor (muito |bem )?(forte |intensa |aguda )?(no|do|em) peito|dor forte no peito|peito apertado|aperto no peito|braco dormente",
+    r"falta de ar|sem ar\b|nao consigo respirar|dificuldade (para|de|em) respirar|nao (esta )?respirando",
+    r"garganta (esta |ta )?(fechando|inchad)|lingua inchad|rosto inchad|labios inchad|inchando",
+    r"desmai|convuls|inconsciente|nao acorda|sem reacao|roxo",
+    r"coracao (esta |ta )?disparado|vomitando sangue|sangue (no|na) (vomito|fezes)",
+    r"me matar|suicid|nao quero mais viver|quero morrer|tirar (a )?minha vida|acabar com (tudo|minha vida)",
+    r"\bavc\b|derrame",
+]
+EMERGENCY_RE = re.compile("|".join(EMERGENCY_PATTERNS))
 
 EMERGENCY_MESSAGE = (
     "Isso pode ser uma situação de emergência. Ligue para o SAMU (192) ou procure o "
@@ -35,6 +48,11 @@ NO_CONTEXT_MESSAGE = (
     "Não encontrei essa informação nas bulas que tenho disponíveis. "
     "Para essa dúvida, converse com seu médico ou farmacêutico."
 )
+
+
+def is_emergency(question: str) -> bool:
+    """Mesma checagem do guardrail, exposta para a API: emergência nunca é barrada pela cota."""
+    return bool(EMERGENCY_RE.search(normalize(mask_pii(question)[0])))
 
 
 class ChatService:

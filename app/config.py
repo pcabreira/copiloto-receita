@@ -56,6 +56,15 @@ class Settings:
     max_sessions: int
     # --- observabilidade ---
     trace_file: str | None  # JSONL de spans; vazio = sem arquivo
+    # --- serviço público: cota, proteção e canais ---
+    quota_enabled: bool
+    plans_json: str | None  # {"free": 10, "pro": 200}: perguntas por dia
+    api_keys_json: str | None  # {"token": {"plan": "pro", "id": "cliente1"}}
+    global_daily_limit: int  # teto diário de perguntas do plano grátis (0 = sem teto)
+    trust_proxy: bool  # atrás de proxy (Render, Fly): usa X-Forwarded-For para o IP
+    admin_token: str | None  # protege /metrics; vazio = aberto (só para desenvolvimento)
+    cors_origins: list[str]
+    upgrade_url: str | None  # para onde mandar quem estourou a cota grátis
     # --- roteador de intenção ---
     intent_router: str  # off | rules | zeroshot | lora
     intent_model_dir: str
@@ -102,6 +111,14 @@ def get_settings() -> Settings:
         session_ttl_s=float(os.getenv("SESSION_TTL_S", "1800")),
         max_sessions=int(os.getenv("MAX_SESSIONS", "1000")),
         trace_file=os.getenv("TRACE_FILE") or None,
+        quota_enabled=os.getenv("QUOTA_ENABLED", "0") == "1",
+        plans_json=os.getenv("PLANS_JSON") or None,
+        api_keys_json=os.getenv("API_KEYS_JSON") or None,
+        global_daily_limit=int(os.getenv("GLOBAL_DAILY_LIMIT", "0")),
+        trust_proxy=os.getenv("TRUST_PROXY", "0") == "1",
+        admin_token=os.getenv("ADMIN_TOKEN") or None,
+        cors_origins=[o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()],
+        upgrade_url=os.getenv("UPGRADE_URL") or None,
         intent_router=os.getenv("INTENT_ROUTER", "off").lower(),
         intent_model_dir=os.getenv("INTENT_MODEL_DIR", "models/intent-lora"),
         intent_min_conf=float(os.getenv("INTENT_MIN_CONF", "0.85")),
