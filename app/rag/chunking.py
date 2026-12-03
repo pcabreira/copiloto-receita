@@ -26,6 +26,7 @@ class Chunk:
     section_id: str
     section: str
     text: str
+    aliases: tuple[str, ...] = ()  # outros nomes do medicamento (marca, princípio ativo), em palavras simples
 
     @property
     def indexed_text(self) -> str:
@@ -51,6 +52,10 @@ def parse_leaflet(text: str, drug_id: str) -> list[Chunk]:
     title_match = re.search(r"^#\s+(.+)$", text, flags=re.MULTILINE)
     drug = title_match.group(1).split("—")[0].strip() if title_match else drug_id
 
+    # Linha opcional: <!-- aliases: novalgina, dipirona -->. Bulas reais têm marca e princípio ativo.
+    alias_match = re.search(r"<!--\s*aliases:\s*(.*?)\s*-->", text)
+    aliases = tuple(a.strip() for a in alias_match.group(1).split(",") if a.strip()) if alias_match else ()
+
     chunks: list[Chunk] = []
     sections = re.split(r"^##\s+", text, flags=re.MULTILINE)[1:]
     for block in sections:
@@ -68,6 +73,7 @@ def parse_leaflet(text: str, drug_id: str) -> list[Chunk]:
                     section_id=section_id,
                     section=section,
                     text=piece,
+                    aliases=aliases,
                 )
             )
     return chunks

@@ -56,8 +56,12 @@ class Retriever:
         self.min_dense = min_dense
         self.rrf_k = rrf_k
         self._bm25 = BM25().fit([tokenize(c.indexed_text) for c in chunks])
-        # nome normalizado do medicamento -> id (ex.: "cardivex" -> "cardivex")
-        self._drug_names = {slugify(c.drug): c.drug_id for c in chunks}
+        # nome normalizado -> ids dos medicamentos (ex.: "cardivex" -> {"cardivex"}). Apelidos (marca, princípio
+        # ativo) entram também; um nome pode apontar para mais de uma bula (ex.: "dipirona" em duas marcas).
+        self._drug_names: dict[str, set[str]] = {}
+        for c in chunks:
+            for name in (slugify(c.drug), *(slugify(a) for a in c.aliases)):
+                self._drug_names.setdefault(name, set()).add(c.drug_id)
 
         self._embedder = embedder
         self._vectors: list[list[float]] | None = None
@@ -76,12 +80,13 @@ class Retriever:
         return self._vectors is not None
 
     def _mentioned_names(self, query: str) -> set[str]:
-        tokens = set(tokenize(query))
-        return {name for name in self._drug_names if name in tokens}
+        # nomes de uma palavra ou de várias ("ácido acetilsalicílico"): casa a sequência de palavras
+        joined = "-" + slugify(query) + "-"  # sem remover stopwords: "cloridrato de metformina"
+        return {name for name in self._drug_names if name and f"-{name}-" in joined}
 
     def detect_drugs(self, query: str) -> set[str]:
         """Medicamentos citados na pergunta (entidade), comparando por palavra inteira."""
-        return {self._drug_names[name] for name in self._mentioned_names(query)}
+        return {drug_id for name in self._mentioned_names(query) for drug_id in self._drug_names[name]}
 
     def _dense_scores(self, query: str) -> list[float] | None:
         if self._vectors is None:

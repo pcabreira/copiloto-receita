@@ -77,6 +77,7 @@ class Settings:
     mcp_allow_write: bool
     # --- caminhos ---
     leaflets_dir: Path
+    data_mode: str  # "demo" (bulas fictícias) | "real" (bulas oficiais importadas)
     system_prompt_path: Path
     agent_prompt_path: Path
 
@@ -127,7 +128,8 @@ def get_settings() -> Settings:
         agent_users_json=os.getenv("AGENT_USERS") or None,
         mcp_role=os.getenv("MCP_ROLE", "anonymous"),
         mcp_allow_write=os.getenv("MCP_ALLOW_WRITE", "0") == "1",
-        leaflets_dir=ROOT / "data" / "leaflets",
-        system_prompt_path=ROOT / "prompts" / "system.md",
+        leaflets_dir=Path(os.getenv("LEAFLETS_DIR") or ROOT / "data" / "leaflets"),
+        data_mode=os.getenv("DATA_MODE", "demo").lower(),
+        system_prompt_path=ROOT / "prompts" / ("system.real.md" if os.getenv("DATA_MODE", "demo").lower() == "real" else "system.md"),
         agent_prompt_path=ROOT / "prompts" / "agent.md",
     )

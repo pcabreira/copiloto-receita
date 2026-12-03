@@ -27,7 +27,7 @@
 <body>
 <main>
   <h1>Copiloto de Receita</h1>
-  <div class="aviso"><strong>Dados fictícios.</strong> Os medicamentos e as bulas deste serviço são inventados para demonstração. Isto não é orientação médica.
+  <div class="aviso" id="aviso"><strong>Dados fictícios.</strong> Os medicamentos e as bulas deste serviço são inventados para demonstração. Isto não é orientação médica.
     Em emergência ligue <strong>192 (SAMU)</strong>.</div>
   <p id="uso" aria-live="polite"></p>
   <section id="log" aria-live="polite" aria-label="Conversa"></section>
@@ -39,6 +39,15 @@
 <script>
 const log = document.getElementById("log"), form = document.getElementById("form"),
       campo = document.getElementById("pergunta"), botao = document.getElementById("enviar"), uso = document.getElementById("uso");
+// Modo de dados: o texto padrão (fictício) só é trocado se o servidor confirmar "real".
+fetch("/config").then(r => r.ok ? r.json() : null).then(c => {
+  if (!c || c.data_mode !== "real") return;
+  const a = document.getElementById("aviso");
+  a.textContent = "";
+  const forte = document.createElement("strong"); forte.textContent = "Informação de bulas oficiais.";
+  const f2 = document.createElement("strong"); f2.textContent = "192 (SAMU)";
+  a.append(forte, " Este serviço explica o que a bula diz e não substitui médico ou farmacêutico. Em emergência ligue ", f2, ".");
+}).catch(() => {});
 const sessao = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2)).replace(/[^A-Za-z0-9_-]/g, "").slice(0, 40);
 
 function bolha(texto, classe, meta) {

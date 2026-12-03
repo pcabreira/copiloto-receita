@@ -89,6 +89,11 @@ def create_app(service: ChatService | None = None, agent: Agent | None = None, u
     def home() -> FileResponse:
         return FileResponse(STATIC_DIR / "index.html")
 
+    @app.get("/config")
+    def public_config() -> dict:
+        """Só o que a página precisa saber: se os dados são de demonstração ou reais."""
+        return {"data_mode": "real" if settings.data_mode == "real" else "demo"}
+
     @app.get("/usage")
     def usage(http: Request, authorization: str | None = Header(default=None)) -> dict:
         """Situação da cota de quem pergunta (a página de chat mostra o que resta)."""
