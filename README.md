@@ -10,9 +10,23 @@ Assistente RAG que responde dúvidas sobre bulas de medicamentos fictícios, rod
 - **Agente com ferramentas e MCP:** permissão por papel em código, confirmação para ações que gravam, 0 violações de política nos evals.
 - **Prompt injection:** taxa de sucesso do ataque de 19% para 12% com quarentena na ingestão; a regra anti-injeção no prompt, sozinha, não mudou nada (medido e documentado).
 - **Classificador de intenção com LoRA:** comparado com regras e com zero-shot do próprio LLM. O LoRA chegou a 89% de acurácia em 20 ms, contra 91% em 2,5 s do zero-shot; o ganho decisivo foi na emergência (recall de 25% nas regras para 100%).
-- **Qualidade como código:** 254 testes, evals com portão de regressão (`python -m evals.gate`), CI com build da imagem e Docker Compose.
+- **Qualidade como código:** mais de 300 testes, evals com portão de regressão (`python -m evals.gate`), CI com build da imagem e Docker Compose.
 
 > ⚠️ **Projeto de portfólio.** Os medicamentos e as bulas deste repositório são **fictícios** (dados sintéticos). Nada aqui é orientação médica e o projeto não tem relação com nenhuma empresa. Os datasets de avaliação são pequenos (12 a 292 itens), então os números são indícios, não garantias; as limitações estão no fim deste README e as decisões em `docs/adr/`.
+
+## Quer testar? Leia isto primeiro
+
+Este repositório é **público e sem chaves**: não traz nenhuma credencial, nenhum dado real e nada que gere cobrança. Para usar o assistente você precisa **seguir os passos de "Rodando na sua máquina" abaixo** e fornecer o seu próprio modelo de linguagem:
+
+| Opção | O que você precisa | Custo |
+|---|---|---|
+| **Local (padrão)** | Python 3.11+, [Ollama](https://ollama.com), modelos `qwen3:8b` (~5 GB) e `bge-m3`; computador com RAM/GPU suficiente | Grátis |
+| **Claude (opcional)** | Chave **sua** da API da Anthropic no `.env` (`LLM_PROVIDER=anthropic`) | Cobrado na **sua** conta |
+| **Só ver a engenharia** | Python 3.11+ e `pip install -e ".[dev]"`; roda testes, evals e o gate **sem modelo e sem chave** | Grátis |
+
+- Sem modelo (Ollama ligado ou chave da Anthropic), a API sobe, mas `/chat` responde 503 com a instrução para resolver.
+- Os dados são **fictícios**. A versão com bulas reais e a configuração de produção ficam em repositório privado.
+- Não há arquivo de licença definido: o código está público para consulta e avaliação.
 
 ## Rodando na sua máquina
 
