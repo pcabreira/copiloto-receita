@@ -34,7 +34,7 @@ jobs:
           docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile ollama config -q
       - name: Build da imagem
         run: docker build -t copiloto-receita:ci .
-      - name: Sobe a API e confere /health (sem LLM: só o processo e a base de bulas)
+      - name: Sobe a API e confere o /health (sem LLM, só o processo e a base de bulas)
         run: |
           docker run -d --name api -p 8000:8000 -e EMBED_PROVIDER=off copiloto-receita:ci
           for i in $(seq 1 20); do curl -fs localhost:8000/health && exit 0; sleep 2; done
