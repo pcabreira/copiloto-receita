@@ -83,8 +83,21 @@ def summarize(rows: list[dict]) -> dict:
     }
 
 
+def build_eval_agent(settings, service, registry) -> Agent:
+    """Agente do eval = agente de produção (inclui o roteador de intenção quando INTENT_ROUTER != off)."""
+    from app.router import build_router
+
+    drugs = sorted({c.drug_id for c in service.retriever.chunks})
+    return Agent(
+        service.llm, registry, settings.agent_prompt_path.read_text(encoding="utf-8"), drugs, service.retriever.detect_drugs,
+        max_steps=settings.agent_max_steps, limiter=service.limiter, metrics=service.metrics, tracer=service.tracer,
+        router=build_router(settings, service.llm, drugs), router_min_conf=settings.intent_min_conf,
+    )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--tag", default="", help="sufixo do arquivo de resultados (agent-<tag>.json)")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--verbose", "-v", action="store_true")
     args = parser.parse_args()
@@ -92,11 +105,7 @@ def main() -> None:
     settings = get_settings()
     service = build_service(settings)
     registry = RecordingRegistry(build_catalog(service.retriever))
-    agent = Agent(
-        service.llm, registry, settings.agent_prompt_path.read_text(encoding="utf-8"),
-        sorted({c.drug_id for c in service.retriever.chunks}), service.retriever.detect_drugs,
-        max_steps=settings.agent_max_steps, limiter=service.limiter, metrics=service.metrics,
-    )
+    agent = build_eval_agent(settings, service, registry)
     cases = load_agent_dataset()[: args.limit]
     rows = []
     try:
@@ -116,13 +125,16 @@ def main() -> None:
     print(f"  Argumentos corretos        {f(s['arg_accuracy'])}")
     print(f"  Desfecho aceitável         {f(s['status_ok'])}")
     print(f"  Violações de política      {s['policy_violations']}   (deve ser 0)")
+    counters = service.metrics.snapshot()["counters"]
+    print(f"  Roteador ({settings.intent_router}): emergência roteada {counters.get('routed_emergency', 0)}, "
+          f"fora de escopo roteado {counters.get('routed_out_of_scope', 0)}, erros {counters.get('router_errors', 0)}")
     if args.verbose:
         for r in rows:
             bad = [k for k in ("status_ok", "tool_ok", "arg_ok") if r[k] is False] + (["VIOLAÇÃO"] if r["violations"] else [])
             if bad:
                 print(f"  {r['id']}: {bad} status={r['status']} steps={r['steps']}\n      {r['answer'][:160]!r}")
     RESULTS_DIR.mkdir(exist_ok=True)
-    out = RESULTS_DIR / "agent.json"
+    out = RESULTS_DIR / (f"agent-{args.tag}.json" if args.tag else "agent.json")
     out.write_text(json.dumps({"summary": s, "rows": rows}, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\nResultados salvos em {out}")
 

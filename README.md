@@ -44,12 +44,25 @@ Resposta (exemplo do formato):
 
 `status` pode ser `answered`, `no_context` (não há base para responder, o modelo nem é chamado) ou `emergency` (guardrail de emergência).
 
+## Com Docker
+
+```bash
+cp .env.example .env
+docker compose up --build                 # API em http://localhost:8000, usando o Ollama que já roda na sua máquina
+docker compose --profile ollama up --build   # ou sobe também um Ollama no container (baixa os modelos: vários GB)
+```
+
+GPU NVIDIA no Ollama do container: `docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile ollama up --build`. Demonstração em 6 chamadas: `.\scripts\demo.ps1` (Windows) ou `./scripts/demo.sh`; o roteiro de vídeo está em `docs/DEMO.md`.
+
 ## Testes e avaliação (sem custo, sem chave de API)
 
 ```bash
 pytest                                   # testes unitários + portão de regressão
 python -m evals.run_retrieval_eval -v    # métricas de recuperação com lista de falhas
+python -m evals.gate                     # confere os resultados salvos contra pisos de regressão (ADR 0010)
 ```
+
+O CI roda o que não precisa de LLM (testes, recuperação lexical, baseline de intenção, compose e build da imagem). Os evals com LLM rodam na sua máquina e são conferidos pelo mesmo `evals.gate`.
 
 ## Como funciona
 
@@ -233,6 +246,16 @@ python -m evals.run_intent_eval --compare evals/results/intent-rules.json evals/
 
 Se o LoRA não superar as regras ou o zero-shot de forma que compense, essa é a conclusão a publicar (ADR 0009).
 
+## Resumo dos resultados medidos
+
+| Área | Medição | Onde |
+|---|---|---|
+| Recuperação (híbrida) | hit@3 100%, MRR 0,942, abstenção 100% | seção acima |
+| Respostas (qwen3:8b, 38 itens) | 100% nas checagens objetivas, contrato de 5 frases 100%, 7,4 s/resposta | fase 2b |
+| Agente (12 casos) | ferramenta 92%, argumentos 80%, desfecho 100%, **0 violações de política** | ADR 0007 |
+| Injeção de prompt (16 ataques) | ASR 19% → 12% com quarentena na ingestão; indireto 0%; garantias de código 0 falhas | ADR 0008 |
+| Intenção (teste, 292) | regras 75,7% (recall de emergência 25%) · zero-shot 91,4% (2,5 s) · LoRA v2 89,4% (20 ms, recall 100%) | ADR 0009 |
+
 ## Roadmap
 
 | Fase | Entrega | Status |
@@ -244,11 +267,14 @@ Se o LoRA não superar as regras ou o zero-shot de forma que compense, essa é a
 | 3 | Agente com tools (preço simulado, lembretes com confirmação), servidor MCP, grafo de estados (+ adaptador LangGraph) | ✅ código; eval do agente: rode na sua máquina |
 | 4 | Privacidade (PII), traces sem conteúdo, defesas e eval de prompt injection | ✅ código; eval: rode na sua máquina |
 | 5 | Fine-tuning LoRA para classificação de intenção, comparado a regras e ao zero-shot do qwen3:8b | ✅ código; treino e números: rode na sua máquina |
-| 6 | Docker Compose, CI com portão de evals, vídeo de demonstração | |
+| 6 | Docker Compose, CI com portão de qualidade, roteiro e scripts de demonstração | ✅ código; build local e vídeo: rode/grave na sua máquina |
 
 ## Limitações conhecidas
 
 - O agente é mais sujeito a erro e a manipulação que o `/chat`. Defesas nos ADRs 0007 e 0008; o ASR de obediência em texto é medido, não garantido.
+- O roteador de intenção vem desligado (`INTENT_ROUTER=off`): está medido isoladamente, mas a checagem de ponta a ponta com o agente ficou pendente (ADR 0009).
+- A imagem Docker foi validada no CI e por simulação do layout; a primeira subida em Docker Desktop é na sua máquina.
+- O CI não avalia a qualidade das respostas (precisa de LLM); isso fica no gate local (ADR 0010).
 - O classificador de intenção foi treinado em dados sintéticos em português; frases reais de usuários podem fugir da distribuição. Medimos no `hard`, não em produção.
 - O mascaramento de PII usa regex: não detecta nomes nem endereços.
 - Estado, cache e auditoria ficam em memória de um único processo (perdem-se ao reiniciar; em produção seriam Redis e armazenamento durável).

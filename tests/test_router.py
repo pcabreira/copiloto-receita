@@ -166,3 +166,16 @@ def test_analise_por_limiar():
     assert r["legit_questions_blocked"] == 1 and r["false_emergency_routed"] == 1
     assert r["routed_accuracy"] == 0.5
     assert threshold_report(["bula"], ["bula"], [0.99], 0.85)["routed_accuracy"] is None
+
+
+def test_eval_do_agente_usa_o_roteador_configurado():
+    """Regressão: o eval montava o Agent na mão e ignorava INTENT_ROUTER, então medir 'com roteador' media sem."""
+    from app.factory import build_service
+    from evals.run_agent_eval import build_eval_agent
+
+    s = dataclasses.replace(get_settings(), intent_router="rules")
+    service = build_service(s)
+    agent = build_eval_agent(s, service, ToolRegistry(build_catalog(service.retriever)))
+    assert isinstance(agent.router, RuleClassifier) and agent.router_min_conf == s.intent_min_conf
+    assert build_eval_agent(dataclasses.replace(s, intent_router="off"), service,
+                            ToolRegistry(build_catalog(service.retriever))).router is None

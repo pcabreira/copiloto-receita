@@ -1,0 +1,11 @@
+# GPU NVIDIA para o Ollama do container (precisa do NVIDIA Container Toolkit / Docker Desktop com WSL2):
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile ollama up --build
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

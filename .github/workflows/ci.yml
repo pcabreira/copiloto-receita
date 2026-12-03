@@ -16,5 +16,26 @@ jobs:
       - run: pip install -e ".[dev,graph]"
       - name: Testes (inclui portão de regressão da recuperação)
         run: pytest -q
-      - name: Avaliação da recuperação
+      - name: Avaliação da recuperação (lexical, sem LLM)
         run: python -m evals.run_retrieval_eval --verbose
+      - name: Baseline de intenção por regras (sem LLM)
+        run: python -m evals.run_intent_eval --classifier rules
+      - name: Portão de qualidade (só o que roda sem LLM)
+        run: python -m evals.gate --suites intent-rules --require intent-rules
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valida o compose (com e sem perfil do Ollama)
+        run: |
+          docker compose config -q
+          docker compose --profile ollama config -q
+          docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile ollama config -q
+      - name: Build da imagem
+        run: docker build -t copiloto-receita:ci .
+      - name: Sobe a API e confere /health (sem LLM: só o processo e a base de bulas)
+        run: |
+          docker run -d --name api -p 8000:8000 -e EMBED_PROVIDER=off copiloto-receita:ci
+          for i in $(seq 1 20); do curl -fs localhost:8000/health && exit 0; sleep 2; done
+          docker logs api; exit 1

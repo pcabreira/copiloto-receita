@@ -265,3 +265,19 @@ Resposta:
 **63. O LoRA ganhou das regras e do zero-shot? Se não, o que você concluiria e publicaria?**
 Evidência: `evals/results/intent-*.json` (rodados por você), ADR 0009
 Resposta:
+
+**64. O que o CI deste projeto garante e o que NÃO garante? Por que os evals com LLM ficam fora dele?**
+Evidência: `.github/workflows/ci.yml`, ADR 0010 (Consequências)
+Resposta:
+
+**65. Como funciona o `evals/gate.py`? Qual a diferença entre um piso de regressão e uma meta, e por que as garantias de código têm piso 0?**
+Evidência: `evals/gate.py` (RULES), `tests/test_gate.py`
+Resposta:
+
+**66. Por que a imagem Docker não tem torch e por que o compose usa o Ollama do host por padrão?**
+Evidência: `Dockerfile`, `docker-compose.yml`, ADR 0010
+Resposta:
+
+**67. Se isso fosse para produção real, o que você mudaria primeiro (estado em memória, avaliação contínua, GPU, observabilidade)?**
+Evidência: README (Limitações conhecidas), ADR 0006 e 0010
+Resposta:
